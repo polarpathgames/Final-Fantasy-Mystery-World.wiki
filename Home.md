@@ -1,6 +1,11 @@
-Welcome to the Final Fantasy Mystery World wiki!
+# Final Fantasy Mystery World
+(description)
+## Team: Polar Path Games
+(descriprion of team)
+![Logo](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/LOGO.png)
 
-## Members
+(We are a group of students...):
+
 **Lead** - Christian Martínez de la Rosa [christt105](https://github.com/christt105)
 
 **Manager** - Lluís Moreu Farran [youis11](https://github.com/youis11)
@@ -14,3 +19,7 @@ Welcome to the Final Fantasy Mystery World wiki!
 **Artist** - Nadine Gutiérrez [Nadine044](https://github.com/Nadine044)
 
 **Code** - Oriol Capdevila [OriolCS2](https://github.com/OriolCS2)
+
+## Index
+
+## License
