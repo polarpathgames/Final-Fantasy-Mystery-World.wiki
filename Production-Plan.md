@@ -29,3 +29,8 @@ Here we are going to clarify some risks that we could have during the Project re
 |A member gets sick|MEDIUM|MEDIUM|The tasks will be distributed to the rest of the team during the absence if the member is incapable of working|
 |Sprint objectives not completed|LOW|MEDIUM|If something can't be archieved, it should be said as early as possible. Then if the problem is time, the same member should finish the task next week. If the problem is knowledge, the other members should help him or do it for him/her|
 |Milestone objectives not completed|LOW|HIGH|Every member will stop doing their tasks and work together in order to fulfill that objective|
+
+# Log of average estimation deviation
+In order to keep track of the estimated and real time for each task, we will answer a Google Forms after every task.
+
+Here is the [form](https://goo.gl/forms/rVsPjDfjl9AyXbQi2) linked.
