@@ -1,5 +1,20 @@
 # General Calendar of work
-For the production of Final Fantasy Mystery World, we have 13 weeks until the Gold Release. 7 weeks doing the Vertical Slice, 4 weeks developing the Alpha delivery and 2 weeks giving the ultimate tweaks for the Gold. This 3 big releases are going to be our main Milestones.
+For the preproduction of the Project, we have 2 weeks until the Concept Discovery presentation.
+For the production of Final Fantasy Mystery World, we have 13 weeks until the Gold Release. 7 weeks doing the Vertical Slice, 4 weeks developing the Alpha delivery and 2 weeks giving the ultimate tweaks for the Gold. 
+
+This 4 big releases are going to be our main Milestones:
+
+- Concept Discovery (11th March)
+For the preproduction phase we are preparing all the documents needed to start the production phase. All these documents are posted in this [wiki](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki#index), you can look out anything about the Project in it. Also we will need to create a presentation for the investor/publisher that we are going to meet on March 11. The objective is clear, cautivate and persuade the publisher to believe in our Project.
+
+- Vertical Slice (26th April)
+This is the first milestone, the goal is clear, show the core mechanics and game pillars of our game to the investor. So he can see that the game works and will sell. Our vertical slide is expected to be a map where there's a character who can move around and attack with different abilities an static enemy. Also a minimum UI is required to understand that the player can level up and has some stats. Gamepad support and save/load functions are also required. In terms of art, sfx and music are needed.
+
+- Alpha (20th May)
+For this delivery the game should be fully playable. There's a character selection with 4 different characters , with different stats and abilities between them, a lobby with the players house and shop, 4 different quests that are related with a history and all the different enemies with pathfinding.
+
+- Gold (3rd June)
+The last milestone, no extra content is done. So this one is used to improve some sprites, balancing the game and fix some bugs.
 
 ## Sprints
 Sprints are going to last one week due to the intense calendar. Each Sprint is going to have clear **objectives** that will help us mantaining a clear view of the Project. All sprints are going to start on Mondays.
