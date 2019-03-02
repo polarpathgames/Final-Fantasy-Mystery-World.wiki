@@ -10,3 +10,5 @@
     + [General Calendar](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#general-calendar-of-work)
       + [Sprints](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#sprints)
       + [Postmortems](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#postmortems)
+    + [Risks and Contingency List](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#risks--contingency-plan)
+    + [Log of average estimation deviation](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#log-of-average-estimation-deviation)
