@@ -1,10 +1,14 @@
 # Final Fantasy Mystery World
-(description)
+![https://www.zerochan.net/687807](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Final_Fantasy_Mystery_World_Home.jpg) (provisional picture)
+
+Final Fantasy Mystery World is a Roguelike game based on Final Fantasy Tactics Advance. It is located in Final Fantasy world. [plot summary] and the objective is to complete quests in order to help the village¿?. The player will have the option to choose between different types of character clases, with diferents stats and abilities that makes the gameplay more strategic. Player will go through different maps, defeating enemies and collecting items, for the end, get the reward of the quest.
+
 ## Team: Polar Path Games
-(descriprion of team)
+Polar Path Games is a videogame company originated in the subject of "Project 2" in the second year of the university course in Terrassa, Catalonia, Spain, called: Design and Development of Videogames in CITM (UPC). We are a group of seven students full of illusion to make a great game. We already have participated in other smalls projects at university and also out of it. It is our first game that we make together and will we the biggest game we will made since now. Our objective is to make a funny game that makes you remember it for a long time. Breaking ice, Creating steps.
+
 ![Logo](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/LOGO.png)
 
-(We are a group of students...):
+Each member has a role in the team, in order to cover all project responibilities.  Every member will specialize in its role, although, that is not significate we will help each others in other areas. Then, the roles distribution are:
 
 **Lead** - Christian Martínez de la Rosa [christt105](https://github.com/christt105)
 
@@ -30,6 +34,20 @@
   + [User Interface Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/User-Interface-Document)
   + [QA Plan](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan)
   + [Production Plan](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan)
+
+
+## Social Media
+[description]
+
+<img src="https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/icon_twitter.png" width="50"> [@polarpathgames](https://twitter.com/polarpathgames)
+
+<img src="https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/icon_instagram.png" width="50"> [@polarpathgames](https://www.instagram.com/polarpathgames/)
+
+<img src="https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/icon_youtube.png" width="50"> [PolarPath Games](https://www.youtube.com/channel/UCx2jJZu3o-egIp2R8nH6vuA?ab_channel=PolarPathGames)
+
+Contact us:
+ 
+<img src="https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/icon_mail.png" width="50">polarpathgames@gmail.com
 
 ## License
 
