@@ -18,3 +18,14 @@ Face-to-Face meetings with the whole group will take place every Wednesday from 
 
 ### Release
 After each big release: Vertical Slice, Alpha and Gold; the team is going to have a face-to-face meeting in order to reconsider what went well and what went wrong during the development of the release aforementioned.
+
+# Risks & Contingency Plan
+Here we are going to clarify some risks that we could have during the Project relating to management. Techical risks are going to be explained in the [TDD section](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document).
+
+|RISK		   |PROBABILITY|IMPACT|SOLUTION|
+|---               |---        |---   |---     |
+|A member doesn't work|LOW|LOW|	The team leader will have a talk with the member|
+|A member drops out|LOW|HIGH|Immediate reunion with all the members and divide the tasks, if it's too much, some objectives will have to be cancelled or changed|
+|A member gets sick|MEDIUM|MEDIUM|The tasks will be distributed to the rest of the team during the absence if the member is incapable of working|
+|Sprint objectives not completed|LOW|MEDIUM|If something can't be archieved, it should be said as early as possible. Then if the problem is time, the same member should finish the task next week. If the problem is knowledge, the other members should help him or do it for him/her|
+|Milestone objectives not completed|LOW|HIGH|Every member will stop doing their tasks and work together in order to fulfill that objective|
