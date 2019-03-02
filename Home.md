@@ -1,5 +1,5 @@
 # Final Fantasy Mystery World
-![https://www.zerochan.net/687807](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Final_Fantasy_Mystery_World_Home.jpg) (provisional picture)
+![https://www.zerochan.net/687807](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Final_Fantasy_Mystery_World_Home.jpg) (extracted from: https://www.zerochan.net/687807) (provisional picture)
 
 Final Fantasy Mystery World is a Roguelike game based on Final Fantasy Tactics Advance. It is located in Final Fantasy world. [plot summary] and the objective is to complete quests in order to help the village¿?. The player will have the option to choose between different types of character clases, with diferents stats and abilities that makes the gameplay more strategic. Player will go through different maps, defeating enemies and collecting items, for the end, get the reward of the quest.
 
