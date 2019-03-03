@@ -114,9 +114,6 @@ All variables that are a bool, must have before their name b_
 All functions names must be written like that:
 
    * **One Name:** `void Stay();`
-
-
-
    * **More than one name:** `void StayDown();`
 
   
