@@ -26,3 +26,4 @@ Despite the fact that our main software will be Visual Studio to program, we wil
 * Draw.io
 * Appveyor
 * SonarLint
+* Valgrind
