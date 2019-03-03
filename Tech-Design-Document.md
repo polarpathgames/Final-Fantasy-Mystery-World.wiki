@@ -98,6 +98,8 @@ If an enum item need more than one name, it must be written with _
 
 `LEFT_UP`
 
+All enmu classs must have an item called NONE, NON... 
+
 When creating a variable that its type is an enum class, the variable name must be the enum class name but written under the variables rules.
 
 `player_state`
@@ -153,12 +155,21 @@ When declaring a variable, initialze it:
 
 * Int init to 0
 
-`int number_coins = 0`
+`int number_coins = 0;`
 
 * Float init to 0.0f
 
-`float speed = 0.0f`
+`float speed = 0.0f;`
 
 * Pointers init to nullptr
 
-`SDL_Texture texture = nullptr`
+`SDL_Texture texture = nullptr;`
+
+* Enum class init to NONE
+
+`PlayerState player_state = NONE;`
+
+* Bool init to false
+
+`bool b_hit = false;`
+
