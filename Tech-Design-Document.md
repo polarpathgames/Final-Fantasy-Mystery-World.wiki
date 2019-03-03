@@ -27,3 +27,13 @@ Despite the fact that our main software will be Visual Studio to program, we wil
 * Appveyor
 * SonarLint
 * Valgrind
+
+# **Hardware List**
+
+List of all hardware we use in order to run our project:
+
+* CITM PC
+* Xbox Controller
+* Wacom Intuos Tablet
+* Headphones/Speaker
+* Phone
