@@ -1,2 +1,4 @@
-UML, code style, target hardware, performance budgets,
-branching policy, version list, external libraries and build delivery method.
+# **Introduction**
+
+This page talks about the Tech Design Document for the Final Fantasy: Mystery World. All technical content about the game will be here.
+
