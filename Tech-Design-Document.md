@@ -11,3 +11,18 @@ This page talks about the Tech Design Document for the Final Fantasy: Mystery Wo
   * **Merge Conflict:** We will use breanching so we can all work and change code without having conflicts.
   * **Hardware Damaged:** If someone of the team would have problems with his computer, he would work in the university 
       computers while waiting to have another new to work at home.
+
+# **Software List**
+
+Despite the fact that our main software will be Visual Studio to program, we will use more to communicate, edit sounds... here there is a list of them:
+
+* Github
+* Trello
+* Google Drive & Forms
+* Tiled
+* Photoshop
+* Audacity
+* Discord
+* Draw.io
+* Appveyor
+* SonarLint
