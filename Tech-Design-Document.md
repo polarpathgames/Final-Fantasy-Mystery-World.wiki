@@ -195,3 +195,18 @@ Despite the fact that sometimes {} can be avoided, never do it.
               if (player_state == PlayerState::IDLE) {
                    current_animation = &idle;
               }
+
+Ifs "{" will be always in the same line that the condition.
+
+* **Avoid:** 
+
+              if (player_state == PlayerState::IDLE) 
+              {
+                  current_animation = &idle;
+              }
+
+* **Use:** 
+
+              if (player_state == PlayerState::IDLE) {
+                   current_animation = &idle;
+              }
