@@ -10,6 +10,12 @@
      * [Naming Conventions](#naming-conventions)
      * [Variables](#variables-1)
      * [Conditionals](#conditionals)
+* [Code Architecture](#code-architecture)
+* [Target Hardware](#target-hardware)
+* [Performance Budgets](#performance-budgets)
+* [Branching Policy](#branching-policy)
+* [Version List](#version-list)
+* [Build Method Delivery](#build-method-delivery)
 
 # **Introduction**
 
