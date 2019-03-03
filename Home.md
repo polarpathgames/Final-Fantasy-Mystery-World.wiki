@@ -37,7 +37,7 @@ Each member has a role in the team, in order to cover all project responibilitie
 
 
 ## Social Media
-[description]
+In order to show the project advancements, releases and other information, you can follow us in our social media. We will upload weekly content. For any message or suggestion you can talk with us in the next social media. We will appreciate any interaction.
 
 <img src="https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/icon_twitter.png" width="50"> [@polarpathgames](https://twitter.com/polarpathgames)
 
