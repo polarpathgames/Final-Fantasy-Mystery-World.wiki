@@ -8,9 +8,6 @@
 * [External Code](#external-code)
 * [Code Style](#code-style)
 
-
-
-
 # **Introduction**
 
 This page talks about the Tech Design Document for the Final Fantasy: Mystery World. All technical content about the game will be here.
@@ -56,5 +53,7 @@ List of all hardware we use in order to run our project:
 * Phone
 
 # External Code
+
+We use three external libraries to help us to develop the game. These are SDL, STL and Brofiler.
 
 # Code Style
