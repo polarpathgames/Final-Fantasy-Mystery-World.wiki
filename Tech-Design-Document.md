@@ -119,4 +119,4 @@ All functions names must be written like that:
 
     **Two Names:** 
 
-         `void GoLeft();`
+  
