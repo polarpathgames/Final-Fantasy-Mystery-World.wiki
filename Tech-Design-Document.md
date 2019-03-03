@@ -109,7 +109,7 @@ All variables that are a bool, must have before their name b_
 
 `bool b_hit`
 
-### Functions 
+### Functions and Methods 
 
 All functions names must be written like that:
 
