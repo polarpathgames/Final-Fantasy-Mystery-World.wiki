@@ -70,11 +70,11 @@ List of rules for all the team in order to not have confusions while programing.
 
 All variables must be written without capital letters:
 
-` char gun`
+` char gun;`
 
 If a variable needs more than one name, it must be written like that:
 
-`char red_gun`
+`char red_gun;`
 
 ### Enums
 
