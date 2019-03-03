@@ -116,4 +116,9 @@ All functions names must be written like that:
    * **One Name:** `void Stay();`
    * **More than one name:** `void StayDown();`
 
-  
+### Spacing
+
+Always leave space between variables.
+
+* **Never:** `Quad(x,y,w,h);`
+* **Always:** `Quad(x, y, w, h);`
