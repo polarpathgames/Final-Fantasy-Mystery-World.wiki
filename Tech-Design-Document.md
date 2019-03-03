@@ -81,8 +81,8 @@ All variables that use an enum class must have de same name as the enum.
 `enum class PlayerState {
      ...
      ...
-};
-`
+};`
+
 If we had this enum, the variable of it must be called like that:
 
 `player_state`
