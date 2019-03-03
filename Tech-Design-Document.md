@@ -21,7 +21,7 @@ This page talks about the Tech Design Document for the Final Fantasy: Mystery Wo
 
   * **Memory Leaks:** In order to prevend them, we are going to use programs that read the code while it is being 
       executed to know where we have memory leaks. Thanks to that, we will be able to change the code and avoid them.
-  * **Low frame rate:** When detecting that the frame rate is lower than we expected, we will use profiling technicsto know 
+  * **Low frame rate:** When detecting that the frame rate is lower than we expected, we will use profiling technics know 
       where we could improve our code.
   * **Merge Conflict:** We will use breanching so we can all work and change code without having conflicts.
   * **Hardware Damaged:** If someone of the team would have problems with his computer, he would work in the university 
@@ -107,9 +107,13 @@ When creating a variable that its type is an enum class, the variable name must 
 
 ### Bools
 
-All variables that are a bool, must have before their name b_
+All variables that are a bool, must have before their name is_, has_, can_ depending on the variable meaning.
 
-`bool b_hit`
+`bool is_open = false;`
+
+`bool can_write = false;`
+
+`bool has_sword = false;`
 
 ### Functions and Methods 
 
@@ -130,7 +134,7 @@ Always leave blank lines when changing a big block of lines that are related to.
          Animation anim;
          anim.speed = 10;
          anim.loops = 5;
-         anim.loop = true;
+         anim.has_loop = false;
          BLANK LINE
          if (...) {
          ...
@@ -166,7 +170,7 @@ When declaring a variable, initialze it:
 
 * Bool init to false
 
-`bool b_hit = false;`
+`bool has_hit = false;`
 
 ## Conditionals
 
