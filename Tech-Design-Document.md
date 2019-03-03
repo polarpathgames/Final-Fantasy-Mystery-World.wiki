@@ -78,10 +78,21 @@ If a variable needs more than one name, it must be written like that:
 
 ### Enums
 
-* All enums must be enum class
+All enums must be enum class
 
-`enum class {...};`
+`enum class X {...};`
 
+All enum names must be written like this:
+
+`enum class PlayerState`
+
+All items that are inside an enum classe must be written in capital letters
+
+`enum class PlayerState {
+     IDLE,
+     LEFT,
+     ...
+};`
 
 All variables that use an enum class must have de same name as the enum.
 
