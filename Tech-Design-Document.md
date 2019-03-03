@@ -8,6 +8,8 @@
 * [External Code](#external-code)
 * [Code Style](#code-style)
      * [Naming Conventions](#naming-conventions)
+           * [Variables](#variables)
+           * [Enums](#enums)
 
 # **Introduction**
 
@@ -210,3 +212,15 @@ Ifs "{" will be always in the same line that the condition.
               if (player_state == PlayerState::IDLE) {
                    current_animation = &idle;
               }
+
+# Code Architecture 
+
+# Target Hardware
+
+# Performance Budgets
+
+# Branching Policy
+
+# Version List
+
+# Build Method Delivery
