@@ -225,6 +225,10 @@ Ifs "{" will be always in the same line that the condition.
 
 # Performance Budgets
 
+### Minimum Requirements
+
+### Recommended Requirements
+
 # Branching Policy
 
 # Version List
