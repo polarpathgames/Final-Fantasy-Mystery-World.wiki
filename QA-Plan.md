@@ -1,6 +1,3 @@
- . Software to be used, milestone
-delivery protocol, bug properties. Process for Quality Testing (is it fun?).
-
 # Workflows used during pre-production, alpha and beta
 
 ## Bug fixing workflow
