@@ -140,7 +140,8 @@ Always leave blank lines when changing a big block of lines that are related to.
 
 Use comments when declaring a variable in order to make it easier to know for others what is that variable.
 
-`int speed // player speed when jumping`
+`int max_hp // the max number of hp that can have`
+`int hp // the number of hp that has in that moment`
 
 ## Variables
 
