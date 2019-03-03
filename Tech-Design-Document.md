@@ -6,3 +6,8 @@ This page talks about the Tech Design Document for the Final Fantasy: Mystery Wo
 
   * **Memory Leaks:** In order to prevend them, we are going to use programs that read the code while it is being 
       executed to know where we have memory leaks. Thanks to that, we will be able to change the code and avoid them.
+  * **Low frame rate:** When detecting that the frame rate is lower than we expected, we will use profiling technicsto know 
+      where we could improve our code.
+  * **Merge Conflict:** We will use breanching so we can all work and change code without having conflicts.
+  * **Hardware Damaged:** If someone of the team would have problems with his computer, he would work in the university 
+      computers while waiting to have another new to work at home.
