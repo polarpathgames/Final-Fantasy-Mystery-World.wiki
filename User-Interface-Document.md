@@ -19,7 +19,48 @@ This menu has the following buttons:
 
 In order to let the player know which feature is selecting, a red icon will appear next to the current text.
 
-(HERE GOES THE MAIN MENU IMAGE)
+(HERE GOES THE MAIN MENU IMAGE AND OPTIONS)
 
 Main menu diagram flow:
 
+![Main menu diagram](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Main_Menu_diagram.jpeg)
+
+## In-game
+
+As we are extracting different features from _Pokemon: Mystery Dungeon_ games, we will adapt the combat system to this games. So, whenever the player wants to attack, will have to press _LT_ (left trigger) to show a menu where all the skills will appear to be selected with the following buttons.
+
+(HERE GOES IN-GAME IMAGE)
+
+In addition, there will be an inventory menu where the gold, health and mana potions owned will be shown. Moreover, the player can see stats such as _hp_ (health points), _mp_ (mana points) and _atk_ (attack).
+We have adapted the inventory screen in order to be simple and clear. 
+
+(HERE GOES INVENTORY IMAGE)
+
+Finally, there will be a pause menu where the player can choose between different options:
+
+**Continue**: to resume the game
+
+**Options**: to change the general, music and fx volume level, cap FPS or change controls
+
+**Abort quest**: to cancel the quest and return the player to the lobby
+
+**Main menu**: to return to the main menu
+
+(HERE GOES THE PAUSE MENU)
+
+In-game diagram flow:
+![In-game diagram flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/In_game_diagram.jpeg)
+
+## Win/Lose Screens
+
+### Lose screen
+
+In order to make a transition every time the player dies or abort a quest, the following screen will appear:
+
+(HERE GOES LOSE SCREEN)
+
+### Win screen
+
+As long as the player completes the game, the following screen will appear
+
+(HERE GOES WIN SCREEN)
