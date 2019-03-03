@@ -181,5 +181,15 @@ Never put the information that contain an if in the same line that the condition
 * **Use:** 
 
               if (player_state == PlayerState::IDLE) {
-              current_animation = &idle;
+                   current_animation = &idle;
+              }
+
+Despite the fact that sometimes {} can be avoided, never do it.
+
+* **Avoid:** `if (player_state == PlayerState::IDLE) current_animation = &idle;`
+
+* **Use:** 
+
+              if (player_state == PlayerState::IDLE) {
+                   current_animation = &idle;
               }
