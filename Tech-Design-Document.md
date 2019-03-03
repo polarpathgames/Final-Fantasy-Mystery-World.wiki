@@ -179,6 +179,7 @@ Never put the information that contain an if in the same line that the condition
 
 * **Avoid:** `if (player_state == PlayerState::IDLE) current_animation = &idle;`
 * **Use:** 
+
               `if (player_state == PlayerState::IDLE) {`
 
               `current_animation = &idle;`
