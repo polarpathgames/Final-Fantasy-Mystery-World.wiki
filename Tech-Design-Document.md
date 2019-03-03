@@ -140,3 +140,9 @@ Always leave blank lines when changing a big block of lines that are related to.
 `...`
 
 `}`
+
+### Comments
+
+Use comments when declaring a variable in order to make it easier to know for others what is that variable.
+
+`int speed // player speed when jumping`
