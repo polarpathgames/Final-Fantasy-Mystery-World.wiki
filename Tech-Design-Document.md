@@ -62,3 +62,14 @@ We use three external libraries to help us to develop the game. These are SDL, S
 List of rules for all the team in order to not have confusions while programing.
 
 ## Naming Conventions
+
+* All names and comments must be written in English.
+* All variables name must be clear and unique.
+
+Variables must be written without capital letters.
+
+`gun`
+
+
+
+
