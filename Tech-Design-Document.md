@@ -94,14 +94,11 @@ All items that are inside an enum classe must be written in capital letters
      ...
 };`
 
-All variables that use an enum class must have de same name as the enum.
+If an enum item need more than one name, it must be written with _
 
-`enum class PlayerState {
-     ...
-     ...
-};`
+`LEFT_UP`
 
-If we had this enum, the variable of it must be called like that:
+When creating a variable that its type is an enum class, the variable name must be the enum class name but written under the variables rules.
 
 `player_state`
 
