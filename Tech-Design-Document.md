@@ -8,10 +8,8 @@
 * [External Code](#external-code)
 * [Code Style](#code-style)
      * [Naming Conventions](#naming-conventions)
-
-           * [Variables](#variables)
-
-           * [Enums](#enums)
+     * [Variables](#variables-1)
+     * [Conditionals](#conditionals)
 
 # **Introduction**
 
