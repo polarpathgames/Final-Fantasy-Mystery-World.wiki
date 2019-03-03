@@ -76,6 +76,13 @@ If a variable needs more than one name, it must be written like that:
 
 `char red_gun`
 
+### Enums
+
+* All enums must be enum class
+
+`enum class {...};`
+
+
 All variables that use an enum class must have de same name as the enum.
 
 `enum class PlayerState {
