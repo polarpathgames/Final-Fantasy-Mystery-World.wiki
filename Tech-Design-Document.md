@@ -118,7 +118,17 @@ All functions names must be written like that:
 
 ### Spacing
 
-Always leave space between variables.
+Always leave space between variables, it will be easier to read.
 
 * **Never:** `Quad(x,y,w,h);`
 * **Always:** `Quad(x, y, w, h);`
+
+Always leave blank lines when changing a big block of lines that are related to.
+
+`Animation anim;
+anim.speed = 10;
+anim.loops = 5;
+anim.loop = true
+BLANK LINE
+if (...) {
+}`
