@@ -31,17 +31,17 @@ This page talks about the Tech Design Document for the Final Fantasy: Mystery Wo
 
 Despite the fact that our main software will be Visual Studio to program, we will use more to communicate, edit sounds... here there is a list of them:
 
-* Github
-* Trello
-* Google Drive & Forms
-* Tiled
-* Photoshop
-* Audacity
-* Discord
-* Draw.io
-* Appveyor
-* SonarLint
-* Valgrind
+* Github: It will contain all the project and releases.
+* Trello: Tool that helps us to organize
+* Google Drive & Forms: Used by our manager to know the time each member works.
+* Tiled: Core software to create maps and animations.
+* Photoshop: To edit sprites/create new ones.
+* Audacity: To edit fx/songs.
+* Discord: Main tool to organize the hole team.
+* Draw.io: It will be used to make UML.
+* Appveyor: It will helps us while making a release.
+* SonarLint: It will check our code in order to optimize it.
+* Valgrind: It will look while executing the game for memory leaks.
 
 # **Hardware List**
 
