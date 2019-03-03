@@ -108,3 +108,10 @@ When creating a variable that its type is an enum class, the variable name must 
 All variables that are a bool, must have before their name b_
 
 `bool b_hit`
+
+### Functions 
+
+All functions names must be written like that:
+
+    **One Name:** `void Go();`
+    **Two Names:** `void GoLeft();`
