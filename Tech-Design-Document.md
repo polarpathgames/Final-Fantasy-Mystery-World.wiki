@@ -7,6 +7,7 @@
 * [Hardware List](#hardware-list)
 * [External Code](#external-code)
 * [Code Style](#code-style)
+     * [Naming Conventions](#naming-conventions)
 
 # **Introduction**
 
