@@ -146,3 +146,19 @@ Always leave blank lines when changing a big block of lines that are related to.
 Use comments when declaring a variable in order to make it easier to know for others what is that variable.
 
 `int speed // player speed when jumping`
+
+## Variables
+
+When declaring a variable, initialze it:
+
+* Int init to 0
+
+`int number_coins = 0`
+
+* Float init to 0.0f
+
+`float speed = 0.0f`
+
+* Pointers init to nullptr
+
+`SDL_Texture texture = nullptr`
