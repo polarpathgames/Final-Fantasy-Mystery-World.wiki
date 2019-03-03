@@ -1,3 +1,14 @@
+# Page Index
+
+* [Introduction](#introduction)
+* [Technical Risks](#technical-risks)
+* [Software List](#software-list)
+* [Hardware List](#hardware-list)
+
+
+
+
+
 # **Introduction**
 
 This page talks about the Tech Design Document for the Final Fantasy: Mystery World. All technical content about the game will be here.
@@ -37,3 +48,5 @@ List of all hardware we use in order to run our project:
 * Wacom Intuos Tablet
 * Headphones/Speaker
 * Phone
+
+# Code Style
