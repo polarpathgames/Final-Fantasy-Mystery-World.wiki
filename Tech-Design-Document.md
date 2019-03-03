@@ -66,7 +66,9 @@ List of rules for all the team in order to not have confusions while programing.
 * All names and comments must be written in English.
 * All variables name must be clear and unique.
 
-Variables must be written without capital letters:
+### Variables 
+
+All variables must be written without capital letters:
 
 `gun`
 
@@ -74,3 +76,8 @@ If a variable needs more than one name, it must be written like that:
 
 `red_gun`
 
+### Bools
+
+All variables that are a bool, must have before their name b_
+
+`bool b_hit`
