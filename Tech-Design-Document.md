@@ -8,7 +8,9 @@
 * [External Code](#external-code)
 * [Code Style](#code-style)
      * [Naming Conventions](#naming-conventions)
+
            * [Variables](#variables)
+
            * [Enums](#enums)
 
 # **Introduction**
