@@ -57,3 +57,7 @@ List of all hardware we use in order to run our project:
 We use three external libraries to help us to develop the game. These are SDL, STL and Brofiler.
 
 # Code Style
+
+List of rules for all the team in order to not have confusions while programing.
+
+## Naming Conventions
