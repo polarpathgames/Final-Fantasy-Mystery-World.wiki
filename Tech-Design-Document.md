@@ -223,11 +223,14 @@ Ifs "{" will be always in the same line that the condition.
 
 # Target Hardware
 
-# Performance Budgets
 
 ### Minimum Requirements
 
 ### Recommended Requirements
+
+# Performance Budgets
+
+Game will be running at 60 fps.
 
 # Branching Policy
 
