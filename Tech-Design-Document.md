@@ -70,11 +70,23 @@ List of rules for all the team in order to not have confusions while programing.
 
 All variables must be written without capital letters:
 
-`gun`
+` char gun`
 
 If a variable needs more than one name, it must be written like that:
 
-`red_gun`
+`char red_gun`
+
+All variables that use an enum class must have de same name as the enum.
+
+`enum class PlayerState {
+     ...
+     ...
+};
+`
+If we had this enum, the variable of it must be called like that:
+
+`player_state`
+
 
 ### Bools
 
