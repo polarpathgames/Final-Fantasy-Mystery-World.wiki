@@ -115,7 +115,7 @@ All functions names must be written like that:
 
     **One Name:** 
 
-         `void Go();`
+
 
     **Two Names:** 
 
