@@ -1,5 +1,8 @@
 # Overview
 ## Genre: TRPG
+
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_Advance.png)
+
 Final Fantasy Tactics Advance is a tactical role-playing game. TRPG is a subgenre of RPG that gives more emphasis to the strategy. Final Fantasy TA bases its gameplay in a quest system. You have to buy quests in the shop and go to complete it, once completed it will give a reward that you can uso to buy new weapons and equipment. You also level up beating enemies, that allows you to learn new abilities and get stronger. Every quest consist in a map with enemies and you have to beat them with different laws that modify your possible strategy to complete the quest. Combat system consist in a turn based combat in a isometric grid. In each turn one character can move through grid and attack.
 
 Other important aspect is the team composition. Each member will have differents jobs, one of 34 availables. Each job conditions member's stats, abilities and equipment. You have to have a balanced team to could complete the quests. During the game, new members can join to the team.
@@ -70,6 +73,8 @@ Final Fantasy Tactics Advance uses the game system of Final Fantasy Tactics, but
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Game_Boy_Advance.jpg)
 
 # Plot
+
+<img src="https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Characters.png" width="700">
 
 Marche Radiuju is a new student and resident of San Ivalice. On school's first day he met, in a snowball fight, Ritz Malheur and Mewt Randell. Marche's friends talks about they own problems, for example, Mewt is motherless and Ritz is ashamed that her hair is naturally white. After school, Mewt discovers in an old book store an old tome containing a strange inscription, and they met to read it in the afternoon, with also Marche's brother, Doned Radiuju, that can't walk for his illness. After reading it, Marche wakes up the next day in a magical world of Ivalice, a world created with Mewt ideas. Marche is separated from his friends and start the way to go back home. His other friends discover that this world is a fantasy world created to fulfill his wishes, for example, Ritz doesn't has white hair, Doned can walk and Mewt has met again with his mother.
 
