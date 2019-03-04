@@ -74,7 +74,9 @@
 
 
 # Game Loop
+This is the Engage System, designed to approach user to an unstoppable player progression.
 
+![Game loop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Engage_System.png)
 
 # Gameplay Features
 
@@ -136,7 +138,7 @@
 
 # Controls
 
-![Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Controls3.png)
+![Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Controls3.png)
 * **Left Joystick: Move** -Player Movement between grid squares.
 * **D-Pad: Change Direction** -Rotate player Direction without losing turn.
 * **Start: Pause** -Opens the menu to Exit, abort mission, return to game, and the global game options. 
