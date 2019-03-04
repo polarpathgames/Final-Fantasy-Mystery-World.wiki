@@ -4,7 +4,6 @@
   + [Index](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki#index)
   + [Social Media](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki#social-media)
   + [License](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki#license)
-
 + [General Analysis of Final Fantasy Teactics Advance](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/General-Analysis-of-Final-Fantasy-Tactics-Advance)
 
 + [Game Design Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document)
