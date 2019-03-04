@@ -47,7 +47,7 @@
 
 * **Narrative Quests**
 
-* **Dynamic Turn Sy`stem**
+* **Dynamic Turn System**
 
 * **Lobby Shuttle**
  
