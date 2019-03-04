@@ -23,7 +23,7 @@ In order to let the player know which feature is selecting, a red icon will appe
 
 Main menu diagram flow:
 
-![Main menu diagram](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Main_Menu_diagram.jpeg)
+![Main menu diagram](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/Main_Menu_diagram.jpeg)
 
 ## In-game
 
@@ -49,7 +49,7 @@ Finally, there will be a pause menu where the player can choose between differen
 (HERE GOES THE PAUSE MENU)
 
 In-game diagram flow:
-![In-game diagram flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/In_game_diagram.jpeg)
+![In-game diagram flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/In_game_diagram.jpeg)
 
 ## Win/Lose Screens
 
