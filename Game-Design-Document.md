@@ -41,7 +41,7 @@
 
 
 # Overview 
-
+(20min) (30% stroy, 50% quest, 20% lobby)
 # Game Pillars
 These are the main ideas about our game:
 
@@ -73,8 +73,10 @@ This Safe Zone has four  functionalities:
 
 ![Lobby](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Lobby%20Diagram.png)
 ## Home
-
+This is the safest zone in the game, the music and the art must represent it to transmit calm to player. Here, player will respawn every time he abort mission or die. Also, he can save their progress.
+ 
 ## Shop
+This zone is where the player will transform the rewards (coins) into improves
 
 ## Quest Zone
 
