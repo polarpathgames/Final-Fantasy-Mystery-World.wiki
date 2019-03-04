@@ -31,9 +31,11 @@ Square Enix
 
 # History of the game
 The rumors of the development of the game began since Square announced its agreement with Nintendo by which games of the Final Fantasy saga would reappear in the consoles of this company. The Tactics Advance development team, Product Development Division-4, was built with the workers of Quest Corporation and began working on the game in February 2002. Although initially it was planned to make a new version of PlayStation's Final Fantasy Tactics, finally it was decided to create a new story and add several significant changes in the general approach of the game to make it more in line with the users of the Game Boy Advance portable console. 
+
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_A2_Grimoire_of_the_Rift.jpg)
 
 Final Fantasy Tactics Advance uses the game system of Final Fantasy Tactics, but introducing several important changes, such as the fully editable Ivalice map. The graphics of the game are very colorful and detailed despite the fact that both the scenarios and the characters are made entirely by sprites. In Japan, the story of Final Fantasy Tactics Advance made the jump to the radio through a radio soap opera. "Final Fantasy Tactics Advance Radio Edition" was broadcast on four Japanese radio stations from January to March 2003 and was later commercialized on four CD. The game produced a direct sequel entitled: Final Fantasy Tactics A2: Grimoire of the Rift. 
+
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_AdvanceRadio%20Edition.jpeg)
 
 | Developer | Square Enix |
