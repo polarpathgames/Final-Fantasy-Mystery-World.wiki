@@ -1,24 +1,24 @@
 # Workflows used during pre-production, alpha and beta
 
 ## Bug fixing workflow
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/QA%20Workflow.jpg)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/QA/workflow.jpg)
 
 ## Quality Testing workflow
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Quality%20testing%20diagram.jpg)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/QA/quality_testing_diagram.jpg)
 
 ## Weekly QA workflow
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Weekly%20QA%20process.jpg)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/QA/weekly_process.jpg)
 
 # Software to be used
 We will use Github Issues, the integrated tool of Github. It’s the best option to choose because of the easy and intuitive use. Also fits perfectly with the team size and project that we are doing. 
 
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/68747470733a2f2f696d672e736b697463682e636f6d2f32303131303830392d6d73686a36626d39326e3335363469666e6679747468627032392e6a7067.jpg)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/QA/github_issues.jpg)
 
 To report a bug case we will use a template that will be displayed when the new issue button is clicked. Then you can assign who has to fix the bug, put different labels, and the milestone which phase the project is currently on.
 
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Screenshot_3.png)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/QA/issues.png)
 
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Screenshot_1.png)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/QA/issue_bug_report.png)
 
 # Milestone delivery protocol
 A week before the milestone delivery there will be a Quality Test made by people outside the team. Only additions strictly necessary for the correct functioning of the game will be added in the milestone in which the project is currently on. All insubstantial improvements will be discarded to avoid possible major bugs.
@@ -58,7 +58,7 @@ Using the template will be useful to keep on track how the game evolves.
 **Additional comments:** Extra comments that the QA manager should know.
 
 ## Labels
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Screenshot_2.png)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/QA/bug_tags.png)
 
 **A Blocker:** This bug prevents player from progression during gameplay (crash, hang, blocked elements)
 
@@ -87,7 +87,7 @@ Using the template will be useful to keep on track how the game evolves.
 **Won't fix:** The bug works how it should, or it's acceptable
 
 ## Other
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Screenshot_4.png)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/QA/other_tags.png)
 
 **Assignees:** Who in the team will fix the bug.
 
