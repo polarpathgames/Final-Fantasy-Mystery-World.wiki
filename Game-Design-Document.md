@@ -5,12 +5,12 @@
   + [Game Pillars](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#game-pillars)
     + [Selling Points](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#selling-points)
   + [Narrative Structure](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#narrative-structure)
+  + [Game Loop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#game-loop)
   + [Lobby Shuttle - Safe Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#lobby-shuttle---safe-zone)
     + [Home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#home)
     + [Shop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#shop)
     + [Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#quest-zone)
     + [Return Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#return-quest-zone)
-  + [Game Loop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#game-loop)
   + [Quests Flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#quests-flow)
   + [Gameplay Features](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#gameplay-features)
     + [Win/Lose Condition](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#winlose-condition)
@@ -60,7 +60,15 @@
 
 # Narrative Structure
 
-# Lobby Shuttle - Safe Zone
+# Game Loop
+This is the Engage System, designed to approach user to an unstoppable player progression.
+
+![Game loop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Engage_System.png)
+
+# Lobby Shuttle
+
+The Lobby is a Safe Zone, that means that player can not die o lose Health Points there. Also, unlike inside Quests the movement is absolutely free, there is no grid.
+
 
 ## Home
 
@@ -69,11 +77,6 @@
 ## Quest Zone
 
 ## Return Quest Zone
-
-# Game Loop
-This is the Engage System, designed to approach user to an unstoppable player progression.
-
-![Game loop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Engage_System.png)
 
 # Quests Flow
 This will be the player navigation during the Gameplay.
