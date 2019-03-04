@@ -67,9 +67,11 @@ This is the Engage System, designed to approach user to an unstoppable player pr
 
 # Lobby Shuttle
 
-The Lobby is a Safe Zone, that means that player can not die o lose Health Points there. Also, unlike inside Quests the movement is absolutely free, there is no grid.
+The Lobby is a Safe Zone, that means that player can not die o lose Health Points there. Also, unlike inside Quests the movement is absolutely free, there is no grid. The biggest part of the story elapses here.
 
+This Safe Zone has four  functionalities:
 
+![Lobby](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Lobby%20Diagram.png)
 ## Home
 
 ## Shop
