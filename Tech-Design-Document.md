@@ -223,7 +223,7 @@ Ifs "{" will be always in the same line that the condition.
 
 This UML is our main core code that will be extended. While developing the game, this UML will be changed for one specific for the entity sistem and another for the UI sistem.
 
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/BASICUML.png?raw=true)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/TDD/app_uml.png?raw=true)
 
 # Target Hardware
 
