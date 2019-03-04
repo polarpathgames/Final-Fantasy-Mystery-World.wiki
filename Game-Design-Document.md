@@ -1,121 +1,90 @@
 + [General Analysis of Final Fantasy Teactics Advance](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/GenerGeneral-Analysis-of-Final-Fantasy-Tactics-Advance)
   + [Game Design Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document)
 
-1.Overview 
+# Overview 
 
-
-2.Game Pillars
+# Game Pillars
 
 Narrative Quests
 Dynamic Turn System
 Lobby Shuttle
 
-2.1.Selling Points
+## Selling Points
 
 Art / audio
 Story
 Abilities to Kill Enemies
 Different types of Characters
 
-3.Narrative Structure
+# Narrative Structure
 
-4.Quests Flow
+# Quests Flow
 
+# Lobby Shuttle - Safe Zone
 
-5.Lobby Shuttle - Safe Zone
+## Home
 
-5.1.Home
+## Shop
 
-5.2.Shop
+## Quest Zone
 
-5.3.Quest Zone
+## Return Quest Zone
 
-5.4.Return Quest Zone
+# Game Loop
 
-6.Game Loop
+# Gameplay Features
 
+## Win/Lose Condition
 
+## Objectives
 
+## Introduction System
 
+## Movement System
 
-7.Gameplay Features
+## Combat System
 
-7.1.Win/Lose Condition
+## Stats
 
-7.2.Objectives
+### HP
 
-7.3.Introduction System
+### Manna
 
+### Damage
 
+### Miss hit
 
+## Enemies
 
+### PathFinding
 
+### Drops
 
+## Money
 
+## Experience
 
+## Items
 
+### Health potion
 
-7.4.Movement System
+### Mana potion
 
-7.5.Combat System
+### Abilities
 
+### Upgrade basic weapon
 
+# Maps
 
+# Polish
 
+## Character selection
 
+## Companion Pet
 
+# Learn to play
 
-
-7.6.Stats
-
-7.6.1.HP
-
-7.6.2.Manna
-
-7.6.3.Damage
-
-7.6.4.Miss hit
-
-7.7.Enemies
-
-7.7.1.PathFinding
-
-
-
-
-
-
-
-
-
-
-7.7.2.Drops
-
-7.8.Money
-
-7.9.Experience
-
-7.10.Items
-
-7.10.1.Health potion
-
-7.10.2.Mana potion
-
-7.10.3.Abilities
-
-7.10.4.Upgrade basic weapon
-
-8.Maps
-
-9.Polish
-
-9.1.Character selection
-
-9.2.Companion Pet
-
-10.Learn to play
-
-11.Controls
+# Controls
 
 · Left Joystick: Move -Player Movement between grid squares.
 · D-Pad: Change Direction -Rotate player Direction without losing turn.
