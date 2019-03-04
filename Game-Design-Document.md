@@ -44,12 +44,13 @@
 # Overview 
 
 # Game Pillars
+These are the main ideas about our game:
 
-* **Narrative Quests**
+* **Narrative Quests:** The Quest system is involved with the primary story, every Quest completed count up to finish the End Game.
 
-* **Dynamic Turn System**
+* **Dynamic Turn System:** When player is not at Lobby, he doesn't have free movement, so every movement/attack/item used will count turn, this be the same on enemies.
 
-* **Lobby Shuttle**
+* **Lobby Shuttle:** This is the central zone, where the player can travel to all other places: Shop, Home, Quests.
  
 ## Selling Points
 
