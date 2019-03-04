@@ -24,6 +24,18 @@ Sixth game of Fire Emblem's saga, developed by Intelligent Systems and published
 
 It was released a year after Final Fantasy Tactics Advance on the same console, but was only released in Japan. It has an art style so similar to Final Fantasy.
 
+### Fire Emblem: Rekka no Ken
+
+![Rekka](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Fire_Emblem_Rekka.jpg)
+
+The sequel of Fire Emblem: Fūin no Tsurugi has an especial feature because it was the first Fire Emblem that was released internationally. It follows the line of its predecessor, upgrading the graphics and adapting it to the international market that hadn't had any Fire Emblem game.
+
+### Front Mission 1st
+
+![Front Mission](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Front_Mission.jpg)
+
+A TRPG game made by Squaresoft to SNES in 1995. It consist in battles of mechas. Battles are turn based, like games mentioned before. It has remakes to other platforms like Nintendo DS and PlayStation.
+
 - Technical profile: hardware baseline (cpu, gpu, memory), original resolution, fps, etc.
 - Plot and narrative. Add screenshots as reference.
 
