@@ -7,6 +7,11 @@ Final Fantasy Mystery World is a Roguelike game based on Final Fantasy Tactics A
 Polar Path Games is a videogame company originated in the subject of "Project 2" in the second year of the university course in Terrassa, Catalonia, Spain, called: Design and Development of Videogames in CITM (UPC). We are a group of seven students full of illusion to make a great game. We already have participated in other smalls projects at university and also out of it. It is our first game that we make together and will we the biggest game we will made since now. Our objective is to make a funny game that makes you remember it for a long time. Breaking ice, Creating steps.
 
 ![Logo](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Home/LOGO.png)
+_(Team Logo)_
+
+![Team](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Home/Team.jpg)
+_(First row, from left to right: Marc Gálvez, Oriol Capdevila, Enric Pérez, Iván Ropero;_
+_Second row, from left to right: Christian Martínez, Nadine Gutiérrez, Lluís Moreu)_
 
 Each member has a role in the team, in order to cover all project responibilities.  Every member will specialize in its role, although, that is not significate we will help each others in other areas. Then, the roles distribution are:
 
