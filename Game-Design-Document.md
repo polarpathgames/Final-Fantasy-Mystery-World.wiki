@@ -136,11 +136,16 @@
 
 # Controls
 
-· Left Joystick: Move -Player Movement between grid squares.
-· D-Pad: Change Direction -Rotate player Direction without losing turn.
-· Start: Pause -Opens the menu to Exit, abort mission, return to game, and the global game options. 
-·Y: Inventory -Opens the menu to see the player info, and items
-·A: Interact/Attack -Will be activated when an interaction with objects or npc were required. If there is no interaction it is possible to attack with a basic
-·LT: Open Menu Abilities -If the player keeps "LT", a menu will open showing your Special Attacks
-·LT+Y/B/X/A: Choose a different Special Attack with Y/B/X/A.
+![Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Controls3.png)
+* **Left Joystick: Move** -Player Movement between grid squares.
+* **D-Pad: Change Direction** -Rotate player Direction without losing turn.
+* **Start: Pause** -Opens the menu to Exit, abort mission, return to game, and the global game options. 
+* **Y: Inventory** -Opens the menu to see the player info, and items
+* **A: Interact/Attack** -Will be activated when an interaction with objects or npc were required. If there is no interaction it is possible to attack with a basic
+* **LT: Open Menu Abilities** -If the player keeps "LT", a menu will open showing your Special Attacks
+* **LT+Y/B/X/A: Abilities** -Choose a different Special Attack with Y/B/X/A.
+
+
+***
+
 
