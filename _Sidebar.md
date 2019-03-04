@@ -1,4 +1,5 @@
 + [Home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki)
+
   + [Final Fantasy Mystery World](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki#final-fantasy-mystery-world)
   + [Team: Polar Path Games](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki#team-polar-path-games)
   + [Index](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki#index)
@@ -44,16 +45,11 @@
     + [Companion Pet](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#companion-pet)
   + [Learn to play](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#learn-to-play)
   + [Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controls)
-
 + [Art Bible](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Art-Bible)
-
 + [Audio Bible](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Audio-Bible)
 + [Tech Design Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document)
-
 + [User Interface Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/User-Interface-Document)
-
 + [QA Plan](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan)
-
 + [Production Plan](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan)
   + [General Calendar](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#general-calendar-of-work)
     + [Sprints](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#sprints)
