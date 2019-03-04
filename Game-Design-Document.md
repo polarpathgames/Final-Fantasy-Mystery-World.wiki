@@ -76,7 +76,7 @@ This Safe Zone has four  functionalities:
 This is the safest zone in the game, the music and the art must represent it to transmit calm to player. Here, player will respawn every time he abort mission or die. Also, he can save their progress.
  
 ## Shop
-This zone is where the player will transform the rewards (coins) into improves
+This zone is where the player will transform the rewards (coins), into character improves. See the available items and his definition [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
 
 ## Quest Zone
 
