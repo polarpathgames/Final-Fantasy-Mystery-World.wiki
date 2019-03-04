@@ -5,13 +5,13 @@
   + [Game Pillars](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#game-pillars)
     + [Selling Points](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#selling-points)
   + [Narrative Structure](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#narrative-structure)
-  + [Quests Flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#quests-flow)
   + [Lobby Shuttle - Safe Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#lobby-shuttle---safe-zone)
     + [Home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#home)
     + [Shop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#shop)
     + [Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#quest-zone)
     + [Return Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#return-quest-zone)
   + [Game Loop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#game-loop)
+  + [Quests Flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#quests-flow)
   + [Gameplay Features](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#gameplay-features)
     + [Win/Lose Condition](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#winlose-condition)
     + [Objectives](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#objectives)
@@ -60,8 +60,6 @@
 
 # Narrative Structure
 
-# Quests Flow
-
 # Lobby Shuttle - Safe Zone
 
 ## Home
@@ -72,12 +70,25 @@
 
 ## Return Quest Zone
 
-
 # Game Loop
 This is the Engage System, designed to approach user to an unstoppable player progression.
 
 ![Game loop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Engage_System.png)
 
+# Quests Flow
+This will be the player navigation during the Gameplay.
+
+![QuestFlow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Quest%20Flow%20Diagram.png)
+
+Starting from "Introduction Quest", where player will know the basic knowledge to be prepared for start the real game.
+
+After improve himself on the lobby, the First Quest will start. Here...
+
+After improve himself on the lobby, the Second Quest will start. Here...
+
+After improve himself on the lobby, the Third Quest will start. Here...
+
+Finnnaly there will come the End Game, where...
 # Gameplay Features
 
 ## Win/Lose Condition
