@@ -8,26 +8,24 @@ Other important aspect is the team composition. Each member will have differents
 
 We will analyze some similar games that came out in the same time, style or gender.
 
+### Fire Emblem: Ankoku Ryū to Hikari no Tsurugi
+
+![Fire Emblem Ankoku](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Fire_Emblem_Ankoku.jpg)
+
+First game of Fire Emblem's saga. Developed by _Intelligent Systems_ and _Nintendo_, and released only in Japan on NES. That game starts the TRPG genre on videogames. It makes a gameplay base that will follow all Fire Emblem's saga.
+
+Its gameplay consist in player moves the army through screens, moving in a orthogonal grid. Battle is turn based, where player moves and attack opponent's army. When player attacks an enemy, a screen appears with an individual battle with the two opponents. Each character class has an unique functions during the battle. When a character makes an action, will gain experience, every 100 exp will raise a level, increasing its stats.
+
 ### Fire Emblem: Fūin no Tsurugi
 
-![Fire Emblem Fuin](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Fire_Emblem_F%C5%ABin_no_Tsurugi.jpg)
+![Fire Emblem Fuin](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Fire_Emblem_Fuin_no_Tsurugi.jpg)
 
-Sixth game of Fire Emblem's saga, developed by Intelligent Systems and published by Nintendo in Game Boy Advance. It was released a year after Final Fantasy Tactics Advance on the same console, but was only released in Japan. It conserve the core gameplay of Fire Emblem, a turn based rpg that player controls an army and have to battle across Elibe.
+Sixth game of Fire Emblem's saga, developed by Intelligent Systems and published by Nintendo in Game Boy Advance. It conserve the core gameplay of Fire Emblem, a turn based rpg that player controls an army and have to battle across Elibe.
 
-Player moves the army through screens, moving in a orthogonal grid. Battle is a turn based, where player moves and attack opponent's army. When player attacks an enemy, a screen appears with an individual battle with the two opponents.
+It was released a year after Final Fantasy Tactics Advance on the same console, but was only released in Japan. It has an art style so similar to Final Fantasy.
 
-- Genre, compare to similar games, market positioning.
-TRPG(Tactical rpg)
-spin-off
-turnos
-Buy quest and equip -> Complete quest -> Get rewards(ability points and coins.
-Juez de batalla con diferentes leyes
-Caminos distintos
 - Technical profile: hardware baseline (cpu, gpu, memory), original resolution, fps, etc.
-- History of the game: Original creators, versions, date of release, hardware, etc.
-Square Enix
 - Plot and narrative. Add screenshots as reference.
-
 
 # History of the game
 The rumors of the development of the game began since Square announced its agreement with Nintendo by which games of the Final Fantasy saga would reappear in the consoles of this company. The Tactics Advance development team, Product Development Division-4, was built with the workers of Quest Corporation and began working on the game in February 2002. Although initially it was planned to make a new version of PlayStation's Final Fantasy Tactics, finally it was decided to create a new story and add several significant changes in the general approach of the game to make it more in line with the users of the Game Boy Advance portable console. 
