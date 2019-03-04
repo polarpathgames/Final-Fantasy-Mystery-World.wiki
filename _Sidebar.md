@@ -4,7 +4,9 @@
   + [Index](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki#index)
   + [Social Media](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki#social-media)
   + [License](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki#license)
+
 + [General Analysis of Final Fantasy Teactics Advance](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/General-Analysis-of-Final-Fantasy-Tactics-Advance)
+
 + [Game Design Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document)
   + [Overview](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#overview)
   + [Game Pillars](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#game-pillars)
@@ -44,11 +46,17 @@
     + [Companion Pet](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#companion-pet)
   + [Learn to play](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#learn-to-play)
   + [Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controls)
+
 + [Art Bible](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Art-Bible)
+
 + [Audio Bible](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Audio-Bible)
+
 + [Tech Design Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document)
+
 + [User Interface Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/User-Interface-Document)
+
 + [QA Plan](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan)
+
 + [Production Plan](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan)
   + [General Calendar](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#general-calendar-of-work)
     + [Sprints](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#sprints)
