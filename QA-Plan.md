@@ -41,21 +41,21 @@ Using the template will be useful to keep on track how the game evolves.
 
 # Bug properties
 
-Summary of the bug: A resume of the bug behavior.
+**Summary of the bug:** A resume of the bug behavior.
 
-Type: Which part of the project belongs to (Audio, UI, Enemies, Player,...).
+**Type:** Which part of the project belongs to (Audio, UI, Enemies, Player,...).
 
-Steps to reproduce the behavior: All the process to reproduce the bug explaining all the actions with detail.
+**Steps to reproduce the behavior:** All the process to reproduce the bug explaining all the actions with detail.
 
-Expected behavior: What really should happen in the game. 
+**Expected behavior:** What really should happen in the game. 
 
-Actual behavior: What actually happens.
+**Actual behavior:** What actually happens.
 
-Build: Current version of the game.
+**Build:** Current version of the game.
 
-Date: Which day the bug is submitted.
+**Date:** Which day the bug is submitted.
 
-Additional comments: Extra comments that the QA manager should know.
+**Additional comments:** Extra comments that the QA manager should know.
 
 ## Labels
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Screenshot_2.png)
