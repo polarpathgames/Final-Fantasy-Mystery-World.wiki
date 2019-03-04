@@ -47,3 +47,14 @@ Final Fantasy Tactics Advance uses the game system of Final Fantasy Tactics, but
 |**Theme**|Fantasy|
 |**Series**|Final Fantasy|
 
+# Technical profile
+* **Resolution:** 240 × 160 pixels (3:2 aspect ratio)
+
+* **Power:** 2× AA batteries 15 hours of battery life
+
+* **CPU:** 16.8 MHz 32-bit ARM7TDMI with embedded memory. 8.4 or 4.2 MHz Sharp LR35902
+
+* **RAM** 32 kilobyte + 96 kilobyte VRAM (internal to the CPU), 256 kilobyte DRAM (outside the CPU).
+
+* **Sound:** Dual 8-bit DAC for stereo sound
+
