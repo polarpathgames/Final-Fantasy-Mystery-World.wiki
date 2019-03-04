@@ -37,7 +37,6 @@
   + [Polish](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#polish)
     + [Character selection](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#character-selection)
     + [Companion Pet](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#companion-pet)
-  + [Learn to play](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#learn-to-play)
   + [Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controls)
 
 
@@ -148,9 +147,6 @@ Finnaly, there will come the End Game, where...
 ## Character selection
 
 ## Companion Pet
-
-
-# Learn to play
 
 
 # Controls
