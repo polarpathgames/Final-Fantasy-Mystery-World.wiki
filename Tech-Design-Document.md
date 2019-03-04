@@ -174,7 +174,7 @@ When declaring a variable, initialze it:
 
 * Enum class init to NONE
 
-`PlayerState player_state = NONE;`
+`PlayerState player_state = PlayerState::NONE;`
 
 * Bool init to false
 
