@@ -36,9 +36,6 @@ The sequel of Fire Emblem: Fūin no Tsurugi has an especial feature because it w
 
 A TRPG game made by Squaresoft to SNES in 1995. It consist in battles of mechas. Battles are turn based, like games mentioned before. It has remakes to other platforms like Nintendo DS and PlayStation.
 
-- Technical profile: hardware baseline (cpu, gpu, memory), original resolution, fps, etc.
-- Plot and narrative. Add screenshots as reference.
-
 # History of the game
 The rumors of the development of the game began since Square announced its agreement with Nintendo by which games of the Final Fantasy saga would reappear in the consoles of this company. The Tactics Advance development team, Product Development Division-4, was built with the workers of Quest Corporation and began working on the game in February 2002. Although initially it was planned to make a new version of PlayStation's Final Fantasy Tactics, finally it was decided to create a new story and add several significant changes in the general approach of the game to make it more in line with the users of the Game Boy Advance portable console. 
 
@@ -71,3 +68,9 @@ Final Fantasy Tactics Advance uses the game system of Final Fantasy Tactics, but
 * **Sound:** Dual 8-bit DAC for stereo sound
 
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Game_Boy_Advance.jpg)
+
+# Plot
+
+Marche Radiuju is a new student and resident of San Ivalice. On school's first day he met, in a snowball fight, Ritz Malheur and Mewt Randell. Marche's friends talks about they own problems, for example, Mewt is motherless and Ritz is ashamed that her hair is naturally white. After school, Mewt discovers in an old book store an old tome containing a strange inscription, and they met to read it in the afternoon, with also Marche's brother, Doned Radiuju, that can't walk for his illness. After reading it, Marche wakes up the next day in a magical world of Ivalice, a world created with Mewt ideas. Marche is separated from his friends and start the way to go back home. His other friends discover that this world is a fantasy world created to fulfill his wishes, for example, Ritz doesn't has white hair, Doned can walk and Mewt has met again with his mother.
+
+Queen Remedi is Mewt's mother, she is the Queen of Ivalice. To return to the real world, Marche has to destroy crystals that are in Ivalice and defeat Queen Remedi's real form, Li-Grim. Marche let the rest of its friends know that they can not live forever in that world, and have to overcome their problems in the real world. Thanks to the destruction of the crystals and the defeat of Li-Grim, the group becomes stronger and they learn to live happily with their own real situation, accepting themselves.
