@@ -45,16 +45,18 @@
 
 # Game Pillars
 
-Narrative Quests
-Dynamic Turn System
-Lobby Shuttle
+* **Narrative Quests**
 
+* **Dynamic Turn Sy`stem**
+
+* **Lobby Shuttle**
+ 
 ## Selling Points
 
-Art / audio
-Story
-Abilities to Kill Enemies
-Different types of Characters
+> 1. Art / audio
+> 1. Story
+> 1. Abilities to Kill Enemies
+> 1. Different types of Characters
 
 # Narrative Structure
 
@@ -70,7 +72,9 @@ Different types of Characters
 
 ## Return Quest Zone
 
+
 # Game Loop
+
 
 # Gameplay Features
 
@@ -94,11 +98,13 @@ Different types of Characters
 
 ### Miss hit
 
+
 ## Enemies
 
 ### PathFinding
 
 ### Drops
+
 
 ## Money
 
@@ -114,7 +120,9 @@ Different types of Characters
 
 ### Upgrade basic weapon
 
+
 # Maps
+
 
 # Polish
 
@@ -122,7 +130,9 @@ Different types of Characters
 
 ## Companion Pet
 
+
 # Learn to play
+
 
 # Controls
 
@@ -133,3 +143,4 @@ Different types of Characters
 ·A: Interact/Attack -Will be activated when an interaction with objects or npc were required. If there is no interaction it is possible to attack with a basic
 ·LT: Open Menu Abilities -If the player keeps "LT", a menu will open showing your Special Attacks
 ·LT+Y/B/X/A: Choose a different Special Attack with Y/B/X/A.
+
