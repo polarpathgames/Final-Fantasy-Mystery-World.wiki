@@ -73,10 +73,13 @@ This Safe Zone has four  functionalities:
 
 ![Lobby](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Lobby%20Diagram.png)
 ## Home
-This is the safest zone in the game, the music and the art must represent it to transmit calm to player. Here, player will respawn every time he abort mission or die. Also, he can save their progress.
+This is the safest zone in the game, the music and the art must transmit calm to player. Here, player will respawn every time he abort mission or die. Also, he can save their progress if he want.
  
 ## Shop
-This zone is where the player will transform the rewards (coins), into character improves. See the available items and his definition [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
+This zone is where the player will transform the rewards (coins), into character improves with buyable items.
+
+See the available items and his definition [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
+
 
 ## Quest Zone
 
