@@ -58,3 +58,4 @@ Final Fantasy Tactics Advance uses the game system of Final Fantasy Tactics, but
 
 * **Sound:** Dual 8-bit DAC for stereo sound
 
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Game_Boy_Advance.jpg)
