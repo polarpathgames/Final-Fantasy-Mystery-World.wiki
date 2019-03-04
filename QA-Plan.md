@@ -23,7 +23,7 @@ To report a bug case we will use a template that will be displayed when the new 
 # Milestone delivery protocol
 A week before the milestone delivery there will be a Quality Test made by people outside the team. Only additions strictly necessary for the correct functioning of the game will be added in the milestone in which the project is currently on. All insubstantial improvements will be discarded to avoid possible major bugs.
 
-Two days before the delivery date, the game should be ready for delivery. In those last two days, QA tests will be carried out to polish the final build as much as possible. Each time a substantial amount of bugs are fixed a new build will be made.
+Two days before the delivery date, the game should be ready for delivery. In those last two days, the team will enter in the Stabilization Phase, there won't be new elements added to the game and QA tests will be carried out to polish the final build as much as possible. Each time a substantial amount of bugs are fixed a new build will be made.
 
 When the game is in alpha or beta phases the QA sessions will be performed by 4 members instead of 2. Each bug fixed will pass one extra examination by the lead, so first the QA manager will verify that the bug has been fixed correctly and then the lead will do the same process.
 
