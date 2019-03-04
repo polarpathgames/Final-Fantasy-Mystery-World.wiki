@@ -50,7 +50,7 @@
 + [Tech Design Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document)
 + [User Interface Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/User-Interface-Document)
 + [QA Plan](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan)
-  + [Workflows used during pre-production, alpha and beta](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan#workflows-used-during-pre-production,-alpha-and-beta)
+  + [Workflows used](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan#workflows-used-during-pre-production,-alpha-and-beta)
     + [Bug fixing workflow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan#bug-fixing-workflow)
     + [Quality Testing workflow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan#quality-testing-workflow)
     + [Weekly QA workflow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan#weekly-qa-workflow)
