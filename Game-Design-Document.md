@@ -130,12 +130,24 @@ All enemies are not going to be the same:
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
+
 ### PathFinding
+The non-static enemies will have a PathFinding System to find and follow player, the range to start following is the same as the camera vision, if the enemy is not static and is inside the camera range, he will follow player, thus, player will think enemies are coming for he all time.
 
 ### Drops
-
-
+The natural drop is the Gold. The probability of the drop when enemy die is 40%. There will be enemies like medium and final bossses that the probability will be 100% drop. 
 ## Money
+The currency of the game are the Gold that drops the enemies when die, also, can be founded at the end of the level. Finnaly we want the player finish the level with enough money to buy an upgrade, so, the gold founded at the end will be automatically increased if the drops were very very poor. This is a hidden mechanic and player won't know about it.
 
 ## Experience
 
