@@ -10,7 +10,7 @@
     + [Home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#home)
     + [Shop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#shop)
     + [Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#quest-zone)
-    + [Return Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#return-quest-zone)
+    + [Return from Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#return-quest-zone)
   + [Quests Flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#quests-flow)
   + [Gameplay Features](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#gameplay-features)
     + [Win/Lose Condition](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#winlose-condition)
@@ -83,9 +83,9 @@ Map position: Up to the left. The shop is the most important zone of the lobby, 
 
 ## Quest Zone
 
-
 Map positionn: Up to right. 
-## Return Quest Zone
+
+## Return from Quest Zone
 This is only used to represent the hero came back. When player finish victoriously some quest will enter by this zone.
 
 Map position: Down to left. This is it because as heroes journey say, a structure situated down left means that he looks for an overcame past. It is also aligned to the Quest Zone, this is important because player has to feel the maximum ease to progress on.
