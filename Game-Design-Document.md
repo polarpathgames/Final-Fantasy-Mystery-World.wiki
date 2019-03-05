@@ -30,7 +30,7 @@
   + [Polish](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#polish)
     + [Character selection](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#character-selection)
     + [Companion Pet](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#companion-pet)
-  + [Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controls)
+  + [Controlls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controlls)
 
 
 # Overview 
@@ -200,7 +200,7 @@ The save method is going keep all variables like gold, hp, manna, damage, experi
 ## Companion Pet
 
 
-# Controls
+# Controlls
 
 ![Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Controls3.png)
 * **Left Joystick: Move** -Player Movement between grid squares.
