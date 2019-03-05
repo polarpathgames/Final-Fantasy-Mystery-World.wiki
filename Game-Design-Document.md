@@ -156,7 +156,7 @@ This is a resource to premet player scale in order to progress as new level enem
 
 * **Abilities:** The abilities become a must have if you want to enter to next quests. This slot can only be bought once time  
 
-|  IMAGE  |  NAME  |  SHOP COST |  DESCRIPTION |  SCALE DAMAGE | MANNA COST 
+|  IMAGE  |  NAME  |  DESCRIPTION |  SHOP COST |  SCALE DAMAGE | MANNA COST 
 | :----------: | :--------: | :--------------------: | :----: | :----: | :----: |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
