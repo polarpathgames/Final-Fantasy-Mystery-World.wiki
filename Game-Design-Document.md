@@ -180,7 +180,7 @@ This is a resource to premet player scale in order to progress as new level enem
 * **Upgrade weapon:** This item automatically will give us more damage as stat. It will cost 1500 Gold and give us +100 of Damage. This only can be bought once time.
 
 ## Save Properties
-The save method is going keep all variables like gold, hp, manna, damage, experiennce, level of the character. Also it will keep all the items that player has, and finnaly the point of the story/quests flow that player has arrived.
+The save method is going keep all variables like gold, hp, manna, damage, experiennce, level of the character. Also will keep the items that player has, and the point of the story/quests flow that player has arrived.
 
 # Maps
 
