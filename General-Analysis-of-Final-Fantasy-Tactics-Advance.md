@@ -70,6 +70,8 @@ Final Fantasy Tactics Advance uses the game system of Final Fantasy Tactics, but
 
 * **Sound:** Dual 8-bit DAC for stereo sound
 
+* **FPS:** Always it runs at 59.7 FPS, if the console can't run at 59.7 FPS the screen won't update fast enough.
+
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Game_Boy_Advance.jpg)
 
 # Plot
