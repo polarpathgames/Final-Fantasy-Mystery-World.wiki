@@ -109,13 +109,13 @@ Finnaly, there will come the End Game, where...
 
 ## Stats
 
-* **HP:** * The Health Points are basically the player life, if the number of HP becomes 0 or less, the player will die. These can be restaured in specific places on the map, or drinking HP potions. 
+* **HP:** The Health Points are basically the player life, if the number of HP becomes 0 or less, the player will die. These can be restaured in specific places on the map, or drinking HP potions. 
 
-* **Manna:** *  The Manna Points is like the energy that player has to throw abilities. It can be restaured in specific places on the map, or drinking Manna potions. Every single ability has different costs.
+* **Manna:** The Manna Points is like the energy that player has to throw abilities. It can be restaured in specific places on the map, or drinking Manna potions. Every single ability has different costs.
 
-* **Damage:** * The number of Damage is the Health Points that losses the one who receives the basic hit, the abilities damage will scale differently depending on what ability is used.
+* **Damage:** The number of Damage is the Health Points that losses the one who receives the basic hit, the abilities damage will scale differently depending on what ability is used.
 
-* **Evasion:** * Is the probably to miss one hit, the global game evasion is 10% in all cases. This stat is going to be applicated to all entity that can attack.  
+* **Evasion:** Is the probably to miss one hit, the global game evasion is 10% in all cases. This stat is going to be applicated to all entity that can attack.  
 
 All these states will increase as the player level up, but evasion will keep in 10%. 
 
