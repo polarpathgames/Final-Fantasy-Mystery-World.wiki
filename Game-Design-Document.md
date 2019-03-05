@@ -95,6 +95,8 @@ After improving himself in the lobby, the Second Quest will start. Here...
 After improving himself in the lobby, the Third Quest will start. Here...
 
 Finnaly, there will come the End Game, where...
+
+All map quests can be repeated to give player the oportunity to train his character. Obiously the reward quests will not be given another time.
 # Gameplay Features
 
 ## Win/Lose Condition
@@ -124,16 +126,16 @@ This kind of entities will be founded on Quests. These are distributed by the ma
 
 All enemies are not going to be the same:
 
-|  IMAGE  |  NAME  |  DESCRIPTION  |  HP |  DAMAGE | GOLD DROP  |  QUEST WHERE IT IS FOUND
+|  IMAGE  |  NAME  |  DESCRIPTION  |  HP |  DAMAGE | GOLD DROP  | XP |  QUEST WHERE IT IS FOUND
 | :----------: | :--------: | :--------------------: | :----: | :----: | :----: | :------: |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 150 | 3 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy3.png) | Queen Remedi| Medium Boss, she can heal himself|350 | 60-65 | 250-500 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy4.png) | King Ifrit| Medium Boss, range and area damage|500 | 90-115 | 500 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy5.png) | God Ardrammalech| Final Boss, 3 kind of special attacks, teletransport, summon Carnivor plants|500 | 90-115 | 500 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 |150 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 |50 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy3.png) | Queen Remedi| Medium Boss, she can heal himself|350 | 60-65 | 250-500 |500 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy4.png) | King Ifrit| Medium Boss, range and area damage|500 | 90-115 | 500 |1000 | 2 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy5.png) | God Ardrammalech| Final Boss, 3 kind of special attacks, teletransport, summon Carnivor plants|500 | 90-115 | 500 |2000 | 3 |
 
 ### PathFinding
 The non-static enemies will have a PathFinding System to find and follow player, the range to start following is the same as the camera vision, if the enemy is not static and is inside the camera range, he will follow player, thus, player will think enemies are coming for he all time.
@@ -144,7 +146,7 @@ The natural drop is the Gold. The probability of the drop when enemy die is 40%.
 The currency of the game are the Gold that drops the enemies when die, also, can be founded at the end of the level. Finnaly we want the player finish the level with enough money to buy an upgrade, so, the gold founded at the end will be automatically increased if the drops were very very poor. This is a hidden mechanic and player won't know about it.
 
 ## Experience
-
+This is a resource to premet player scale in order to progress as new level enemies. Thus we give an advanntage to people who repeat map quests, obtaining more experience will increase character level and thus stats, so the next quest won't be so difficult. 
 ## Items
 
 ### Health potion
