@@ -72,13 +72,13 @@ This zone is where the player will transform the rewards (coins), into character
 
 See the available items and his definition [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
 
-Map position: Up to the left. The shop is the most important zone of the lobby, so we must give to player the maximum visibility on isometric. Is also situated here because according to the "heroes trip" when structure is situated up to left it means that hero looks at the difficulty past, and here is when decide buy items to superate it.
+Map position: Up to the left. The shop is the most important zone of the lobby, so we must give to player the maximum visibility on isometric. Is also situated here because according to the "heroes journey" when structure is situated up to left it means that hero looks at the difficulty past, and here is when decide buy items to superate it.
 ## Quest Zone
 
 ## Return Quest Zone
 This is only used to represent the hero came back. When player finish victoriously some quest will enter by this zone.
 
-Map position: Down to left. This is it because as heroes trip say, a structure situated down left means that he looks for an overcame past. It is also aligned to the Quest Zone, this is important because player has to feel the maximum ease to progress on.
+Map position: Down to left. This is it because as heroes journey say, a structure situated down left means that he looks for an overcame past. It is also aligned to the Quest Zone, this is important because player has to feel the maximum ease to progress on.
 
 # Quests Flow
 This will be the player navigation during the Gameplay.
