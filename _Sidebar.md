@@ -16,7 +16,7 @@
     + [Home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#home)
     + [Shop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#shop)
     + [Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#quest-zone)
-    + [Return Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#return-quest-zone)
+    + [Return from Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#return-quest-zone)
   + [Game Loop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#game-loop)
   + [Gameplay Features](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#gameplay-features)
     + [Win/Lose Condition](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#winlose-condition)
