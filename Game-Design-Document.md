@@ -123,7 +123,7 @@ This kind of entities will be founded on Quests. These are distributed by the ma
 All enemies are not going to be the same:
 
 |  IMAGE  |  NAME  |  DESCRIPTION  |  HP |  DAMAGE | GOLD DROP  | XP |  QUEST WHERE IT IS FOUND
-| :----------: | :--------: | :--------------------: | :----: | :----: | :----: | :------: |
+| :----------: | :--------: | :--------------------: | :----: | :----: | :----: | :------: |:--------------: |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 150 | 3 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
@@ -155,10 +155,10 @@ This is a resource to premet player scale in order to progress as new level enem
 
 |  IMAGE  |  NAME  |  SHOP COST |  DESCRIPTION |  SCALE DAMAGE | MANNA COST 
 | :----------: | :--------: | :--------------------: | :----: | :----: | :----: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_A2_Grimoire_of_the_Rift.jpg) | Sample Text | Sample Text| 300| 1.5 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_A2_Grimoire_of_the_Rift.jpg) | Sample Text | Sample Text| 300| 1.5 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_A2_Grimoire_of_the_Rift.jpg) | Sample Text | Sample Text| 300| 1.5 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_A2_Grimoire_of_the_Rift.jpg) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
 
 
 * **Upgrade weapon:** This item automatically will give us more damage as stat. It will cost 1500 Gold and give us +100 of Damage. This only can be bought once time.
