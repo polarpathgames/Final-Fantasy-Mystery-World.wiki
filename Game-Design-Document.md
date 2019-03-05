@@ -138,6 +138,9 @@ The non-static enemies will have a PathFinding System to find and follow player,
 
 ### Drops
 The natural drop is the Gold. The probability of the drop when enemy die is 40%. There will be enemies like medium and final bossses that the probability will be 100% drop. 
+
+When the drop stay on the floor, player can pick up it moving just foreward as the gif shows.
+![Drop System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Drop_System.gif) 
 ## Money
 The currency of the game are the Gold that drops the enemies when die, also, can be founded at the end of the level. Finnaly we want the player finish the level with enough money to buy an upgrade, so, the gold founded at the end will be automatically increased if the drops were very very poor. This is a hidden mechanic and player won't know about it.
 
