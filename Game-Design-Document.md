@@ -107,9 +107,9 @@ All map quests can be repeated to give player the oportunity to train his charac
 
 ## Stats
 
-* **HP:** The Health Points are basically the player life, if the number of HP becomes 0 or less, the player will die. These can be restaured in specific places on the map, or drinking HP potions. 
+* **HP:** The Health Points are basically the player life, if the number of HP becomes 0 or less, the player will die. These can be restaured in specific places on the map, or drinking HP potions. Finally, when player level up, his life will be recovered
 
-* **Manna:** The Manna Points is like the energy that player has to throw abilities. It can be restaured in specific places on the map, or drinking Manna potions. Every single ability has different costs.
+* **Manna:** The Manna Points is like the energy that player has to throw abilities. It can be restaured in specific places on the map, or drinking Manna potions. Every single ability has different costs. Finally, when player level up, his manna will be recovered
 
 * **Damage:** The number of Damage is the Health Points that losses the one who receives the basic hit, the abilities damage will scale differently depending on what ability is used.
 
