@@ -25,6 +25,7 @@
     + [Money](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#money)
     + [Experience](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#experience)
     + [Items](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
+    + [Save Properties](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#save-properties)
   + [Maps](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#maps)
   + [Polish](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#polish)
     + [Character selection](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#character-selection)
