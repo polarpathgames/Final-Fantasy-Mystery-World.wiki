@@ -230,7 +230,20 @@ This UML is our main core code that will be extended. While developing the game,
 
 ### Minimum Requirements
 
+**Operating System:** Windows 10 x32
+**Processor:** i3 2600 CPU 3.4GHz
+**Video:** Integred
+**Memory:** 128 MB RAM
+**Storage:** 80 MB
+
 ### Recommended Requirements
+
+**Operating System:** Windows 10 x64
+**Processor:** i3 2600 CPU 3.4GHz
+**Video:** Integred
+**Memory:** 128 MB RAM
+**Storage:** 80 MB
+
 
 # Performance Budgets
 
