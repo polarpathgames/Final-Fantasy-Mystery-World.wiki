@@ -115,6 +115,10 @@ All map quests can be repeated to give player the oportunity to train his charac
 ## Introduction System
 
 ## Movement System
+As we can see on the following gif, player can move 4 Directions on the isometric style: N,O,S,E. He can only move one box per turn, if the movement has done the turn is out and other moving entities must do exactly like us. 
+![Movement System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Movement_System.gif)
+
+Do not confuse the basic movement with movement abilities. These can move player multiple slots if are used.
 
 ## Combat System
 
@@ -131,7 +135,7 @@ All map quests can be repeated to give player the oportunity to train his charac
 All these stats will increase as the player level up, but evasion will keep in 10% always. 
 
 ## Enemies
-This kind of entities will be founded on Quests. These are distributed by the map level, put strategically. If 50% of enemies are killed, the level are going to spawn randomly so many, in such way to keep player always alert.
+This kind of entities will be founded on Quests. These are distributed by the map level, put strategically. If 50% of all the enemies are killed, the level are going to spawn randomly so many, in such way to keep player always alert.
 
 All enemies are not going to be the same:
 
@@ -147,7 +151,7 @@ All enemies are not going to be the same:
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy5.png) | God Ardrammalech| Final Boss, 3 kind of special attacks, teletransport, summon Carnivor plants|500 | 90-115 | 500 |2000 | 3 |
 
 ### PathFinding
-The non-static enemies will have a PathFinding System to find and follow player, the range to start following is the same as the camera vision, if the enemy is not static and is inside the camera range, he will follow player, thus, player will think enemies are coming for he all time.
+The non-static enemies will have a PathFinding System to find and follow player, the range to start following is the same as the camera vision, if the enemy is not static and is inside the camera range, he will follow player, thus, player will think enemies are coming for he all time. 
 
 ### Drops
 The natural drop is the Gold. The probability of the drop when enemy die is 40%. There will be enemies like medium and final bossses that the probability will be 100% drop. 
