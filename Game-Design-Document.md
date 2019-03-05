@@ -38,7 +38,7 @@
 # Game Pillars
 These are the main ideas about our game:
 
-* **Narrative Quests:** The Quest system is involved with the primary story, every Quest completed count up to finish the End Game.
+* **Narrative Quests:** The Quest system is involved with the primary story, every Quest completed count up to finish the End Game. The entire narrative will follow the hero's journey. 
 
 * **Dynamic Turn System:** When player is not at Lobby, he doesn't have free movement, so every movement/attack/item used will count turn, this be the same on enemies.
 
