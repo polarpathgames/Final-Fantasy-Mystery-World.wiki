@@ -244,11 +244,11 @@ This UML is our main core code that will be extended. While developing the game,
 
 **Operating System:** Windows 10 x64
 
-**Processor:** i3 2600 CPU 3.4GHz
+**Processor:** i7 CPU @ 2.80GHz
 
-**Video:** Integred
+**Video:** Gigabyte GeForce GT 730 2GB GDDR5
 
-**Memory:** 128 MB RAM
+**Memory:** 2 GB RAM
 
 **Storage:** 80 MB
 
