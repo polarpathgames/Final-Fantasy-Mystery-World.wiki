@@ -64,17 +64,26 @@ The Lobby is a Safe Zone, that means that player can not die o lose Health Point
 This Safe Zone has four  functionalities:
 
 ![Lobby](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Lobby%20Diagram.png)
+
 ## Home
 This is the safest zone in the game, the music and the art must transmit calm to player. Here, player will respawn every time he abort mission or die. Also, he can save their progress if he want.
  
+![Home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Home.png)
+
+To see save method go [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#save-properties)
 ## Shop
 This zone is where the player will transform the rewards (coins), into character improves with buyable items.
+
+![Shop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Shop.png)
 
 See the available items and his definition [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
 
 Map position: Up to the left. The shop is the most important zone of the lobby, so we must give to player the maximum visibility on isometric. Is also situated here because according to the "heroes journey" when structure is situated up to left it means that hero looks at the difficulty past, and here is when decide buy items to superate it.
+
 ## Quest Zone
 
+
+Map positionn: Up to right. 
 ## Return Quest Zone
 This is only used to represent the hero came back. When player finish victoriously some quest will enter by this zone.
 
@@ -169,6 +178,8 @@ This is a resource to premet player scale in order to progress as new level enem
 
 * **Upgrade weapon:** This item automatically will give us more damage as stat. It will cost 1500 Gold and give us +100 of Damage. This only can be bought once time.
 
+## Save Properties
+The save method is going keep all variables like gold, hp, manna, damage, experiennce, level of the character. Also it will keep all the items that player has, and finnaly the point of the story/quests flow that player has arrived.
 
 # Maps
 
@@ -193,5 +204,3 @@ This is a resource to premet player scale in order to progress as new level enem
 
 
 ***
-
-
