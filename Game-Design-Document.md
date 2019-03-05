@@ -117,10 +117,19 @@ Finnaly, there will come the End Game, where...
 
 * **Evasion:** Is the probably to miss one hit, the global game evasion is 10% in all cases. This stat is going to be applicated to all entity that can attack.  
 
-All these states will increase as the player level up, but evasion will keep in 10%. 
+All these stats will increase as the player level up, but evasion will keep in 10% always. 
 
 ## Enemies
+This kind of entities will be founded on Quests. These are distributed by the map level, put strategically. If 50% of enemies are killed, the level are going to spawn randomly so many, in such way to keep player always alert.
 
+All enemies are not going to be the same:
+
+|  IMAGE  |  NAME  |  DESCRIPTION  |  HP |  DAMAGE | GOLD DROP  |  QUEST WHERE IT IS FOUND
+| :----------: | :--------: | :--------------------: | :----: | :----: | :----: | :------: |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png)| Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 3 |
 ### PathFinding
 
 ### Drops
