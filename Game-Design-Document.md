@@ -82,13 +82,16 @@ See the available items and his definition [here](https://github.com/polarpathga
 Map position: Up to the left. The shop is the most important zone of the lobby, so we must give to player the maximum visibility on isometric. Is also situated here because according to the "heroes journey" when structure is situated up to left it means that hero looks at the difficulty past, and here is when decide buy items to superate it.
 
 ## Quest Zone
+Here player has to select what quest will choose to go. If the quest is undone, a mark will be put on the UI to represent it. All quests can be repeated infinite times to pick up drops and upgrade character if is necessary.
 
-Map positionn: Up to right. 
+This zone is not a separete room as the last one, so there will be a sign that shuttle you up.
+
+Map positionn: Up to right. That position represents as the hero's joureny a dangerous future. Thus player will keep atenttion and see the Quest Zone as a respectful place.
 
 ## Return from Quest Zone
 This is only used to represent the hero came back. When player finish victoriously some quest will enter by this zone.
 
-Map position: Down to left. This is it because as heroes journey say, a structure situated down left means that he looks for an overcame past. It is also aligned to the Quest Zone, this is important because player has to feel the maximum ease to progress on.
+Map position: Down to left. This is because as heroes journey say, a structure situated down left means that he looks for an overcame past. It is also aligned to the Quest Zone, this is important because player has to feel the maximum ease to progress on.
 
 # Quests Flow
 This will be the player navigation during the Gameplay.
