@@ -115,10 +115,14 @@ All map quests can be repeated to give player the oportunity to train his charac
 ## Introduction System
 
 ## Movement System
-As we can see on the following gif, player can move 4 Directions on the isometric style: N,O,S,E. He can only move one box per turn, if the movement has done the turn is out and other moving entities must do exactly like us. 
+As we can see on the following gif, player can move 4 Directions on the isometric style: N,O,S,E. He can only move one box per turn, if the movement has done the turn is out and other moving entities must do exactly like us. The only control required to move player is the Left-Joystick.
 ![Movement System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Movement_System.gif)
 
 Do not confuse the basic movement with movement abilities. These can move player multiple slots if are used.
+
+On another hand, we have the opportunity to move the direction the player faces. To do this we must use the D-Pad of the controller. This will be usefull to know the direction that player are going to atack or throw an ability, that will not burn our turn as well.
+
+To check a scheme of the controllers click [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controlls)
 
 ## Combat System
 
