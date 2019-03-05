@@ -25,10 +25,6 @@
     + [Money](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#money)
     + [Experience](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#experience)
     + [Items](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
-      + [Health potion](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#health-potion)
-      + [Mana potion](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#mana-potion)
-      + [Abilities](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#abilities)
-      + [Upgrade basic weapon](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#upgrade-basic-weapon)
   + [Maps](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#maps)
   + [Polish](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#polish)
     + [Character selection](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#character-selection)
@@ -147,15 +143,25 @@ The currency of the game are the Gold that drops the enemies when die, also, can
 
 ## Experience
 This is a resource to premet player scale in order to progress as new level enemies. Thus we give an advanntage to people who repeat map quests, obtaining more experience will increase character level and thus stats, so the next quest won't be so difficult. 
+
 ## Items
+* **Backpack:** This will be a free gift from the owner's shop. This will give us the opportunity to keep items, the limitated space will be 5 slots only for potions, others items will be absorved by character.
 
-### Health potion
+* **Health potion:** This recipient will be sold for 250 Gold in the shop and will contain an elixir that restore the entire life.
 
-### Mana potion
+*  **Mana potion:** This recipient is likely the last one, will be sold for 250 Gold in the shop and will contain an elixir that restore the entire manna.
 
-### Abilities
+* **Abilities:** The abilities become a must have if you want to enter to next quests. This slot can only be bought once time  
 
-### Upgrade basic weapon
+|  IMAGE  |  NAME  |  SHOP COST |  DESCRIPTION |  SCALE DAMAGE | MANNA COST 
+| :----------: | :--------: | :--------------------: | :----: | :----: | :----: |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_A2_Grimoire_of_the_Rift.jpg) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_A2_Grimoire_of_the_Rift.jpg) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_A2_Grimoire_of_the_Rift.jpg) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_A2_Grimoire_of_the_Rift.jpg) | Sample Text | Sample Text| 300| 1.5 | 10 |
+
+
+* **Upgrade weapon:** This item automatically will give us more damage as stat. It will cost 1500 Gold and give us +100 of Damage. This only can be bought once time.
 
 
 # Maps
