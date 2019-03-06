@@ -132,7 +132,7 @@ The combat will be useful only when player enters in a quest. As the movement, t
 
 ![Combat System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Combat_System.gif)
 
-The basic attack is not the unique way to deal damage to other entities, there's one more, the special attacks named abilities as well. The way to throw one of these is opening the menu with LT and choosing one, this automatically will throw up. The range will vary according to the type of ability. You can see all abilities in the special attack table, showed [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#abilities)
+The basic attack is not the unique way to deal damage to other entities, there's one more, the special attacks named abilities as well. The way to throw one of these is opening the menu with LT and choosing one, this automatically will throw up. The range will vary according to the type of ability. You can see all abilities in the special attack table, showed [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
 
 
 ## Stats
