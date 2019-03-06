@@ -112,8 +112,13 @@ All map quests can be repeated to give player the oportunity to train his charac
 # Gameplay Features
 
 ## Win/Lose Condition
-
+(where we lose level quest(we can not lose game) and (when we win level quest and game)
 ## Objectives
+(1. Short-term objectives:
+
+2. Mid-term objectives: 
+
+3. Long-term objectives:)
 
 ## Introduction System
 
