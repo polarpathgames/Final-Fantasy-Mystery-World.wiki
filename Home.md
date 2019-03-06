@@ -31,7 +31,7 @@ Each member has a role in the team, in order to cover all project responibilitie
 
 ## Index
 
-  + [General Analysis of Final Fantasy Teactics Advance](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/GenerGeneral-Analysis-of-Final-Fantasy-Tactics-Advance)
+  + [General Analysis of Final Fantasy Teactics Advance](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/General-Analysis-of-Final-Fantasy-Tactics-Advance)
   + [Game Design Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document)
   + [Art Bible](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Art-Bible)
   + [Audio Bible](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Audio-Bible)
