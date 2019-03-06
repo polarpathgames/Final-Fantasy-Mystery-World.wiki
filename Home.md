@@ -13,7 +13,7 @@ _(Team Logo)_
 _(First row, from left to right: Marc Gálvez, Oriol Capdevila, Enric Pérez, Iván Ropero;_
 _Second row, from left to right: Christian Martínez, Nadine Gutiérrez, Lluís Moreu)_
 
-Each member has a role in the team, in order to cover all project responsabilities.  Every member will specialize in its role, although, that is not significate we will help each others in other areas. Then, the roles distribution are:
+Each member has a role in the team, in order to cover all project responsabilities.  Every member will specialize in its role, although, that is not significate we will help each others in other areas. Then, the roles distribution is:
 
 **Lead** - Christian Martínez de la Rosa [christt105](https://github.com/christt105)
 
