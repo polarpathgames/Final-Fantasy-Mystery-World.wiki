@@ -112,13 +112,8 @@ All map quests can be repeated to give player the oportunity to train his charac
 # Gameplay Features
 
 ## Win/Lose Condition
-(where we lose level quest(we can not lose game) and (when we win level quest and game)
+
 ## Objectives
-(1. Short-term objectives:
-
-2. Mid-term objectives: 
-
-3. Long-term objectives:)
 
 ## Introduction System
 
@@ -207,12 +202,21 @@ The save method is going keep all variables like gold, hp, manna, damage, experi
 # Maps
 
 
-# Polish
 
+# Polish
+ This is the stuff that will increase the "fun" component of our game. All ideas must go related with the Game Pillars, if not match this will be denominated not acceptable.
 ## Character selection
+This is an important polish content, the gameplay will be conditioned on which character is chosen.
+
+|  IMAGE  |  CLASS|  DESCRIPTION  |  HP |  MANNA| DAMAGE  
+| :---------: | :---: | :--------------------: | :----: | :----: | :----: |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Warrior| Has less manna but more life | 200 | 150 | 10|
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Mage| Has less life but more manna|100 | 300 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Archer| Has less life but more attack | 100 | 150 | 20 |
 
 ## Companion Pet
 
+The companion pet is an entity that will follow player every where. The skin of the companion will be the same all game.
 
 # Controlls
 
