@@ -261,4 +261,17 @@ Game will be running at 60 fps.
 
 # Version List
 
+This is what we will put in each different verison:
+
+* **0.1:** Main Menu (Start, options, exit), Player Movement, Loop Quest & Lobby
+* **0.2:** Player Basic Attack, Menu Habilities, Lobby Map & Shop & Home, Basic Enemy to kill
+* **0.3:** Pathfinding, Player Selection Menu
+* **0.4:** Audio & fx, Tutorial, Player Logic Death, Pause Menu
+* **0.5:** Basic In-Game UI, Quest 2, Shop Logic, All art 8 directions
+* **0.6:** Quest 3, Enemy Drops
+* **0.7:** Final Boss, Inventory
+* **0.8:** Fog of War, Balancing, More Audio & fx
+* **0.9:** Narrative Intro and Ending
+* **1.0:** Polish & fixing bugs
+
 # Build Method Delivery
