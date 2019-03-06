@@ -110,10 +110,16 @@ Finnaly, there will come the End Game, where...
 
 All map quests can be repeated to give player the oportunity to train his character. Obiously the reward quests will not be given another time.
 # Gameplay Features
+Here there are all Game Features that have to be considered to develop our game:
 
 ## Win/Lose Condition
-
+when we lose quest level (we can not lose game), when we win level quest and game
 ## Objectives
+1. Short-term objectives:
+
+2. Mid-term objectives: 
+
+3. Long-term objectives: 
 
 ## Introduction System
 
