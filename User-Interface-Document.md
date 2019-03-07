@@ -19,7 +19,9 @@ This menu has the following buttons:
 
 In order to let the player know which feature is selecting, a red icon will appear next to the current text.
 
-(HERE GOES THE MAIN MENU IMAGE AND OPTIONS)
+![Main Menu screen](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/main_menu.jpg)
+
+![Options screen](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/options_menu.jpg)
 
 Main menu diagram flow:
 
@@ -57,10 +59,10 @@ In-game diagram flow:
 
 In order to make a transition every time the player dies or abort a quest, the following screen will appear:
 
-(HERE GOES LOSE SCREEN)
+![Fail quest image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/fail_quest.jpg)
 
 ### Win screen
 
 As long as the player completes the game, the following screen will appear
 
-(HERE GOES WIN SCREEN)
+![End game image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/end_game.jpg)
