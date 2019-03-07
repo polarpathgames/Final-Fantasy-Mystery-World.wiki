@@ -52,6 +52,10 @@ These are the main ideas about our game:
 > 1. Different types of Characters
 
 # Narrative Structure
+In Final Fantasy Mystery World all starts when an evil creature escapes from the Final Fantasy kingdom.
+The player and his best friend will be involved in this conflict from the moment they are transported to that kingdom. When the player awakes there he meets a friendly creature, which informs him of the situation. His best friend is undercontrol of the most evil creature in the kingdom and the player will must rescue him and then return to the real world.
+
+It will be a dangerous and greatful adventure where the player way to think will change because of this new experience.
 
 # Game Loop
 This is the Engage System, designed to approach user to an unstoppable player progression.
