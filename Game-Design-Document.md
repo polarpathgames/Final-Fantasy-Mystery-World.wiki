@@ -239,6 +239,7 @@ The companion pet is an entity that will follow player every where. The skin of 
 * **A: Interact/Attack** -Will be activated when an interaction with objects or npc were required. If there is no interaction it is possible to attack with a basic
 * **LT: Open Menu Abilities** -If the player keeps "LT", a menu will open showing your Special Attacks
 * **LT+Y/B/X/A: Abilities** -Choose a different Special Attack with Y/B/X/A.
+* **RT: When clicked, only diagonal movement is permited. When it is up, only straight movement. 
 
 
 ***
