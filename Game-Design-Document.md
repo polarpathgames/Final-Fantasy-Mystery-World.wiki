@@ -72,12 +72,15 @@ This Safe Zone has four  functionalities:
 This is the safest zone in the game, the music and the art must transmit calm to player. Here, player will respawn every time he abort mission or die. Also, he can save their progress if he want.
  
 ![Home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Home.png)
+On this picture the green zone represents the walkeable tiles. Inside this there is an ENTER/EXIt square and the blue circle P1, that represents where the player respawn when abort or die. Finnaly the yellow slot that saves the game when the playe interacts.
 
 To see save method go [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#save-properties)
 ## Shop
 This zone is where the player will transform the rewards (coins), into character improves with buyable items.
 
 ![Shop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Shop.png)
+
+The green tiles shows the walkeable zone, and the yellow one open the shop UI, where player can buy items.
 
 See the available items and his definition [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
 
