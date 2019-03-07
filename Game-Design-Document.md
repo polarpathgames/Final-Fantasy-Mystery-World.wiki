@@ -1,3 +1,6 @@
+# Overview 
+(20min) (30% stroy, 50% quest, 20% lobby)
+
 # Game Design Document Index
 
 + [Game Design Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document)
@@ -32,9 +35,6 @@
     + [Companion Pet](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#companion-pet)
   + [Controlls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controlls)
 
-
-# Overview 
-(20min) (30% stroy, 50% quest, 20% lobby)
 # Game Pillars
 These are the main ideas about our game:
 
