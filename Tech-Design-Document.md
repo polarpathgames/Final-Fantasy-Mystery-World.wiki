@@ -260,13 +260,13 @@ Game will be running at 60 fps.
 # Branching Policy
 The code will be divided into 5 branches that will always be open:
 
-* The UI branch will be the one where everything related to it is programmed, due to the large amount of code it will entail.
+* The **UI** branch will be the one where everything related to it is programmed, due to the large amount of code it will entail.
 
-* The Art / Design branch will be the one where new animations, tests of design and everything related to art will be tried and done.
+* The **Art / Design** branch will be the one where new animations, tests of design and everything related to art will be tried and done.
 
-* The development branch will be the one where all the new game updates will be placed. Every time we have a new feature ready to be added it will go to that branch.
+* The **development** branch will be the one where all the new game updates will be placed. Every time we have a new feature ready to be added it will go to that branch.
 
-* The release branch will be the one where the delivery version is prepared. This will be where the majority of QA testing will occur.
+* The **release** branch will be the one where the delivery version is prepared. This will be where the majority of QA testing will occur.
 
 * Once the game version is considered optimal, the code will be passed to the **master branch** where the final delivery build will be made.
 
