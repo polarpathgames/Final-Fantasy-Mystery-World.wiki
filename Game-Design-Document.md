@@ -126,7 +126,8 @@ when we lose quest level (we can not lose game), when we win level quest and gam
 3. Long-term objectives: 
 
 ## Movement System
-As we can see on the following gif, player can move 4 Directions on the isometric style: N,O,S,E. He can only move one box per turn, if the movement has done the turn is out and other moving entities must do exactly like us. The only control required to move player is the Left-Joystick.
+As we can see on the following gif, player can move 4 Directions on the isometric style using the Left-Joystick: N,O,S,E. But, if player press "RT" button, when uses the Left-Joystick he are going to move diagonals: N-O, S-O, N-E, N-E. He can only move one box per turn, if the movement has done the turn is out and other moving entities can do the same patrons. 
+
 ![Movement System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Movement_System.gif)
 
 Do not confuse the basic movement with movement abilities. These can move player multiple slots if are used.
