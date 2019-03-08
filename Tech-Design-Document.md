@@ -291,3 +291,4 @@ This is what we will put in each different verison:
 * **1.0:** Polish & fixing bugs
 
 # Build Method Delivery
+We will use Appveyor to automatically make the builds. Each build will be drafted in the development branch and the delivery build will be drafted in the master branch. The builds will be made when a big feature or features are added to the game or at the end of each sprint.
