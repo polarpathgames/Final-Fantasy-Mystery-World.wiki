@@ -46,9 +46,9 @@ These are the main ideas about our game:
 ## Selling Points
 
 > 1. Great immersion in an unknown Mystery World
-> 1. 
 > 1. Use Powerfull Abilities 
 > 1. Choose Different types of Characters
+> 1. Upgrade your character
 
 # Narrative Structure
 In Final Fantasy Mystery World all starts when an evil creature escapes from the Final Fantasy kingdom.
