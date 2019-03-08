@@ -271,6 +271,7 @@ The code will be divided into 5 branches that will always be open:
 * Once the game version is considered optimal, the code will be passed to the **master branch** where the final delivery build will be made.
 
 When new features have to be programmed, the branches will be created and deleted as necessary.
+If the code in the master branch had a critical bug that would crash or severely affect the game, the hotfix branch would be created to fix the bug as soon as possible.
 
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/TDD/GitFlow.png)
 
