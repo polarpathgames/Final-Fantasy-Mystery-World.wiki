@@ -196,7 +196,7 @@ This is a resource to premet player scale in order to progress as new level enem
 
 |  IMAGE  |  NAME  |  DESCRIPTION |  SHOP COST |  SCALE DAMAGE | MANNA COST 
 | :----------: | :--------: | :--------------------: | :----: | :----: | :----: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Warrior - _Marche Radiuju_.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
