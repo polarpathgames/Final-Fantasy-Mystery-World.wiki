@@ -1,5 +1,5 @@
 # Overview 
-(20min) (30% stroy, 50% quest, 20% lobby)
+(Talk about player experience, the essence of complet the quest to knnow more about the story) (20min) (30% stroy, 50% quest, 20% lobby)
 
 # Game Design Document Index
 
