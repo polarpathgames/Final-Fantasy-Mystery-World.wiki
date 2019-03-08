@@ -21,7 +21,7 @@
   + [Gameplay Features](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#gameplay-features)
     + [Win/Lose Condition](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#winlose-condition)
     + [Objectives](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#objectives)
-    + [Introduction System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#introduction-system)
+  
     + [Movement System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#movement-system)
     + [Combat System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#combat-system)
     + [Stats](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#stats)
