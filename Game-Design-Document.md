@@ -219,7 +219,7 @@ This is an important polish content, the gameplay will be conditioned on which c
 |  IMAGE  |  CLASS|  DESCRIPTION  |  HP |  MANNA| DAMAGE  
 | :---------: | :---: | :--------------------: | :----: | :----: | :----: |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less manna but more life | 200 | 150 | 10|
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Mage| Has less life but more manna|100 | 300 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more manna|100 | 300 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Archer| Has less life but more attack | 100 | 150 | 20 |
 
 ## Companion Pet
