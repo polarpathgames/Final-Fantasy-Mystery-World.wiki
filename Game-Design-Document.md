@@ -18,7 +18,6 @@
   + [Gameplay Features](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#gameplay-features)
     + [Win/Lose Condition](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#winlose-condition)
     + [Objectives](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#objectives)
-    + [Introduction System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#introduction-system)
     + [Movement System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#movement-system)
     + [Combat System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#combat-system)
     + [Stats](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#stats)
@@ -125,8 +124,6 @@ when we lose quest level (we can not lose game), when we win level quest and gam
 2. Mid-term objectives: 
 
 3. Long-term objectives: 
-
-## Introduction System
 
 ## Movement System
 As we can see on the following gif, player can move 4 Directions on the isometric style: N,O,S,E. He can only move one box per turn, if the movement has done the turn is out and other moving entities must do exactly like us. The only control required to move player is the Left-Joystick.
