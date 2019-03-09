@@ -23,12 +23,12 @@ For the sound effects we have used the Final Fantasy Tactics (PS) game, which pr
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  13_FFMW_Track  |  Incarnation  | Fast rhythm and tense ambient to represent an important and decisive battle  | Second battle against final boss |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  14_FFMW_Track  |  Marche  | Relaxing music to create a quiet ambient to leave this world | "Goodbye" to Final Fantasy Kingdom |
 # SFX List
-|  IMAGE  |  FX  |  NAME  |  MOMENT WHERE IT SOUNDS  | 
+|  IMAGE  |  SFX  |  NAME  |  MOMENT WHERE IT SOUNDS  | 
 | :----------: | :--------: | :-------------------------------: | :-------------------------------------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Select button movement  | Main menu |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Confirm selected option  | Main menu |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Denegate selected option  | Main menu |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Go back  | Main menu |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  01_FFMW_SFX  |  Select button movement  | Main menu |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  02_FFMW_SFX  |  Confirm selected option  | Main menu |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  03_FFMW_SFX  |  Denegate selected option  | Main menu |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  04_FFMW_SFX  |  Go back  | Main menu |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Player steps  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Denegated direction  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Basic attack  | Battle Action |
