@@ -1,5 +1,3 @@
-Description of the music/audio style. Which musics and effects are we going to use
-and where (menus, hud, gameplay, how music loops, transitions). Links to all resource files.
 # Description of the Audio Style
 In Final Fantasy Mystery World apart from enhancing the art with a very careful style we have enhanced the audio, wanting to generate a better immersion in the game, already counting with a narrative and with a gameplay system.
 
