@@ -33,7 +33,7 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 | ![]() |  -  |  First meeting with magical creature  |
 | ![]() |  -  |  First quest level  |
 | ![]() |  -  |  Village  |
-| ![]() |  -  |  Home  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Home.png) |  -  |  Home  |
 | ![]() |  -  |  Shop  |
 | ![]() |  -  |  Second quest level  |
 | ![]() |  -  |  Mini BOSS room  |
