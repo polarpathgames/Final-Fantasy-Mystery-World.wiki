@@ -58,7 +58,7 @@ For the sound effects we have used the Final Fantasy Tactics (PS) game, which pr
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Door Locked  | Kingdom Village |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Buy  | Shop |
 
-# Links to this resource files
+# Links to all resource files
 [Soundtrack List](https://www.youtube.com/playlist?list=PL0OqPrU0Et4XKC8kXHopHpeeJFrWB-XwX)
 
 [SFX List](http://ffhacktics.com/instructions.php?id=21)
