@@ -1,6 +1,6 @@
 # General Calendar of work
 For the preproduction of the Project, we have 2 weeks until the Concept Discovery presentation.
-For the production of Final Fantasy Mystery World, we have 13 weeks until the Gold Release. 7 weeks doing the Vertical Slice, 4 weeks developing the Alpha delivery and 2 weeks giving the ultimate tweaks for the Gold. 
+For the production of Final Fantasy Mystery World, we have 12 weeks until the Gold Release. 7 weeks doing the Vertical Slice, 3 weeks developing the Alpha delivery and 2 weeks giving the ultimate tweaks for the Gold. 
 
 This 4 big releases are going to be our main Milestones:
 
@@ -11,10 +11,17 @@ For the preproduction phase we are preparing all the documents needed to start t
 This is the first milestone, the goal is clear, show the core mechanics and game pillars of our game to the investor. So he can see that the game works and will sell. Our vertical slide is expected to be a map where there's a character who can move around and attack with different abilities an static enemy. Also a minimum UI is required to understand that the player can level up and has some stats. Gamepad support and save/load functions are also required. In terms of art, sfx and music are needed.
 
 - Alpha (20th May)
-For this delivery the game should be fully playable. There's a character selection with 4 different characters , with different stats and abilities between them, a lobby with the players house and shop, 4 different quests that are related with a history and all the different enemies with pathfinding.
+For this delivery the game should be fully playable. There's a character selection with 3 different characters , with different stats and abilities between them, a lobby with the players house and shop, 3 different quests that are related with a history and all the different enemies with pathfinding.
 
 - Gold (3rd June)
 The last milestone, no extra content is done. So this one is used to improve some sprites, balancing the game and fix some bugs.
+
+Every version is explained in [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document#version-list).
+So the calendar will be the following:
+
+![Calendar March](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/wiki/Project_Plan/CALENDAR_MARCH.PNG)
+![Calendar April](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/wiki/Project_Plan/CALENDAR_APRIL.PNG)
+![Calendar May](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/wiki/Project_Plan/CALENDAR_MAY.PNG)
 
 ## Sprints
 Sprints are going to last one week due to the intense calendar. Each Sprint is going to have clear **objectives** that will help us mantaining a clear view of the Project. All sprints are going to start on Mondays.
