@@ -231,7 +231,7 @@ This is an important polish content, the gameplay will be conditioned on which c
 
 The companion pet is an entity that will follow player every where. The skin of the companion will be the same all game.
 
-# Controlls
+# Controls
 
 ![Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Controls3.png)
 * **Left Joystick: Move** -Player Movement between grid squares.
