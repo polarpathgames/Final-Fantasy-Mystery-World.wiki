@@ -13,7 +13,7 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 | :----------: | :--------: | :-------------------------------: |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Best_Friend.png) |  Best friend  |  His personality is the reason you will hate him sometimes, but he will do anything for you  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Friendly_Creature.png) |  Friendly Creature  |  This magical creature will become your new ally and your guide  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Evil_Creature.png) |  Evil Creature  |  This creature will be your fearest enemy. He will steal you something that you truly appreciate  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Evil_Creature.png) |  Evil Creature  |  This cute and magical creature will be your fearest enemy. He will steal you something that you truly appreciate  |
 ## Villagers
 |  SPRITE  |  CLASS  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
