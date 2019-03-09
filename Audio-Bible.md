@@ -1,5 +1,7 @@
 Description of the music/audio style. Which musics and effects are we going to use
 and where (menus, hud, gameplay, how music loops, transitions). Links to all resource files.
+# Description of the Music and Audio Style
+
 # Soundtrack List
 |  IMAGE  |  TRACK  |  NAME  |  DESCRIPTION  |  MOMENT WHERE IT SOUNDS  | 
 | :----------: | :--------: | :-------------------------------: | :-------------------------------------------------: | :------------------: |
@@ -50,3 +52,5 @@ and where (menus, hud, gameplay, how music loops, transitions). Links to all res
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Door Knock  | Kingdom Village |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Door Locked  | Kingdom Village |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Buy  | Shop |
+
+# Link to this resource files
