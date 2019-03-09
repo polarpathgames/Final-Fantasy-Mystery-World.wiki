@@ -60,12 +60,18 @@ In-game diagram flow:
 
 ### Lose screen
 
-In order to make a transition every time the player dies or abort a quest, the following screen will appear:
+In order to make a transition every time the player dies or aborts a quest, the following screen will appear:
 
 ![Fail quest image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/fail_quest.jpg)
 
+This screen lets the player return to the lobby to get equipment and restart the current quest.
+
 ### Win screen
 
-As long as the player completes the game, the following screen will appear:
+When the player completes a quest the following screen will appear, encouraging the player and letting to return to the lobby to continue the other quests:
+
+![Quest completed image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/quest_completed.jpg)
+
+In addition, as soon as the player has completed the game, the following screen will appear:
 
 ![End game image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/end_game.jpg)
