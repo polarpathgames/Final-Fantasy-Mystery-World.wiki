@@ -23,7 +23,7 @@
     + [Selling Points](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#selling-points)
   + [Narrative Structure](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#narrative-structure)
   + [Quests Flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#quests-flow)
-  + [Lobby Shuttle - Safe Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#lobby-shuttle---safe-zone)
+  + [Lobby Shuttle - Safe Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#lobby-shuttle)
     + [Home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#home)
     + [Shop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#shop)
     + [Quest Zone](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#quest-zone)
