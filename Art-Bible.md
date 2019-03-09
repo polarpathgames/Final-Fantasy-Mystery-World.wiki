@@ -8,3 +8,7 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Warrior_Marche_Radiuju.png) |  Warrior  |  Has less manna but more life  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Mage_Ritz_Malheur.png) |  Mage  |  Has less life but more manna  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Archer.png) |  Archer  |  Has less life but more attack  |
+## Minor Characters
+|  SPRITE  |  CLASS  |  DESCRIPTION  | 
+| :----------: | :--------: | :-------------------------------: |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Best_Friend.png) |  Best friend  |  His personality is the reason you will hate him sometimes, but he will do anything for you  |
