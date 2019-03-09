@@ -20,5 +20,5 @@ and where (menus, hud, gameplay, how music loops, transitions). Links to all res
 # SFX List
 |  IMAGE  |  FX  |  NAME  |  MOMENT WHERE IT SOUNDS  | 
 | :----------: | :--------: | :-------------------------------: | :-------------------------------------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/MusicNote.png) |  -  |  Select Button Movement  | Main menu |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Select Button Movement  | Main menu |
 
