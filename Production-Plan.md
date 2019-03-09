@@ -54,6 +54,14 @@ Here we are going to clarify some risks that we could have during the Project re
 |The story is too long|MEDIUM|MEDIUM|Make it shorter|
 |The cinematics can't be done|HIGH|MEDIUM|Make it only text|
 
+# Gantt Chart
+
+We have created a Gantt Chart in order to visualize better our plan in the present and especially, in the future.
+
+![Gantt Chart](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/wiki/Project_Plan/GANTT_CHART.png)
+
+Also, if we find any problem during the production of the game, [here](https://docs.google.com/spreadsheets/d/1JG-jPluktJ3aqkwyvPqYpy2YZi8Lc5hXh6TbvURnBzY/edit?usp=sharing) we have the excel ready to be changed.
+
 # Log of average estimation deviation
 In order to keep track of the estimated and real time for each task, we will answer a Google Forms after every task.
 
