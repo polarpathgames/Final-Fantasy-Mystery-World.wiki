@@ -37,8 +37,6 @@
     + [Combat System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#combat-system)
     + [Stats](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#stats)
     + [Enemies](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#enemies)
-      + [PathFinding](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#pathfinding)
-      + [Drops](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#drops)
     + [Money](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#money)
     + [Experience](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#experience)
     + [Items](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
