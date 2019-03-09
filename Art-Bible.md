@@ -1,2 +1,8 @@
 Include all the art that will be used and concept art of the new art needed to support your
 new features. Analysis of the mood and the intention behind the graphics. Animations analysis.
+
+# Art List
+## Main Characters
+|  SPRITE  |  CLASS  |  DESCRIPTION  | 
+| :----------: | :--------: | :-------------------------------: |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Warrior_Marche_Radiuju.png) |  Warrior  |  Has less manna but more life  |
