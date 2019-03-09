@@ -5,7 +5,7 @@ In Final Fantasy Mystery World apart from enhancing the art with a very careful 
 
 The music and sound effects that we use are from classic Game Boy Advance and PlayStation games, so we talk about sounds from 1994 to 2001 onwards. In these consoles they had established a series of specific channels for certain audio tracks, divided into soundtrack and sfx (sound effects). We have done the same for our game, adapting those audio tracks to the PC.
 
-Talking about the audio tracks we have chosen the original soundtrack of Final Fantasy Tactics Advance (GBA) and we have adapted each soundtrack to the different narrative situations that our game offers, avoiding losing the essence that is it generated next to the art, having been extracted from the same game.
+Talking about the audio tracks, we have chosen the original soundtrack of Final Fantasy Tactics Advance (GBA) and we have adapted each soundtrack to the different narrative situations that our game offers, avoiding losing the essence that is it generated next to the art, having been extracted from the same game.
 For the sound effects we have used the Final Fantasy Tactics (PS) game, which provide a good cohesion being in the same saga and being close to the time of the GBA.
 # Soundtrack List
 |  IMAGE  |  TRACK  |  NAME  |  DESCRIPTION  |  MOMENT WHERE IT SOUNDS  | 
