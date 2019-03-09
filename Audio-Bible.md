@@ -1,6 +1,6 @@
 Description of the music/audio style. Which musics and effects are we going to use
 and where (menus, hud, gameplay, how music loops, transitions). Links to all resource files.
-# Description of the Music and Audio Style
+# Description of the Audio Style
 In Final Fantasy Mystery World apart from enhancing the art with a very careful style we have enhanced the audio, wanting to generate a better immersion in the game, already counting with a narrative and with a gameplay system.
 
 The music and sound effects that we use are from classic Game Boy Advance and PlayStation games, so we talk about sounds from 1994 to 2001 onwards. In these consoles they had established a series of specific channels for certain audio tracks, divided into soundtrack and sfx (sound effects). We have done the same for our game, adapting those audio tracks to the PC.
@@ -58,4 +58,6 @@ For the sound effects we have used the Final Fantasy Tactics (PS) game, which pr
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Door Locked  | Kingdom Village |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Buy  | Shop |
 
-# Link to this resource files
+# Links to this resource files
+[Soundtrack List](https://www.youtube.com/playlist?list=PL0OqPrU0Et4XKC8kXHopHpeeJFrWB-XwX)
+[SFX List](http://ffhacktics.com/instructions.php?id=21)
