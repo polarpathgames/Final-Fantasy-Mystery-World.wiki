@@ -1,5 +1,13 @@
 # Overview 
-(Talk about player experience, the essence of complet the quest to knnow more about the story) (20min) (30% stroy, 50% quest, 20% lobby)
+Final Fantasy Mystery World is a roguelike game where the narrative takes the player into a medieval world full of fantasies. 3 types of heroes the player will be able to choose and upgrade it during 3 different quests, each one even more difficult than the previous one because at the end, a final boss will be waiting for the hero.
+
+Every quest will have enemies; these enemies will help the player to get more experience to level up the hero and money to level up the damage and buy new abilities at the shop. It is important to give that feedback to the player with the enemies and at the end of every quest completing those objectives so he/she will want more any time.
+
+These abilities will help the player to experience a better gameplay, using them as a synergy with the attack system to have more fun and experience that feeling of flow that, as designers, we search.
+
+The movement system is one of the main mechanics, the fact that it is a turn-based gameplay makes it very strategic and the winning a strategy game makes the player experience a better way to enjoyment.
+
+The game is expected to last 20 min, most of the time in quests and less time in the lobby and participating in the narrative as a spectator of events.
 
 # Game Design Document Index
 
@@ -117,13 +125,9 @@ All map quests can be repeated to give player the oportunity to train his charac
 Here there are all Game Features that have to be considered to develop our game:
 
 ## Win/Lose Condition
-when we lose quest level (we can not lose game), when we win level quest and game
-## Objectives
-1. Short-term objectives:
+The winning system is attached to the feeling of Flow; it is determined to have little victories in every quest, having a clear reward that will help the player to get stronger for the next quest. The big victory is clear, beating the final boss will end the game, giving the player a cinematic that will be the cream of the top.
 
-2. Mid-term objectives: 
-
-3. Long-term objectives: 
+The lose condition is clear and simple, if the player dies in the middle of a quest, he/she will be returned to the lobby with the same stats and money with which he/she started the quest.
 
 ## Movement System
 As we can see on the following gif, player can move 4 Directions on the isometric style using the Left-Joystick: N,O,S,E. But, if player press "RT" button, when uses the Left-Joystick he are going to move diagonals: N-O, S-O, N-E, N-E. He can only move one box per turn, if the movement has done the turn is out and other moving entities can do the same patrons. 
