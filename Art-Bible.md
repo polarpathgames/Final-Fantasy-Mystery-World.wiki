@@ -28,3 +28,14 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Creature3.png) |  Creature 3  |  Is one of the magical creatures that live in the village  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Seller.png) |  Seller  |  She is the responsible of the unique shop in the kingdom. Yes, in the whole kingdom  |
 ## Stages
+|  SPRITE  |  NAME  |  DESCRIPTION  | 
+| :----------: | :--------: | :-------------------------------: |
+| ![]() |  -  |  First meeting with magical creature  |
+| ![]() |  -  |  First quest level  |
+| ![]() |  -  |  Village  |
+| ![]() |  -  |  Home  |
+| ![]() |  -  |  Shop  |
+| ![]() |  -  |  Second quest level  |
+| ![]() |  -  |  Mini BOSS room  |
+| ![]() |  -  |  Final quest level  |
+| ![]() |  -  |  BOSS room  |
