@@ -66,6 +66,6 @@ In order to make a transition every time the player dies or abort a quest, the f
 
 ### Win screen
 
-As long as the player completes the game, the following screen will appear
+As long as the player completes the game, the following screen will appear:
 
 ![End game image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/end_game.jpg)
