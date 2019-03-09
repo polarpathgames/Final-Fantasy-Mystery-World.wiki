@@ -65,6 +65,11 @@
   + [Build Method Delivery](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document#build-method-delivery)
 
 + [User Interface Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/User-Interface-Document)
+  + [Main menu](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/User-Interface-Document#main-menu)
+  + [In-game](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/User-Interface-Document#in-game)
+  + [Win/Lose Screens](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/User-Interface-Document#win/lose-screens)
+    + [Lose screen](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/User-Interface-Document#lose-screen)
+    + [Win screen](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/User-Interface-Document#win-screen)
 + [QA Plan](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan)
   + [Workflows used](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan#workflows-used-during-pre-production,-alpha-and-beta)
     + [Bug fixing workflow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/QA-Plan#bug-fixing-workflow)
