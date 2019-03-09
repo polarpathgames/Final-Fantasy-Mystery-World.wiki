@@ -56,7 +56,7 @@ Finally, there will be a pause menu where the player can choose between differen
 In-game diagram flow:
 ![In-game diagram flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/In_game_diagram.jpeg)
 
-## Win/Lose Screens
+## Win Lose Screens
 
 ### Lose screen
 
