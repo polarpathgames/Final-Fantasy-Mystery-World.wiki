@@ -1,10 +1,12 @@
 # Final Fantasy Mystery World
 ![https://www.zerochan.net/687807](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Home/Final_Fantasy_Mystery_World_Home.jpg) (extracted from: https://www.zerochan.net/687807) 
 
-Final Fantasy Mystery World is a Roguelike game based on Final Fantasy Tactics Advance. It is located in Final Fantasy world. [plot summary] and the objective is to complete quests in order to help the village¿?. The player will have the option to choose between different types of character clases, with diferents stats and abilities that makes the gameplay more strategic. Player will go through different maps, defeating enemies and collecting items, for the end, get the reward of the quest.
+Final Fantasy Mystery World is a Roguelike game based on Final Fantasy Tactics Advance. The player will enter in a book that teletransport him to the world of Final Fantasy. In order to help his friend, the player will travel around the kingdom to rescue him from the claws of the evil monster. First time the character arrives at Final Fantasy, will meet a little creature that helps him to be stronger.
+
+The player will have the option to choose between different types of character clases, with diferents stats and abilities that makes the gameplay more strategic. Player will go through different maps, defeating enemies and collecting items, for the end, get the reward of the quest.
 
 ## Team: Polar Path Games
-Polar Path Games is a videogame company originated in the subject of "Project 2" in the second year of the university course in Terrassa, Catalonia, Spain, called: Design and Development of Videogames in CITM (UPC). We are a group of seven students full of illusion to make a great game. We already have participated in other smalls projects at university and also out of it. It is our first game that we make together and will we the biggest game we will made since now. Our objective is to make a funny game that makes you remember it for a long time. Breaking ice, Creating steps.
+Polar Path Games is a videogame company originated in the subject of "Project 2" in the second year of the university course in Terrassa, Catalonia, Spain, called: Video Game Design and Development in CITM (UPC). We are a group of seven students full of illusion to make a great game. We already have participated in other smalls projects at university and also out of it. It is our first game that we make together and will we the biggest game we will made since now. Our objective is to make a funny game that makes you remember it for a long time. Breaking ice, Creating steps.
 
 ![Logo](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Home/LOGO.png)
 _(Team Logo)_
