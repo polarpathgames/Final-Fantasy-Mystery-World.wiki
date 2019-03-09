@@ -1,7 +1,6 @@
 # Page Index
 
 * [Introduction](#introduction)
-* [Technical Goals](#technical-goals)
 * [Technical Risks](#technical-risks)
 * [Software List](#software-list)
 * [Hardware List](#hardware-list)
@@ -20,10 +19,6 @@
 # **Introduction**
 
 This page talks about the Tech Design Document for the Final Fantasy: Mystery World. All technical content about the game will be here.
-
-# **Technical Goals**
-
-
 
 # **Technical Risks**
 
