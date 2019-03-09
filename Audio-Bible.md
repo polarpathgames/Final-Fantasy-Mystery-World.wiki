@@ -60,4 +60,5 @@ For the sound effects we have used the Final Fantasy Tactics (PS) game, which pr
 
 # Links to this resource files
 [Soundtrack List](https://www.youtube.com/playlist?list=PL0OqPrU0Et4XKC8kXHopHpeeJFrWB-XwX)
+
 [SFX List](http://ffhacktics.com/instructions.php?id=21)
