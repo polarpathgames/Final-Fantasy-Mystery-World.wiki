@@ -33,13 +33,13 @@ In this screen, at the bottom left there will be HUD where the player stats will
 
 As we are extracting different features from _Pokemon: Mystery Dungeon_ games, we will adapt the combat system to this games. So, whenever the player wants to attack, will have to press _RT_ (right trigger) to show a menu at the bottom right where all the skills will appear to be selected with the following buttons.
 
-(HERE GOES IN-GAME IMAGE)
+![In-game image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/ingame.jpg)
 
 In addition, there will be an inventory menu where the gold, health and mana potions owned will be shown. As well as the player is going to select any potion, a small selection screen will appear in order to confirm the action. Moreover, the player can see his/her current level, the experience owned and the total to level up.
 
 We have adapted the inventory screen in order to be simple and clear. 
 
-(HERE GOES INVENTORY IMAGE)
+![Inventory](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/inventory_ingame.jpg)
 
 Finally, there will be a pause menu where the player can choose between different options:
 
@@ -51,7 +51,7 @@ Finally, there will be a pause menu where the player can choose between differen
 
 **Main menu**: to return to the main menu
 
-(HERE GOES THE PAUSE MENU)
+![Pause menu](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/pause_menu.jpg)
 
 In-game diagram flow:
 ![In-game diagram flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/In_game_diagram.jpeg)
