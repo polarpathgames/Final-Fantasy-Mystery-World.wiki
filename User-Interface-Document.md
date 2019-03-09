@@ -29,11 +29,14 @@ Main menu diagram flow:
 
 ## In-game
 
-As we are extracting different features from _Pokemon: Mystery Dungeon_ games, we will adapt the combat system to this games. So, whenever the player wants to attack, will have to press _LT_ (left trigger) to show a menu where all the skills will appear to be selected with the following buttons.
+In this screen, at the bottom left there will be HUD where the player stats will be shown: _HP_ (Health Point), _MP_ (Mana Points) and _Atk_ (attack).
+
+As we are extracting different features from _Pokemon: Mystery Dungeon_ games, we will adapt the combat system to this games. So, whenever the player wants to attack, will have to press _RT_ (right trigger) to show a menu at the bottom right where all the skills will appear to be selected with the following buttons.
 
 (HERE GOES IN-GAME IMAGE)
 
-In addition, there will be an inventory menu where the gold, health and mana potions owned will be shown. Moreover, the player can see stats such as _hp_ (health points), _mp_ (mana points) and _atk_ (attack).
+In addition, there will be an inventory menu where the gold, health and mana potions owned will be shown. As well as the player is going to select any potion, a small selection screen will appear in order to confirm the action. Moreover, the player can see his/her current level, the experience owned and the total to level up.
+
 We have adapted the inventory screen in order to be simple and clear. 
 
 (HERE GOES INVENTORY IMAGE)
