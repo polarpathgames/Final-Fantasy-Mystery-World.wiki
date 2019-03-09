@@ -17,4 +17,10 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 ## Villagers
 |  SPRITE  |  CLASS  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Best_Friend.png) |  Best friend  |  His personality is the reason you will hate him sometimes, but he will do anything for you  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Fighter.png) |  Fighter  |  An enthusiastic guy who will offer to you his loyalty  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Black_Mage.png) |  Black mage  |  He/She is a little bit shy, but this mage will help you to understand the Final Fantasy Kingdom culture  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Hunter.png) |  Hunter  |  He is a hunter, so... Ok. He does not hunt magical creatures  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Kid.png) |  Kid  |  This kid looks familiar to someone who you already know...  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Creature1.png) |  Creature 1  |  Is one of the magical creatures that live in the village  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Creature2.png) |  Creature 2  |  Is one of the magical creatures that live in the village  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Creature3.png) |  Creature 3  |  Is one of the magical creatures that live in the village  |
