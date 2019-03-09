@@ -33,10 +33,13 @@ and where (menus, hud, gameplay, how music loops, transitions). Links to all res
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Enemy special attack damage attacked| Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Abbility use  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Pick up object  | Battle Action |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Pick up money  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Open inventary  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Pause menu in  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Pause menu out  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Pause menu abandone quest selection  | Battle Action |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Male death scream  | Battle Action |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Female death scream  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Dialog text  | Interaction |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Quit dialog  | Interaction |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Next dialog  | Interaction |
