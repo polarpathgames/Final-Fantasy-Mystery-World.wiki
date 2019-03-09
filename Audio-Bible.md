@@ -1,7 +1,20 @@
 Description of the music/audio style. Which musics and effects are we going to use
 and where (menus, hud, gameplay, how music loops, transitions). Links to all resource files.
 
-|  IMAGE  |  TRACK  |  NAME  |  DESCRIPTION  |  MOMENT WHEN IT SOUNDS  | 
+|  IMAGE  |  TRACK  |  NAME  |  DESCRIPTION  |  MOMENT WHERE IT SOUNDS  | 
 | :----------: | :--------: | :-------------------------------: | :-------------------------------------------------: | :------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  01_FFMW_Track  |  Sleep of Defeat | Relaxing narrative music style to create a story intro and story ending  | Narrative intro and narrative ending game |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  01_FFMW_Track  |  Vanishing world  | Relaxing narrative music style to create a story intro and story ending  | Main menu |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  02_FFMW_Track  |  Prison  | Relaxing narrative music style to create a story intro and story ending  | First narrative scene before character selection & final quest level |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  03_FFMW_Track  |  Sleep of defeat  | Relaxing narrative music style to create a story intro and story ending  | Narrative intro and narrative ending game |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  04_FFMW_Track  |  Teach me Mont Blanc  | Relaxing narrative music style to create a story intro and story ending  | First meeting with friendly criature |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  05_FFMW_Track  |  At the bar | Relaxing narrative music style to create a story intro and story ending  | First quest level |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  06_FFMW_Track  |  Mysterious shop  | Relaxing narrative music style to create a story intro and story ending  | All around the village |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  07_FFMW_Track  |  Ritz  | Relaxing narrative music style to create a story intro and story ending  | Home |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  08_FFMW_Track  |  Magic beast farm  | Relaxing narrative music style to create a story intro and story ending  | Shop |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  09_FFMW_Track  |  Surpassing the wall  | Relaxing narrative music style to create a story intro and story ending  | Second quest level |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  10_FFMW_Track  |  Battle of hope | Relaxing narrative music style to create a story intro and story ending  | Battle against mini boss at second quest |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  11_FFMW_Track  |  Gathering allies  | Relaxing narrative music style to create a story intro and story ending  | First battle against final boss |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  12_FFMW_Track  |  Mewt  | Relaxing narrative music style to create a story intro and story ending  | Saving the player's best friend from the enemy |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  13_FFMW_Track  |  Incarnation  | Relaxing narrative music style to create a story intro and story ending  | Second battle against final boss |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Audio_Bible/Sprite_Image/gramophone.png) |  14_FFMW_Track  |  Marche  | Relaxing narrative music style to create a story intro and story ending  | "Goodbye" to Final Fantasy Kingdom |
 
