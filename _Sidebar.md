@@ -70,4 +70,5 @@
     + [Sprints](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#sprints)
     + [Postmortems](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#postmortems)
   + [Risks and Contingency List](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#risks--contingency-plan)
+  + [Gantt Chart](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#gantt-chart)
   + [Log of average estimation deviation](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Production-Plan#log-of-average-estimation-deviation)
