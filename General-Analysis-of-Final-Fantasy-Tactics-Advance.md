@@ -1,5 +1,4 @@
-# Overview
-## Genre: TRPG
+# Genre: TRPG
 
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Final_Fantasy_Tactics_Advance.png)
 
@@ -50,17 +49,17 @@ Marche Radiuju is a new student and resident of San Ivalice. On school's first d
 
 Queen Remedi is Mewt's mother, she is the Queen of Ivalice. To return to the real world, Marche has to destroy crystals that are in Ivalice and defeat Queen Remedi's real form, Li-Grim. Marche let the rest of its friends know that they can not live forever in that world, and have to overcome their problems in the real world. Thanks to the destruction of the crystals and the defeat of Li-Grim, the group becomes stronger and they learn to live happily with their own real situation, accepting themselves.
 
-## Market Positioning
+# Market Positioning
 
 Final Fantasy Tactics Advance was very well received around the world. The fact of being a spin-off of a popular saga, like Final Fantasy is, it helps to well positioning. Its particular gameplay, history and world makes people from all ages want to play it. Also the jump to a portable console combined with the quests system, makes player can play one quest when they were hurried in time or spend lot of hours playing it.
 
 Final Fantasy Tactics Advance sold one million units between Europe and North America. Since its release to 2006, it was the 40th highest-selling game launched for the Game Boy Advance in USA, and in 2007, IGN stressed Final Fantasy Tactics Advance on 14th place in best games of GBA lifetime. The game has sold more than 2 mmillion units. Final Fantasy has today a medium grade of 9/10, being one of the best game of Game Boy Advance remembered.
 
-## Similar Games
+# Similar Games
 
 We will analyze some similar games that came out in the same time, style or gender.
 
-### Fire Emblem: Ankoku Ryū to Hikari no Tsurugi
+## Fire Emblem: Ankoku Ryū to Hikari no Tsurugi
 
 ![Fire Emblem Ankoku](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Fire_Emblem_Ankoku.jpg)
 
@@ -68,7 +67,7 @@ First game of Fire Emblem's saga. Developed by _Intelligent Systems_ and _Ninten
 
 Its gameplay consist in player moves the army through screens, moving in a orthogonal grid. Battle is turn based, where player moves and attack opponent's army. When player attacks an enemy, a screen appears with an individual battle with the two opponents. Each character class has an unique functions during the battle. When a character makes an action, will gain experience, every 100 exp will raise a level, increasing its stats.
 
-### Fire Emblem: Fūin no Tsurugi
+## Fire Emblem: Fūin no Tsurugi
 
 ![Fire Emblem Fuin](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Fire_Emblem_Fuin_no_Tsurugi.jpg)
 
@@ -76,13 +75,13 @@ Sixth game of Fire Emblem's saga, developed by Intelligent Systems and published
 
 It was released a year after Final Fantasy Tactics Advance on the same console, but was only released in Japan. It has an art style so similar to Final Fantasy.
 
-### Fire Emblem: Rekka no Ken
+## Fire Emblem: Rekka no Ken
 
 ![Rekka](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Fire_Emblem_Rekka.jpg)
 
 The sequel of Fire Emblem: Fūin no Tsurugi has an especial feature because it was the first Fire Emblem that was released internationally. It follows the line of its predecessor, upgrading the graphics and adapting it to the international market that hadn't had any Fire Emblem game.
 
-### Front Mission 1st
+## Front Mission 1st
 
 ![Front Mission](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/General_Analysis/Front_Mission.jpg)
 
