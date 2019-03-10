@@ -17,7 +17,7 @@ The characters are very expressive, so they tend to get excited according to the
 |  SPRITE  |  CLASS  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Warrior_Marche_Radiuju.png) |  Warrior  |  Has less mana but more life  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Mage_Ritz_Malheur.png) |  Mage  |  Has less life but more manna  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Mage_Ritz_Malheur.png) |  Mage  |  Has less life but more mana  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Archer.png) |  Archer  |  Has less life but more attack  |
 ## Minor Characters
 |  SPRITE  |  CLASS  |  DESCRIPTION  | 
