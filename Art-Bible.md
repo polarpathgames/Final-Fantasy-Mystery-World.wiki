@@ -44,3 +44,7 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Final_BOSS_Stage.png) |  -  |  FINAL BOSS stage  |
 
 # Links to all resource files
+[Spriters Resource](https://www.spriters-resource.com/game_boy_advance/fftacticsadv/   http://spritedatabase.net/game/994)
+
+[Spritedatabase](http://spritedatabase.net/game/994)
+
