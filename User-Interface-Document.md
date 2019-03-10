@@ -81,3 +81,7 @@ In addition, as soon as the player has completed the game, the following screen 
 Here there is the atlas with all sprites that will be used for all UI:
 
 ![Atlas image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/atlas.png)
+
+## Assets
+
+[Link](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/tree/master/docs/wiki/UI) to download all UI Screens and Atlas
