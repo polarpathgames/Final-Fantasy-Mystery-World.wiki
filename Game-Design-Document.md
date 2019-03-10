@@ -113,7 +113,7 @@ This will be the player navigation during the Gameplay.
 
 ![QuestFlow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Quest%20Flow%20Diagram.png)
 
-Starting from "Introduction Quest", where player will know the basic knowledge to be prepared to start the real game. There's one special attack that the game will give to player to introduce him to the ability system. There is also the first fight and the first drop, this drop rate will be 100% to be sure that player recieves the gold. At the middle of the quest, player will find an extrange fountain, this will give him the opportunity to obtain a full heal or a full regeneration of manna. Finally, when player beats the end of the quest, he's gonna obtain the final reward.
+Starting from "Introduction Quest", where player will know the basic knowledge to be prepared to start the real game. There's one special attack that the game will give to player to introduce him to the ability system. There is also the first fight and the first drop, this drop rate will be 100% to be sure that player recieves the gold. At the middle of the quest, player will find an extrange fountain, this will give him the opportunity to obtain a full heal or a full regeneration of mana. Finally, when player beats the end of the quest, he's gonna obtain the final reward.
 
 After improving himself in the lobby, the First Quest will start. Here the player will go to find a special attack to be more powerfull, this ability will be found on the temple of the godness.
 
@@ -151,7 +151,7 @@ The basic attack is not the unique way to deal damage to other entities, there's
 
 * **HP:** The Health Points are basically the player life, if the number of HP becomes 0 or less, the player will die. These can be restaured in specific places on the map, or drinking HP potions. Finally, when player level up, his life will be recovered
 
-* **Mana:** The Mana Points is like the energy that player has to throw abilities. It can be restaured in specific places on the map, or drinking Manna potions. Every single ability has different costs. Finally, when player level up, his manna will be recovered
+* **Mana:** The Mana Points is like the energy that player has to throw abilities. It can be restaured in specific places on the map, or drinking Mana potions. Every single ability has different costs. Finally, when player level up, his mana will be recovered
 
 * **Damage:** The number of Damage is the Health Points that losses the one who receives the basic hit, the abilities damage will scale differently depending on what ability is used.
 
@@ -210,12 +210,12 @@ This is a resource that premets player scale in order to progress as new level e
 * **Health potion:** This recipient will be sold for 250 Gold in the shop and will contain an elixir that restore the entire life.
 ![PotiHP](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/PotiHP.png)
 
-*  **Mana potion:** This recipient is likely the last one, will be sold for 250 Gold in the shop and will contain an elixir that restore the entire manna.
-![PotiManna](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mana%20Poti.png)
+*  **Mana potion:** This recipient is likely the last one, will be sold for 250 Gold in the shop and will contain an elixir that restore the entire mana.
+![PotiMana](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mana%20Poti.png)
 
 * **Abilities:** The abilities become a must have if you want to enter to next quests. This slot can only be bought once time  
 
-|  IMAGE  |  NAME  |  DESCRIPTION |  SCALE DAMAGE | MANNA COST 
+|  IMAGE  |  NAME  |  DESCRIPTION |  SCALE DAMAGE | MANA COST 
 | :----------: | :--------: | :--------------------: | :----: | :----: |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/FirstAbility.png) | Beginner necklace gem | This is the first Ability that player obtain in the tutorial, there are 1 different 1st Ability for character, explained [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#save-properties) 1.5 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/IcePowerQueen.png) | Ice Queen Soul | This Ability gives you the power of the "Ice Queen", player can flash 3 tiles| - | 20 |
@@ -232,7 +232,7 @@ This is a resource that premets player scale in order to progress as new level e
 
 
 ## Save Properties
-The save method is going keep all variables like gold, hp, manna, damage, experiennce, level of the character. Also will keep the items that player has, and the point of the story/quests flow that player has arrived.
+The save method is going keep all variables like gold, hp, mana, damage, experiennce, level of the character. Also will keep the items that player has, and the point of the story/quests flow that player has arrived.
 
 # Maps
 ## Tutorial level
@@ -255,10 +255,10 @@ In the final level the player should have bought the second ability and he shoul
 ## Character selection
 This is an important polish content, the gameplay will be conditioned on which character is chosen.
 
-|  IMAGE  |  CLASS|  DESCRIPTION  |  HP |  MANNA| DAMAGE  
+|  IMAGE  |  CLASS|  DESCRIPTION  |  HP |  MANA| DAMAGE  
 | :---------: | :---: | :--------------------: | :----: | :----: | :----: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less manna but more life | 200 | 150 | 10|
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more manna|100 | 300 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less mana but more life | 200 | 150 | 10|
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more mana|100 | 300 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Archer.png) |  Archer| Has less life but more attack | 100 | 150 | 20 |
 
 ## Companion Pet
