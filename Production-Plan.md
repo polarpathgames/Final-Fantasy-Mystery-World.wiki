@@ -62,6 +62,27 @@ We have created a Gantt Chart in order to visualize better our plan in the prese
 
 Also, if we find any problem during the production of the game, [here](https://docs.google.com/spreadsheets/d/1JG-jPluktJ3aqkwyvPqYpy2YZi8Lc5hXh6TbvURnBzY/edit?usp=sharing) we have the excel ready to be changed.
 
+# Log of Sprints
+
+Here we will add a little resume of every Sprint, including the Postmortems. 
+Postmortems are going to be explained in : What went well. What went wrong. What can be done better.
+
+## Sprint 1: 25/2/2019
+
++ Duration: 1 week
+
++ Resume: Start the documentation for the concept discovery.
+
++ Postmortem: Do the base code. GDD was bad distributed. Distribute GDD.
+
+## Sprint 2: 4/2/2019
+
++ Duration: 1 week
+
++ Resume: Finish the documentation for the concept discovery. And do the CD presentation.
+
++ Postmortem: Advance on the code. Work on the day of delivery. Organize better the expiration date of tasks.
+
 # Log of average estimation deviation
 In order to keep track of the estimated and real time for each task, we will answer a Google Forms after every task.
 
