@@ -1,1 +1,1 @@
-[![home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/home_btn.png)](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/home_btn.png)
+[![home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/home_btn.png)](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki.png)
