@@ -7,40 +7,40 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 ## Main Characters
 |  SPRITE  |  CLASS  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Warrior_Marche_Radiuju.png) |  Warrior  |  Has less manna but more life  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Mage_Ritz_Malheur.png) |  Mage  |  Has less life but more manna  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Archer.png) |  Archer  |  Has less life but more attack  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Warrior_Marche_Radiuju.png) |  Warrior  |  Has less manna but more life  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Mage_Ritz_Malheur.png) |  Mage  |  Has less life but more manna  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Archer.png) |  Archer  |  Has less life but more attack  |
 ## Minor Characters
 |  SPRITE  |  CLASS  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Best_Friend.png) |  Best friend  |  His personality is the reason you will hate him sometimes, but he will do anything for you  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Friendly_Creature.png) |  Friendly Creature  |  This magical creature will become your new ally and your guide  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Evil_Creature.png) |  Evil Creature  |  This cute and magical creature will be your fearest enemy. He will steal you something that you truly appreciate  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Best_Friend.png) |  Best friend  |  His personality is the reason you will hate him sometimes, but he will do anything for you  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Friendly_Creature.png) |  Friendly Creature  |  This magical creature will become your new ally and your guide  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Evil_Creature.png) |  Evil Creature  |  This cute and magical creature will be your fearest enemy. He will steal you something that you truly appreciate  |
 ## Villagers
 |  SPRITE  |  CLASS  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Fighter.png) |  Fighter  |  An enthusiastic guy who will offer to you his loyalty  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Black_Mage.png) |  Black mage  |  He/She is a little bit shy, but this mage will help you to understand the Final Fantasy Kingdom culture  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Hunter.png) |  Hunter  |  He is a hunter, so... Ok. He does not hunt magical creatures  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Kid.png) |  Kid  |  This kid looks familiar to someone who you already know...  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Creature1.png) |  Creature 1  |  Is one of the magical creatures that live in the village  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Creature2.png) |  Creature 2  |  Is one of the magical creatures that live in the village  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Creature3.png) |  Creature 3  |  Is one of the magical creatures that live in the village  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Seller.png) |  Seller  |  She is the responsible of the unique shop in the kingdom. Yes, in the whole kingdom  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Fighter.png) |  Fighter  |  An enthusiastic guy who will offer to you his loyalty  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Black_Mage.png) |  Black mage  |  He/She is a little bit shy, but this mage will help you to understand the Final Fantasy Kingdom culture  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Hunter.png) |  Hunter  |  He is a hunter, so... Ok. He does not hunt magical creatures  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Kid.png) |  Kid  |  This kid looks familiar to someone who you already know...  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Creature1.png) |  Creature 1  |  Is one of the magical creatures that live in the village  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Creature2.png) |  Creature 2  |  Is one of the magical creatures that live in the village  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Creature3.png) |  Creature 3  |  Is one of the magical creatures that live in the village  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Seller.png) |  Seller  |  She is the responsible of the unique shop in the kingdom. Yes, in the whole kingdom  |
 ## Enemies
 ## Stages
 |  SPRITE  |  NAME  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Library.png) |  -  |  Library  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/First_Meeting.png) |  -  |  First meeting with magical creature  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/First_Quest_Level.png) |  -  |  First quest level  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Village.png) |  -  |  Village  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Home.png) |  -  |  Home  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Shop.png) |  -  |  Shop  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Quest_zone.png) |  -  |  Quest zone  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Second_quest.png) |  -  |  Second quest level  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Library.png) |  -  |  Library  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/First_Meeting.png) |  -  |  First meeting with magical creature  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/First_Quest_Level.png) |  -  |  First quest level  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Village.png) |  -  |  Village  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Home.png) |  -  |  Home  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Shop.png) |  -  |  Shop  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Quest_zone.png) |  -  |  Quest zone  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Second_quest.png) |  -  |  Second quest level  |
 | ![]() |  -  |  MINI BOSS room  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Final_quest.png) |  -  |  Final quest level  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Final_BOSS_Stage.png) |  -  |  FINAL BOSS stage  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Final_quest.png) |  -  |  Final quest level  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Final_BOSS_Stage.png) |  -  |  FINAL BOSS stage  |
 
 # Links to all resource files
