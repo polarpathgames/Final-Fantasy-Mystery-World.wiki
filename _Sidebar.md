@@ -52,7 +52,6 @@
   + [Links to all resource files](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Audio-Bible#links-to-all-resource-files)
 + [Tech Design Document](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document)
   + [Introduction](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document#introduction)
-  + [Technical Goals](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document#technical-goals)
   + [Technical Risks](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document#technical-risks)
   + [Software List](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document#software-list)
   + [Hardware List](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document#hardware-list)
