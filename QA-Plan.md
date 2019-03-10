@@ -117,5 +117,7 @@ Once the tests were over, a team meeting will be held to discuss possible change
 ## QA test
 QA test will be done at the end of the weekly sprints or when it's introduced a big enhancement in the game. The day after doing a build a couple team members and the QA manager will do the QA session.  When the session is over, the bugs will be organized and assigned to different members of the team and they will resolve the errors during the next sprint.
 
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/QA/QA_Schedule.jpg)
+
 ## Bug submitting
 The bugs will be submitted during every week in a specific branch for the bugs from that week. When that sprint is over the QA and Code responsibles will make sure the fixed bugs are applied in the master branch.
