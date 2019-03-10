@@ -89,7 +89,7 @@ For the sound effects we have used the Final Fantasy Tactics (PS) game, which pr
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  -  |  Pause menu in  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  -  |  Pause menu out  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  -  |  Pause menu abandone quest selection  | Battle Action |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  -  |  Dialog text  | Interaction |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  [FFMW_SFX_Speaking](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/Final_Fantasy_Mystery_World/Game/assets/audio/sfx/Speaking_Words_Sound.wav)  |  Dialog text  | Interaction |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  [FFMW_SFX_InputText](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/Final_Fantasy_Mystery_World/Game/assets/audio/sfx/FFMW_SFX_Input_Text.wav)  |  Input text  | Interaction |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  -  |  Quit dialog  | Interaction |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  -  |  Next dialog  | Interaction |
