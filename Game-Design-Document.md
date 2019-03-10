@@ -3,6 +3,7 @@ Final Fantasy Mystery World is a roguelike game where the narrative takes the pl
 
 ![Overview](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Overview.jpg)
 
+
 Every quest will have enemies; these enemies will help the player to get more experience to level up the hero and money to level up the damage and buy new abilities at the shop. It is important to give that feedback to the player with the enemies and at the end of every quest completing those objectives so he/she will want more any time.
 
 These abilities will help the player to experience a better gameplay, using them as a synergy with the attack system to have more fun and experience that feeling of flow that, as designers, we search.
