@@ -55,16 +55,16 @@ The characters are very expressive, so they tend to get excited according to the
 ## Stages
 |  SPRITE  |  NAME  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/First_Meeting.png) |  -  |  First meeting with magical creature  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/First_Quest_Level.png) |  -  |  First quest level  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Village.png) |  -  |  Village  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Home.png) |  -  |  Home  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Shop.png) |  -  |  Shop  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Quest_zone.png) |  -  |  Quest zone  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Second_quest.png) |  -  |  Second quest level  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/First_Meeting.png) |  Frosty mountain lands  |  First meeting with magical creature  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/First_Quest_Level.png) |  Frosty mountain  |  First quest level  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Village.png) |  Village  |  Village  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Home.png) |  Player's home  |  Home  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Shop.png) |  Shop  |  Shop  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Quest_zone.png) |  Quest zone  |  Quest zone  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Second_quest.png) |  Low valley  |  Second quest level  |
 | ![]() |  -  |  MINI BOSS room  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Final_quest.png) |  -  |  Final quest level  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Final_BOSS_Stage.png) |  -  |  FINAL BOSS stage  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Final_quest.png) |  Enemy's tower  |  Final quest level  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Final_BOSS_Stage.png) |  Enemy's roof tower  |  FINAL BOSS stage  |
 
 # [Take a look to characters animations here!!](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/tree/master/Final_Fantasy_Mystery_World/Game/assets/sprites)
 
