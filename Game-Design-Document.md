@@ -151,7 +151,7 @@ The basic attack is not the unique way to deal damage to other entities, there's
 
 * **HP:** The Health Points are basically the player life, if the number of HP becomes 0 or less, the player will die. These can be restaured in specific places on the map, or drinking HP potions. Finally, when player level up, his life will be recovered
 
-* **Manna:** The Manna Points is like the energy that player has to throw abilities. It can be restaured in specific places on the map, or drinking Manna potions. Every single ability has different costs. Finally, when player level up, his manna will be recovered
+* **Mana:** The Mana Points is like the energy that player has to throw abilities. It can be restaured in specific places on the map, or drinking Manna potions. Every single ability has different costs. Finally, when player level up, his manna will be recovered
 
 * **Damage:** The number of Damage is the Health Points that losses the one who receives the basic hit, the abilities damage will scale differently depending on what ability is used.
 
@@ -161,17 +161,17 @@ All these stats will increase as the player level up, but evasion will keep in 1
 
 * **How stats grow:** Depending on the character chosen, the stats will grow differently: 
 
-**Warrior** Level 1-5: +40Hp, +20Manna, +10 Damage.
-Level 6-10: +50Hp, +20Manna, +15Damage.
-Level 11-20: +70Hp, +20Manna, +25Damage.
+**Warrior** Level 1-5: +40Hp, +20Mana, +10 Damage.
+Level 6-10: +50Hp, +20Mana, +15Damage.
+Level 11-20: +70Hp, +20Mana, +25Damage.
 
-**Archer** Level 1-5: +30Hp, +20Manna, +15 Damage.
-Level 6-10: +40Hp, +30Manna, +25Damage.
-Level 11-20: +60Hp, +40Manna, +25Damage.
+**Archer** Level 1-5: +30Hp, +20Mana, +15 Damage.
+Level 6-10: +40Hp, +30Mana, +25Damage.
+Level 11-20: +60Hp, +40Mana, +25Damage.
 
-**Mage** Level 1-5: +20Hp, +30Manna, +5Damage.
-Level 6-10: +30Hp, +50Manna, +15Damage.
-Level 11-20: +50Hp, +70Manna, +15Damage.
+**Mage** Level 1-5: +20Hp, +30Mana, +5Damage.
+Level 6-10: +30Hp, +50Mana, +15Damage.
+Level 11-20: +50Hp, +70Mana, +15Damage.
 
 ## Enemies
 This kind of entities will be founded on Quests. These are distributed by the map level, put strategically. If 50% of all the enemies are killed, the level are going to spawn randomly so many, in such way to keep player always alert.
