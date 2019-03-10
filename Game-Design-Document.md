@@ -1,6 +1,8 @@
 # Overview 
 Final Fantasy Mystery World is a roguelike game where the narrative takes the player into a medieval world full of fantasies. 3 types of heroes the player will be able to choose and upgrade it during 3 different quests, each one even more difficult than the previous one because at the end, a final boss will be waiting for the hero.
 
+![Overview](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Overview.jpg)
+
 Every quest will have enemies; these enemies will help the player to get more experience to level up the hero and money to level up the damage and buy new abilities at the shop. It is important to give that feedback to the player with the enemies and at the end of every quest completing those objectives so he/she will want more any time.
 
 These abilities will help the player to experience a better gameplay, using them as a synergy with the attack system to have more fun and experience that feeling of flow that, as designers, we search.
@@ -191,20 +193,28 @@ This is a resource to premet player scale in order to progress as new level enem
 * **Backpack:** This will be a free gift from the owner's shop. This will give us the opportunity to keep items, the limitated space will be 5 slots only for potions, others items will be absorved by character.
 
 * **Health potion:** This recipient will be sold for 250 Gold in the shop and will contain an elixir that restore the entire life.
+![PotiHP](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/PotiHP.png)
 
 *  **Mana potion:** This recipient is likely the last one, will be sold for 250 Gold in the shop and will contain an elixir that restore the entire manna.
+![PotiManna](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mana%20Poti.png)
 
 * **Abilities:** The abilities become a must have if you want to enter to next quests. This slot can only be bought once time  
 
-|  IMAGE  |  NAME  |  DESCRIPTION |  SHOP COST |  SCALE DAMAGE | MANNA COST 
-| :----------: | :--------: | :--------------------: | :----: | :----: | :----: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
+|  IMAGE  |  NAME  |  DESCRIPTION |  SCALE DAMAGE | MANNA COST 
+| :----------: | :--------: | :--------------------: | :----: | :----: |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/FirstAbility.png) | Beginner necklace gem | This is the first Ability that player obtain in the tutorial, there are 1 different 1st Ability for character, explained [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#save-properties) 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/IcePowerQueen.png) | Ice Queen Soul | This Ability gives you the power of the "Ice Queen", player can flash 3 tiles| - | 20 |
+
 
 
 * **Upgrade weapon:** This item automatically will give us more damage as stat. It will cost 1500 Gold and give us +100 of Damage. This only can be bought once time.
+
+|  IMAGE  |  NAME  |  DESCRIPTION |  SHOP COST | 
+| :----------: | :--------: | :--------------------: | :----: |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/sword.png) | Legendary Sword | This is the Upgrade of the "Warriorr's" pricipal weapon, increase the total damage of the player| 500|
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/bow.png) | Legendary Bow | This is the Upgrade of the "Archer's" pricipal weapon, increase the total damage of the player| 500| 
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/MageSword.png) |Legendary MageSword |This is the Upgrade of the "Mage's" pricipal weapon, increase the total damage of the player| 500|
+
 
 ## Save Properties
 The save method is going keep all variables like gold, hp, manna, damage, experiennce, level of the character. Also will keep the items that player has, and the point of the story/quests flow that player has arrived.
