@@ -39,8 +39,8 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Shop.png) |  -  |  Shop  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Quest_zone.png) |  -  |  Quest zone  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Second_quest.png) |  -  |  Second quest level  |
-| ![]() |  -  |  Mini BOSS room  |
+| ![]() |  -  |  MINI BOSS room  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Final_quest.png) |  -  |  Final quest level  |
-| ![]() |  -  |  BOSS room  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Final_BOSS_Stage.png) |  -  |  FINAL BOSS stage  |
 
 # Links to all resource files
