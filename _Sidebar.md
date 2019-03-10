@@ -43,7 +43,7 @@
   + [Polish](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#polish)
     + [Character selection](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#character-selection)
     + [Companion Pet](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#companion-pet)
-  + [Controlls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controlls)
+  + [Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controls)
 + [Art Bible](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Art-Bible)
 + [Audio Bible](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Audio-Bible)
   + [Description of the Audio Style](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Audio-Bible#description-of-the-audio-style)
