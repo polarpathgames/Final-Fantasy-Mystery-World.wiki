@@ -64,29 +64,29 @@ It will be a dangerous and greatful adventure where the player way to think will
 # Game Loop
 This is the Engage System, designed to approach user to an unstoppable player progression.
 
-![Game loop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Engage_System.png)
+![Game loop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Engage_System.png)
 
 # Lobby Shuttle
 
 The Lobby is a Safe Zone, that means that player can not die o lose Health Points there. Also, unlike inside Quests the movement is absolutely free, there is no grid. The biggest part of the story elapses here.
 
-![Map lobby](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Map%20Lobby.png)
+![Map lobby](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map%20Lobby.png)
 
 This Safe Zone has four  functionalities:
 
-![Lobby](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Lobby%20Diagram.png)
+![Lobby](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Lobby%20Diagram.png)
 
 ## Home
 This is the safest zone in the game, the music and the art must transmit calm to player. Here, player will respawn every time he abort mission or die. Also, he can save their progress if he want.
  
-![Home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Home.png)
+![Home](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Home.png)
 On this picture the green zone represents the walkeable tiles. Inside this there is an ENTER/EXIt square and the blue circle P1, that represents where the player respawn when abort or die. Finnaly the yellow slot that saves the game when the playe interacts.
 
 To see save method go [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#save-properties)
 ## Shop
 This zone is where the player will transform the rewards (coins), into character improves with buyable items.
 
-![Shop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Shop.png)
+![Shop](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Shop.png)
 
 The green tiles shows the walkeable zone, and the yellow one open the shop UI, where player can buy items.
 
@@ -109,7 +109,7 @@ Map position: Down to left. This is because as heroes journey say, a structure s
 # Quests Flow
 This will be the player navigation during the Gameplay.
 
-![QuestFlow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Quest%20Flow%20Diagram.png)
+![QuestFlow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Quest%20Flow%20Diagram.png)
 
 Starting from "Introduction Quest", where player will know the basic knowledge to be prepared to start the real game. There's one special attack that game will give top player to introduce him. There is algo the first fight and obiousy the first drop, this drop rate will be 100% to be sure that player recives the gold. At the middle of the quest, player will find an extrange fountain, this will give him the opportunity to obtain a full heal or a full regeneration of manna. Finally, when player beats the end of the quest, he's gonna obtain the final reward.
 
@@ -129,7 +129,7 @@ The lose condition is clear and simple, if the player dies in the middle of a qu
 ## Movement System
 As we can see on the following gif, player can move 4 Directions on the isometric style using the Left-Joystick: N,O,S,E. But, if player press "RT" button, when uses the Left-Joystick he are going to move diagonals: N-O, S-O, N-E, N-E. He can only move one box per turn, if the movement has done the turn is out and other moving entities can do the same patrons. 
 
-![Movement System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Movement_System.gif)
+![Movement System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Movement_System.gif)
 
 Do not confuse the basic movement with movement abilities. These can move player multiple slots if are used.
 
@@ -140,7 +140,7 @@ To check a scheme of the controllers click [here](https://github.com/polarpathga
 ## Combat System
 The combat will be useful only when player enters in a quest. As the movement, the player can attack only in 4 directions: N/O/S/E. The basic attack range is one square in the direction that characters faces, as the gif shows, the player attacks with the basic hability moving his position forward and backward quicky, here is when the enemy recive the damage. This variable is the character stat named "Damage", and scale per one, that means that the basic attack always be the same than the Damage stat.
 
-![Combat System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Combat_System.gif)
+![Combat System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Combat_System.gif)
 
 The basic attack is not the unique way to deal damage to other entities, there's one more, the special attacks named abilities as well. The way to throw one of these is opening the menu with LT and choosing one, this automatically will throw up. The range will vary according to the type of ability. You can see all abilities in the special attack table, showed [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
 
@@ -164,14 +164,14 @@ All enemies are not going to be the same:
 
 |  IMAGE  |  NAME  |  DESCRIPTION  |  HP |  DAMAGE | GOLD DROP  | XP |  QUEST WHERE IT IS FOUND
 | :----------: | :--------: | :--------------------: | :----: | :----: | :----: | :------: |:--------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 150 | 3 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 |150 | 3 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 |50 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy3.png) | Queen Remedi| Medium Boss, she can heal himself|350 | 60-65 | 250-500 |500 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy4.png) | King Ifrit| Medium Boss, range and area damage|500 | 90-115 | 500 |1000 | 2 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Enemy5.png) | God Ardrammalech| Final Boss, 3 kind of special attacks, teletransport, summon Carnivor plants|500 | 90-115 | 500 |2000 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 150 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 |150 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 |50 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy3.png) | Queen Remedi| Medium Boss, she can heal himself|350 | 60-65 | 250-500 |500 | 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy4.png) | King Ifrit| Medium Boss, range and area damage|500 | 90-115 | 500 |1000 | 2 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy5.png) | God Ardrammalech| Final Boss, 3 kind of special attacks, teletransport, summon Carnivor plants|500 | 90-115 | 500 |2000 | 3 |
 
 ### PathFinding
 The non-static enemies will have a PathFinding System to find and follow player, the range to start following is the same as the camera vision, if the enemy is not static and is inside the camera range, he will follow player, thus, player will think enemies are coming for he all time. 
@@ -180,7 +180,7 @@ The non-static enemies will have a PathFinding System to find and follow player,
 The natural drop is the Gold. The probability of the drop when enemy die is 40%. There will be enemies like medium and final bossses that the probability will be 100% drop. 
 
 When the drop stay on the floor, player can pick up it moving just foreward as the gif shows.
-![Drop System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Drop_System.gif) 
+![Drop System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Drop_System.gif) 
 ## Money
 The currency of the game are the Gold that drops the enemies when die, also, can be founded at the end of the level. Finnaly we want the player finish the level with enough money to buy an upgrade, so, the gold founded at the end will be automatically increased if the drops were very very poor. This is a hidden mechanic and player won't know about it.
 
@@ -198,10 +198,10 @@ This is a resource to premet player scale in order to progress as new level enem
 
 |  IMAGE  |  NAME  |  DESCRIPTION |  SHOP COST |  SCALE DAMAGE | MANNA COST 
 | :----------: | :--------: | :--------------------: | :----: | :----: | :----: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Item.png) | Sample Text | Sample Text| 300| 1.5 | 10 |
 
 
 * **Upgrade weapon:** This item automatically will give us more damage as stat. It will cost 1500 Gold and give us +100 of Damage. This only can be bought once time.
@@ -220,9 +220,9 @@ This is an important polish content, the gameplay will be conditioned on which c
 
 |  IMAGE  |  CLASS|  DESCRIPTION  |  HP |  MANNA| DAMAGE  
 | :---------: | :---: | :--------------------: | :----: | :----: | :----: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less manna but more life | 200 | 150 | 10|
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more manna|100 | 300 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Archer.png) |  Archer| Has less life but more attack | 100 | 150 | 20 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less manna but more life | 200 | 150 | 10|
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more manna|100 | 300 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Archer.png) |  Archer| Has less life but more attack | 100 | 150 | 20 |
 
 ## Companion Pet
 
@@ -230,7 +230,7 @@ The companion pet is an entity that will follow player every where. The skin of 
 
 # Controls
 
-![Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/GDD/Controls3.png)
+![Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Controls3.png)
 * **Left Joystick: Move** -Player Movement between grid squares.
 * **D-Pad: Change Direction** -Rotate player Direction without losing turn.
 * **Start: Pause** -Opens the menu to Exit, abort mission, return to game, and the global game options. 
