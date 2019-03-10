@@ -75,3 +75,9 @@ When the player completes a quest the following screen will appear, encouraging 
 In addition, as soon as the player has completed the game, the following screen will appear:
 
 ![End game image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/end_game.jpg)
+
+## Atlas
+
+Here there is the atlas with all sprites that will be used for all UI:
+
+![Atlas image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/atlas.png)
