@@ -19,9 +19,9 @@ The last milestone, no extra content is done. So this one is used to improve som
 Every version is explained in [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Tech-Design-Document#version-list).
 So the calendar will be the following:
 
-![Calendar March](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/wiki/Project_Plan/CALENDAR_MARCH.PNG)
-![Calendar April](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/wiki/Project_Plan/CALENDAR_APRIL.PNG)
-![Calendar May](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/wiki/Project_Plan/CALENDAR_MAY.PNG)
+![Calendar March](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/docs/wiki/Project_Plan/CALENDAR_MARCH.PNG)
+![Calendar April](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/docs/wiki/Project_Plan/CALENDAR_APRIL.PNG)
+![Calendar May](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/docs/wiki/Project_Plan/CALENDAR_MAY.PNG)
 
 ## Sprints
 Sprints are going to last one week due to the intense calendar. Each Sprint is going to have clear **objectives** that will help us mantaining a clear view of the Project. All sprints are going to start on Mondays.
@@ -58,7 +58,7 @@ Here we are going to clarify some risks that we could have during the Project re
 
 We have created a Gantt Chart in order to visualize better our plan in the present and especially, in the future.
 
-![Gantt Chart](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/wiki/Project_Plan/GANTT_CHART.png)
+![Gantt Chart](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/develop/docs/wiki/Project_Plan/GANTT_CHART.png)
 
 Also, if we find any problem during the production of the game, [here](https://docs.google.com/spreadsheets/d/1JG-jPluktJ3aqkwyvPqYpy2YZi8Lc5hXh6TbvURnBzY/edit?usp=sharing) we have the excel ready to be changed.
 
