@@ -43,6 +43,16 @@ For the sound effects we have used the Final Fantasy Tactics (PS) game, which pr
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  [FFMW_SFX_Punch1](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/Final_Fantasy_Mystery_World/Game/assets/audio/sfx/FFMW_SFX_Punch1.wav)  |  Warrior Abbility 1  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  [FFMW_SFX_Punch2](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/Final_Fantasy_Mystery_World/Game/assets/audio/sfx/FFMW_SFX_Punch2.wav)  |  Warrior Abbility 2  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  [FFMW_SFX_Punch3](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/Final_Fantasy_Mystery_World/Game/assets/audio/sfx/FFMW_SFX_Punch3.wav)  |  Warrior Abbility 3  | Battle Action |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  [FFMW_SFX_Arrow1](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/Final_Fantasy_Mystery_World/Game/assets/audio/sfx/FFMW_SFX_Arrow1.wav)  |  Archer Abbility 1  | Battle Action |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  [FFMW_SFX_Arrow2](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/Final_Fantasy_Mystery_World/Game/assets/audio/sfx/FFMW_SFX_Arrow2.wav)  |  Archer Abbility 2  | Battle Action |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  [FFMW_SFX_Arrow3](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/Final_Fantasy_Mystery_World/Game/assets/audio/sfx/FFMW_SFX_Arrow3.wav)  |  Archer Abbility 3  | Battle Action |
+
+
+
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  [FFMW_SFX_Punch3](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/Final_Fantasy_Mystery_World/Game/assets/audio/sfx/FFMW_SFX_Archer_Death_Scream.wav)  |  Warrior Death Scream & Archer Death Scream  | Battle Action |
+
+
+
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  -  |  Pick up object  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  -  |  Pick up money  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Music_Note.png) |  -  |  Open inventary  | Battle Action |
