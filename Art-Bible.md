@@ -9,7 +9,8 @@ Es muy importante tener una buena cohesión entre diferentes estilos de arte par
 A parte de utilizar el estilo manga para proporcionar imágenes detalladas de los personajes (como en el main menu), hemos querido combinar ambos estilos para hacer aproximaciones de personajes sin sacar al jugador del estilo principal, el pixel art.
 ## Game art thematic
 El juego está ambientado en un mundo de fantasía el cual se presenta mediante un mundo real. En este mundo podemos encontrar criaturas mágicas de todo tipo y habitantes algo curiosos.
-El ambiente tiende a ser variado. Desde verdes praderas a montes nevados.
+El ambiente tiende a ser variado, desde verdes praderas a montes nevados.
+Los personajes son muy expresivos. Tienden a emocionarse según el tema del cual se esté hablando, lo que ofrece también un toque de humor.
 
 # Art List
 ## Main Characters
