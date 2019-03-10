@@ -2,9 +2,9 @@
 
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/General_Analysis/Final_Fantasy_Tactics_Advance.png)
 
-Final Fantasy Tactics Advance is a tactical role-playing game. TRPG is a subgenre of RPG that gives more emphasis to the strategy. Final Fantasy TA bases its gameplay in a quest system. You have to buy quests in the shop and go to complete it, once completed it will give a reward that you can uso to buy new weapons and equipment. You also level up beating enemies, that allows you to learn new abilities and get stronger. Every quest consist in a map with enemies and you have to beat them with different laws that modify your possible strategy to complete the quest. Combat system consist in a turn based combat in a isometric grid. In each turn one character can move through grid and attack.
+Final Fantasy Tactics Advance is a tactical role-playing game. TRPG is a subgenre of RPG that gives more emphasis to the strategy. Final Fantasy TA bases its gameplay in a quest system. You have to buy quests in the shop and go to complete it, once completed it will give a reward that you can use to buy new weapons and equipment. You also level up beating enemies, that allows you to learn new abilities and get stronger. Every quest consists in a map with enemies and you have to beat them with different laws that modify your possible strategy to complete the quest. Combat system consists in a turn based combat in a isometric grid. In each turn one character can move through grid and attack.
 
-Other important aspect is the team composition. Each member will have differents jobs, one of 34 availables. Each job conditions member's stats, abilities and equipment. You have to have a balanced team to could complete the quests. During the game, new members can join to the team.
+Other important aspect is the team composition. Each member will have differents jobs, one of 34 availables. Each job conditions member's stats, skills and equipment. You have to have a balanced team in order to complete the quests. During the game, new members can join to the team.
 
 # History of the game
 The rumors of the development of the game began since Square announced its agreement with Nintendo by which games of the Final Fantasy saga would reappear in the consoles of this company. The Tactics Advance development team, Product Development Division-4, was built with the workers of Quest Corporation and began working on the game in February 2002. Although initially it was planned to make a new version of PlayStation's Final Fantasy Tactics, finally it was decided to create a new story and add several significant changes in the general approach of the game to make it more in line with the users of the Game Boy Advance portable console. 
@@ -53,7 +53,7 @@ Queen Remedi is Mewt's mother, she is the Queen of Ivalice. To return to the rea
 
 Final Fantasy Tactics Advance was very well received around the world. The fact of being a spin-off of a popular saga, like Final Fantasy is, it helps to well positioning. Its particular gameplay, history and world makes people from all ages want to play it. Also the jump to a portable console combined with the quests system, makes player can play one quest when they were hurried in time or spend lot of hours playing it.
 
-Final Fantasy Tactics Advance sold one million units between Europe and North America. Since its release to 2006, it was the 40th highest-selling game launched for the Game Boy Advance in USA, and in 2007, IGN stressed Final Fantasy Tactics Advance on 14th place in best games of GBA lifetime. The game has sold more than 2 mmillion units. Final Fantasy has today a medium grade of 9/10, being one of the best game of Game Boy Advance remembered.
+Final Fantasy Tactics Advance sold one million units between Europe and North America. Since its release to 2006, it was the 40th highest-selling game launched for the Game Boy Advance in USA, and in 2007, IGN stressed Final Fantasy Tactics Advance on 14th place in best games of GBA lifetime. The game has sold more than 2 million units. Final Fantasy has today a medium grade of 9/10, being one of the best game of Game Boy Advance remembered.
 
 # Similar Games
 
@@ -65,7 +65,7 @@ We will analyze some similar games that came out in the same time, style or gend
 
 First game of Fire Emblem's saga. Developed by _Intelligent Systems_ and _Nintendo_, and released only in Japan on NES. That game starts the TRPG genre on videogames. It makes a gameplay base that will follow all Fire Emblem's saga.
 
-Its gameplay consist in player moves the army through screens, moving in a orthogonal grid. Battle is turn based, where player moves and attack opponent's army. When player attacks an enemy, a screen appears with an individual battle with the two opponents. Each character class has an unique functions during the battle. When a character makes an action, will gain experience, every 100 exp will raise a level, increasing its stats.
+Its gameplay consists in the player moving the army through screens, moving in a orthogonal grid. Battle is turn based, where player moves and attack opponent's army. When player attacks an enemy, a screen appears with an individual battle with the two opponents. Each character class has unique functions during the battle. When a character makes an action, will gain experience, every 100 exp will raise a level, increasing its stats.
 
 ## Fire Emblem: Fūin no Tsurugi
 
@@ -79,7 +79,7 @@ It was released a year after Final Fantasy Tactics Advance on the same console, 
 
 ![Rekka](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/General_Analysis/Fire_Emblem_Rekka.jpg)
 
-The sequel of Fire Emblem: Fūin no Tsurugi has an especial feature because it was the first Fire Emblem that was released internationally. It follows the line of its predecessor, upgrading the graphics and adapting it to the international market that hadn't had any Fire Emblem game.
+The sequel of Fire Emblem: Fūin no Tsurugi has a special feature because it was the first Fire Emblem that was released internationally. It followed the line of its predecessor, upgrading the graphics and adapting it to the international market that hadn't had any Fire Emblem game.
 
 ## Front Mission 1st
 
