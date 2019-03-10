@@ -66,7 +66,7 @@ The characters are very expressive, so they tend to get excited according to the
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Final_quest.png) |  -  |  Final quest level  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Final_BOSS_Stage.png) |  -  |  FINAL BOSS stage  |
 
-[Take a look to characters animations here!!](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/tree/master/Final_Fantasy_Mystery_World/Game/assets/sprites)
+# [Take a look to characters animations here!!](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/tree/master/Final_Fantasy_Mystery_World/Game/assets/sprites)
 
 # Links to all resource files
 [Spriters Resource](https://www.spriters-resource.com/game_boy_advance/fftacticsadv/)
