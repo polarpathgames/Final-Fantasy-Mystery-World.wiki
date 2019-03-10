@@ -31,7 +31,7 @@ Main menu diagram flow:
 
 In this screen, at the bottom left there will be HUD where the player stats will be shown: _HP_ (Health Point), _MP_ (Mana Points) and _Atk_ (attack).
 
-As we are extracting different features from _Pokemon: Mystery Dungeon_ games, we will adapt the combat system to this games. So, whenever the player wants to attack, will have to press _RT_ (right trigger) to show a menu at the bottom right where all the skills will appear to be selected with the following buttons.
+As we are extracting different features from _Pokemon: Mystery Dungeon_ games, we will adapt the combat system to this games. So, whenever the player wants to attack, will have to press _LT_ (left trigger) to show a menu at the bottom right where all the skills will appear to be selected with the following buttons.
 
 ![In-game image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/ingame.jpg)
 
