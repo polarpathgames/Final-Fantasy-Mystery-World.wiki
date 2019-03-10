@@ -1,1 +1,1 @@
-[![https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/home_btn.png](https://static.thenounproject.com/png/610387-200.png)](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki)
+[![<img src="https://static.thenounproject.com/png/610387-200.png)" width="20">](https://static.thenounproject.com/png/610387-200.png)](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki)
