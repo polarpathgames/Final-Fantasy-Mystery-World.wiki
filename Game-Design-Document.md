@@ -220,7 +220,11 @@ This is a resource to premet player scale in order to progress as new level enem
 The save method is going keep all variables like gold, hp, manna, damage, experiennce, level of the character. Also will keep the items that player has, and the point of the story/quests flow that player has arrived.
 
 # Maps
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map1.jpg)
 
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map2.jpg)
+
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map3.jpg)
 
 
 # Polish
