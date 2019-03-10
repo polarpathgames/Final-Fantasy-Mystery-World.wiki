@@ -249,12 +249,12 @@ The save method is going keep all variables like gold, hp, mana, damage, experie
 The objective of this tutorial level is for the player to become familiar with the main mechanics of the game. In the first room in which the player enters he faces his first enemy of the game. After defeating him the player will learn his first ability. In the next room he will test it against the 3 enemies. In the next room the player will discover how to use the fountain to recover the health. Finally, the player will test what they have learned and will face a mini-boss.
 
 ## Quest 2 level
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map2.jpg)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map2.png)
 
 In this second map the player will have more freedom to explore the map. Now the player will have to choose  if he wants to risk dying to find the fountain and recover his health, or kill more enemies to have more money to spend in the store.
 
 ## Quest 3 level
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map3.jpg)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map3.png)
 
 In the final level the player should have bought the second ability and he should have enough potions to withstand the enemies. The player can not fight with the last boss without first having faced the previous boss. The path will be blocked and you can only overcome it when you get your last ability by defeating the first boss of the level. With this ability he will overcome the block and he will face the last enemies before the final boss.
 
