@@ -183,12 +183,20 @@ All enemies are not going to be the same:
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 150 | 3 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 |150 | 3 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 |50 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy3.png) | Queen Remedi| Medium Boss, she can heal himself|350 | 60-65 | 250-500 |500 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy4.png) | King Ifrit| Medium Boss, range and area damage|500 | 90-115 | 500 |1000 | 2 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy5.png) | God Ardrammalech| Final Boss, 3 kind of special attacks, teletransport, summon Carnivor plants|500 | 90-115 | 500 |2000 | 3 |
-
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 |150 | 3 || ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy5.png) | God Ardrammalech| Final Boss, 3 kind of special attacks, teletransport, summon Carnivor plants|500 | 90-115 | 500 |2000 | 3 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_01.png) |  Carnivorous plant 1  | Static enemy | 100 | 10 | 25 | Tutorial |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_02.png) |  Carnivorous plant 2  |  Static enemy | 200 | 20 | 50 | Quest 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_03.png) |  Frog 1  | Same Player way to movement, same way to attack| 50 | 15 | 50 | Tutorial |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_04.png) |  Frog 2  | Same Player way to movement and same way to attack | 200  | 30 | 100 | Quest 2|
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_05.png) |  Totem 1  | Same player way to movement and attack throwing spells 1x2 tiles | 50 | 10 | | Quest1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_06.png) |  Totem 2  |  Same way to movement and attack throwing spells in area 3x3 tiles centering on his tile position | 75 | 20 | 100 | Quest 2| 
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_07.png) |  Buster 1  |   | | | | Tutorial| 
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_08.png) |  Buster 2  || | | | Quest1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_09.png) |  Dragon 1  || | | | Quest1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_10.png) |  Dragon 2  | | | | | Quest2 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_11.png) |  Demon  |  - | | | | Quest 2|
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_12.png) |  Dark mage  | | | | | Quest 2|
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_13.png) |  Magical creature ice  |  -  |
 Every single normal enemy will give player an amount to 100XP, Medium Bosse 1500XP, and finally Final Bosses 5000XP.
 
 ### PathFinding
