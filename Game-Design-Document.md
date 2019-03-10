@@ -113,7 +113,7 @@ This will be the player navigation during the Gameplay.
 
 ![QuestFlow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Quest%20Flow%20Diagram.png)
 
-Starting from "Introduction Quest", where player will know the basic knowledge to be prepared to start the real game. There's one special attack that game will give top player to introduce him. There is algo the first fight and obiousy the first drop, this drop rate will be 100% to be sure that player recives the gold. At the middle of the quest, player will find an extrange fountain, this will give him the opportunity to obtain a full heal or a full regeneration of manna. Finally, when player beats the end of the quest, he's gonna obtain the final reward.
+Starting from "Introduction Quest", where player will know the basic knowledge to be prepared to start the real game. There's one special attack that the game will give to player to introduce him to the ability system. There is also the first fight and obiously the first drop, this drop rate will be 100% to be sure that player recives the gold. At the middle of the quest, player will find an extrange fountain, this will give him the opportunity to obtain a full heal or a full regeneration of manna. Finally, when player beats the end of the quest, he's gonna obtain the final reward.
 
 After improving himself in the lobby, the First Quest will start. Here the player will go find a special attack to be more powerfull, this ability will be found on the temple of the godness.
 
