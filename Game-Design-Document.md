@@ -189,7 +189,7 @@ All enemies are not going to be the same:
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy4.png) | King Ifrit| Medium Boss, range and area damage|500 | 90-115 | 500 |1000 | 2 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy5.png) | God Ardrammalech| Final Boss, 3 kind of special attacks, teletransport, summon Carnivor plants|500 | 90-115 | 500 |2000 | 3 |
 
-Every single normal enemy will give player an amount to 100XP, Medium Bossew 1500XP, and finally Final Bosses 5000XP.
+Every single normal enemy will give player an amount to 100XP, Medium Bosse 1500XP, and finally Final Bosses 5000XP.
 
 ### PathFinding
 The non-static enemies will have a PathFinding System to find and follow player, the range to start following is the same as the camera vision, if the enemy is not static and is inside the camera range, he will follow player, thus, player will think enemies are coming for he all time. 
