@@ -32,15 +32,15 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 | :----------: | :--------: | :-------------------------------: |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_01.png) |  Carnivorous plant 1  |  -  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_02.png) |  Carnivorous plant 2  |  -  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_03.png) |  Carnivorous plant  |  -  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_04.png) |  Frog 1  |  -  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_05.png) |  Frog 2  |  -  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_06.png) |  Totem 1  |  -  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_07.png) |  Totem 2  |  -  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_08.png) |  Buster 1  |  -  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_09.png) |  Buster 2  |  -  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_10.png) |  Dragon 1  |  -  |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_11.png) |  Dragon 2  |  -  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_03.png) |  Frog 1  |  -  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_04.png) |  Frog 2  |  -  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_05.png) |  Totem 1  |  -  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_06.png) |  Totem 2  |  -  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_07.png) |  Buster 1  |  -  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_08.png) |  Buster 2  |  -  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_09.png) |  Dragon 1  |  -  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_10.png) |  Dragon 2  |  -  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_11.png) |  Demon  |  -  |
 ## Stages
 |  SPRITE  |  NAME  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
