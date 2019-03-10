@@ -138,7 +138,7 @@ On another hand, we have the opportunity to move the direction the player faces.
 To check a scheme of the controllers click [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controlls)
 
 ## Combat System
-The combat will be useful only when player enters in a quest. As the movement, the player can attack only in 4 directions: N/O/S/E. The basic attack range is one square in the direction that characters faces, as the gif shows, the player attacks with the basic hability moving his position forward and backward quicky, here is when the enemy recive the damage. This variable is the character stat named "Damage", and scale per one, that means that the basic attack always be the same than the Damage stat.
+The combat will be useful only when player enters in a quest. As the movement, the player can attack only in 8 directions: N/O/S/E. The basic attack range is one square in the direction that characters faces, as the gif shows, the player attacks with the basic hability moving his position forward and backward quicky, here is when the enemy recive the damage. This variable is the character stat named "Damage", and scale per one, that means that the basic attack always be the same than the Damage stat.
 
 ![Combat System](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Combat_System.gif)
 
