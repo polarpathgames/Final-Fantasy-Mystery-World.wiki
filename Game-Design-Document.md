@@ -187,8 +187,7 @@ When the drop stay on the floor, player can pick up it moving just foreward as t
 The currency of the game are the Gold that drops the enemies when die, also, can be founded at the end of the level. Finnaly we want the player finish the level with enough money to buy an upgrade, so, the gold founded at the end will be automatically increased if the drops were very very poor. This is a hidden mechanic and player won't know about it.
 
 ## Experience
-This is a resource to premet player scale in order to progress as new level enemies. Thus we give an advanntage to people who repeat map quests, obtaining more experience will increase character level and thus stats, so the next quest won't be so difficult. 
-
+This is a resource that premets player scale in order to progress as new level enemies. Thus, the player has an advanntage if repeat map quests, obtaining more experience will increase character number of EXP, if this number arrives to the maximum EXP number of the actual level, player will level up, and his stats will increment as well. The next maximum EXP number will increase logaritmically. So level 100 has bigger maximum EXP number than level 1.
 ## Items
 * **Backpack:** This will be a free gift from the owner's shop. This will give us the opportunity to keep items, the limitated space will be 5 slots only for potions, others items will be absorved by character.
 
