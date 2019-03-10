@@ -159,16 +159,17 @@ The basic attack is not the unique way to deal damage to other entities, there's
 
 All these stats will increase as the player level up, but evasion will keep in 10% always. 
 
-* **How stats grow:** Depending on the character chosen, the stats will grow differently. 
-Warrior Level 1-5: +40Hp, +20Manna, +10 Damage.
+* **How stats grow:** Depending on the character chosen, the stats will grow differently: 
+
+**Warrior** Level 1-5: +40Hp, +20Manna, +10 Damage.
 Level 6-10: +50Hp, +20Manna, +15Damage.
 Level 11-20: +70Hp, +20Manna, +25Damage.
 
-Archer Level 1-5: +30Hp, +20Manna, +15 Damage.
+**Archer** Level 1-5: +30Hp, +20Manna, +15 Damage.
 Level 6-10: +40Hp, +30Manna, +25Damage.
 Level 11-20: +60Hp, +40Manna, +25Damage.
 
-Mage Level 1-5: +20Hp, +30Manna, +5Damage.
+**Mage** Level 1-5: +20Hp, +30Manna, +5Damage.
 Level 6-10: +30Hp, +50Manna, +15Damage.
 Level 11-20: +50Hp, +70Manna, +15Damage.
 
