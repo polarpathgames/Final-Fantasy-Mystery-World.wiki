@@ -1,9 +1,9 @@
 # Final Fantasy Mystery World
 ![https://www.zerochan.net/687807](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Home/Final_Fantasy_Mystery_World_Home.jpg) (extracted from: https://www.zerochan.net/687807) 
 
-Final Fantasy Mystery World is a Roguelike game based on Final Fantasy Tactics Advance. The player will enter in a book that teletransport him to the world of Final Fantasy. In order to help his friend, the player will travel around the kingdom to rescue him from the claws of the evil monster. First time the character arrives at Final Fantasy, will meet a little creature that helps him to be stronger.
+Final Fantasy Mystery World is a Roguelike game based on Final Fantasy Tactics Advance. The player will enter in a book that will take him to the world of Final Fantasy. In order to help his friend, the hero will travel around the kingdom to rescue him from the claws of an evil monster. When the protagonist just arrives at this newly world, he/she meets a little creature that will help him to get stronger.
 
-The player will have the option to choose between different types of character clases, with diferents stats and abilities that makes the gameplay more strategic. Player will go through different maps, defeating enemies and collecting items, for the end, get the reward of the quest.
+The player will have the option to choose between different types of hero classes, with different stats and abilities that makes the gameplay more strategic. The player will go through different maps, defeating enemies and collecting items, so that in the end, get the reward of the quest.
 
 ## Team: Polar Path Games
 Polar Path Games is a videogame company originated in the subject of "Project 2" in the second year of the university course in Terrassa, Catalonia, Spain, called: Video Game Design and Development in CITM (UPC). We are a group of seven students full of illusion to make a great game. We already have participated in other smalls projects at university and also out of it. It is our first game that we make together and will we the biggest game we will made since now. Our objective is to make a funny game that makes you remember it for a long time. Breaking ice, Creating steps.
