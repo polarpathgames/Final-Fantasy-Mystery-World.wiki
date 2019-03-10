@@ -178,22 +178,22 @@ This kind of entities will be founded on Quests. These are distributed by the ma
 
 All enemies are not going to be the same:
 
-|  IMAGE  |  NAME  |  DESCRIPTION  |  HP |  DAMAGE | GOLD DROP  | XP |  QUEST WHERE IT IS FOUND
+|  IMAGE  |  NAME  |  DESCRIPTION  |  HP |  DAMAGE | GOLD DROP  | XP |  QUEST WHERE IT IS FOUND | 
 | :----------: | :--------: | :--------------------: | :----: | :----: | :----: | :------: |:--------------: |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_01.png) |  Carnivorous plant 1  | Static enemy | 100 | 10 | 25 | 100 | Tutorial |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_02.png) |  Carnivorous plant 2  |  Static enemy | 200 | 20 | 50 | 100 | Quest 1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_03.png) |  Frog 1  | Same Player way to movement, same way to attack| 50 | 15 | 50 | 200 | Tutorial |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_04.png) |  Frog 2  | Same Player way to movement and same way to attack | 200  | 30 | 100 | 200 | Quest 2|
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_05.png) |  Totem 1  | Same player way to movement and attack throwing spells 1x2 tiles | 50 | 10 | 150 | 250 | Quest1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_06.png) |  Totem 2  |  Same way to movement and attack throwing spells in area 3x3 tiles centering on his tile position | 75 | 20 | 150 | 250 | Quest 2| 
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_07.png) |  Buster 1  | It follows the player slowly and does 1 attack every 2 of the player | 300 | 20 | 150 | 250 | Tutorial| 
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_08.png) |  Buster 2  | It follows the player slowly and does 1 attack every 2 of the player | 300 | 20 | 150 | 250 | Quest1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_09.png) |  Dragon 1  | It throw flames in a 4x4 range to the player | 250 | 70 | 200 | 300 | Quest1 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_10.png) |  Dragon 2  |  It throw flames in a 4x4 range to the player | 250 | 70 | 200 | 300 | Quest2 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_11.png) |  Demon  |  Moves at the player speed and it does 2 attacks when the player fails his attack | 300 | 100 | 250 | 400 | Quest 2|
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_12.png) |  Dark mage  | It throw spells in a 4x4 range to the player | 150 | 120 | 250 | 400 | Quest 2|
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_13.png) |  Magical creature ice  | If its close enough to the player it will attack him with meele attacks and if its in a 3x3 area it will throw magical spells | 150 | 100 | 200 | 350 | Quest 2|
 
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_01.png) |  Carnivorous plant 1  | Static enemy | 100 | 10 | 25 | Tutorial |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_02.png) |  Carnivorous plant 2  |  Static enemy | 200 | 20 | 50 | Quest 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_03.png) |  Frog 1  | Same Player way to movement, same way to attack| 50 | 15 | 50 | Tutorial |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_04.png) |  Frog 2  | Same Player way to movement and same way to attack | 200  | 30 | 100 | Quest 2|
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_05.png) |  Totem 1  | Same player way to movement and attack throwing spells 1x2 tiles | 50 | 10 | | Quest1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_06.png) |  Totem 2  |  Same way to movement and attack throwing spells in area 3x3 tiles centering on his tile position | 75 | 20 | 100 | Quest 2| 
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_07.png) |  Buster 1  |   | | | | Tutorial| 
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_08.png) |  Buster 2  || | | | Quest1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_09.png) |  Dragon 1  || | | | Quest1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_10.png) |  Dragon 2  | | | | | Quest2 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_11.png) |  Demon  |  - | | | | Quest 2|
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_12.png) |  Dark mage  | | | | | Quest 2|
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_13.png) |  Magical creature ice  |  -  |
 Every single normal enemy will give player an amount to 100XP, Medium Bosse 1500XP, and finally Final Bosses 5000XP.
 
 ### PathFinding
