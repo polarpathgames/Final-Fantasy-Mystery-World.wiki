@@ -2,6 +2,10 @@ Include all the art that will be used and concept art of the new art needed to s
 new features. Analysis of the mood and the intention behind the graphics. Animations analysis.
 
 # Art Analysis
+## General info
+En Final Fantasy Mystery World usamos mayormente un estilo de arte pixel art el cual se utilizaba en Game Boy Advance. La mayoría de sprites han sido extraídos del juego oficial Final Fantasy Tactics Advance (GBA), lanzado en febrero de 2003. Hemos elegido también otro estilo de arte como el manga japonés para las partes no jugables del juego, en donde el jugador puede apreciar con claridad el detalle de los dibujos.
+Hablando de la paleta de color, generalmente está estructurada de manera que los colores más vivos y llamativos predominan en los personajes, al igual que su fuerte contraste y su alta saturación en comparación a los escenarios, los cuales son más soft. Estos utilizan una paleta de color pastel, o simplemente saturaciones y contrastes más bajos.
+El hecho de tener escenarios con constrastes no muy altos relaja al player, por lo que junto al buen audio del juego se genera una mejor user experience. Dejando a parte que la narrativa también influye mucho en el estado del flow generado a partir de estos conceptos gráficos.
 
 # Art List
 ## Main Characters
