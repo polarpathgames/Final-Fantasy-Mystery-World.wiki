@@ -5,8 +5,8 @@ En Final Fantasy Mystery World usamos mayormente un estilo de arte pixel art el 
 Hablando de la paleta de color, generalmente está estructurada de manera que los colores más vivos y llamativos predominan en los personajes, al igual que su fuerte contraste y su alta saturación en comparación a los escenarios, los cuales son más soft. Algunos utilizan una paleta de color pastel, o simplemente saturaciones y contrastes más bajos.
 El hecho de tener escenarios con constrastes no muy altos relaja al player, por lo que junto al buen audio del juego se genera una mejor user experience en referencia a lo que queremos transmitir en nuestro juego (en otros juegos puede funcionar una paleta de color más contrastada). Dejando a parte que la narrativa también influye mucho en el estado del flow generado a partir de estos conceptos gráficos.
 
-Es muy importante tener una buena cohesión entre diferentes estilos de arte para que el juego no se vea dividido. Al utilizar pixel art y manga hemos tenido en cuenta no hacer cambios muy bruscos para que el jugador no salga del estilo visual al que se le ha acostumbrado.
-Hemos introducido el manga por el hecho de que proporciona detalles en una más alta calidad de los sprites pixel art representativos, como los personajes. Hemos utilizado el pixel art para hacer representaciones al estilo manga, por lo que es manga pixelado. 
+Es muy importante tener una buena cohesión entre diferentes estilos de arte para que el juego no se vea dividido. Al utilizar pixel art y manga hemos tenido en cuenta no hacer cambios muy bruscos para que el jugador no salga del estilo visual al que se le ha acostumbrado, viniendo a ser el pixel art.
+A parte de utilizar el estilo manga para proporcionar imágenes detalladas de los personajes (como en el main menu), hemos querido combinar ambos estilos para hacer aproximaciones de personajes sin sacar al jugador del estilo principal, el pixel art.
 
 # Art List
 ## Main Characters
