@@ -30,12 +30,13 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 ## Stages
 |  SPRITE  |  NAME  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Library.png) |  -  |  Library  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/First_Meeting.png) |  -  |  First meeting with magical creature  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/First_Quest_Level.png) |  -  |  First quest level  |
-| ![]() |  -  |  Village  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Village.png) |  -  |  Village  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Home.png) |  -  |  Home  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Shop.png) |  -  |  Shop  |
-| ![]() |  -  |  Quest zone  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Quest_zone.png) |  -  |  Quest zone  |
 | ![]() |  -  |  Second quest level  |
 | ![]() |  -  |  Mini BOSS room  |
 | ![]() |  -  |  Final quest level  |
