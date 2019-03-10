@@ -19,13 +19,13 @@ This menu has the following buttons:
 
 In order to let the player know which feature is selecting, a red icon will appear next to the current text.
 
-![Main Menu screen](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/main_menu.jpg)
+![Main Menu screen](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/main_menu.jpg)
 
-![Options screen](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/options_menu.jpg)
+![Options screen](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/options_menu.jpg)
 
 Main menu diagram flow:
 
-![Main menu diagram](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/Main_Menu_diagram.jpeg)
+![Main menu diagram](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/Main_Menu_diagram.jpeg)
 
 ## In-game
 
@@ -33,13 +33,13 @@ In this screen, at the bottom left there will be HUD where the player stats will
 
 As we are extracting different features from _Pokemon: Mystery Dungeon_ games, we will adapt the combat system to this games. So, whenever the player wants to attack, will have to press _RT_ (right trigger) to show a menu at the bottom right where all the skills will appear to be selected with the following buttons.
 
-![In-game image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/ingame.jpg)
+![In-game image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/ingame.jpg)
 
 In addition, there will be an inventory menu where the gold, health and mana potions owned will be shown. As well as the player is going to select any potion, a small selection screen will appear in order to confirm the action. Moreover, the player can see his/her current level, the experience owned and the total to level up.
 
 We have adapted the inventory screen in order to be simple and clear. 
 
-![Inventory](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/inventory_ingame.jpg)
+![Inventory](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/inventory_ingame.jpg)
 
 Finally, there will be a pause menu where the player can choose between different options:
 
@@ -51,10 +51,10 @@ Finally, there will be a pause menu where the player can choose between differen
 
 **Main menu**: to return to the main menu
 
-![Pause menu](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/pause_menu.jpg)
+![Pause menu](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/pause_menu.jpg)
 
 In-game diagram flow:
-![In-game diagram flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/In_game_diagram.jpeg)
+![In-game diagram flow](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/In_game_diagram.jpeg)
 
 ## Win Lose Screens
 
@@ -62,7 +62,7 @@ In-game diagram flow:
 
 In order to make a transition every time the player dies or aborts a quest, the following screen will appear:
 
-![Fail quest image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/fail_quest.jpg)
+![Fail quest image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/fail_quest.jpg)
 
 This screen lets the player return to the lobby to get equipment and restart the current quest.
 
@@ -70,8 +70,8 @@ This screen lets the player return to the lobby to get equipment and restart the
 
 When the player completes a quest the following screen will appear, encouraging the player and letting to return to the lobby to continue the other quests:
 
-![Quest completed image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/quest_completed.jpg)
+![Quest completed image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/quest_completed.jpg)
 
 In addition, as soon as the player has completed the game, the following screen will appear:
 
-![End game image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/UI/end_game.jpg)
+![End game image](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/UI/end_game.jpg)
