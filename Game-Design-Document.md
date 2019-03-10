@@ -180,10 +180,7 @@ All enemies are not going to be the same:
 
 |  IMAGE  |  NAME  |  DESCRIPTION  |  HP |  DAMAGE | GOLD DROP  | XP |  QUEST WHERE IT IS FOUND
 | :----------: | :--------: | :--------------------: | :----: | :----: | :----: | :------: |:--------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 | 150 | 3 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy2.png) |  Carnivorous plant| Static Enemy | 100 | 15-25 | 10-40 | 1 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy.png) | Ultra Carnivorous plant| Static Enemy, hit with knockback |150 | 30-50 | 50-100 |150 | 3 || ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Enemy5.png) | God Ardrammalech| Final Boss, 3 kind of special attacks, teletransport, summon Carnivor plants|500 | 90-115 | 500 |2000 | 3 |
+
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_01.png) |  Carnivorous plant 1  | Static enemy | 100 | 10 | 25 | Tutorial |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_02.png) |  Carnivorous plant 2  |  Static enemy | 200 | 20 | 50 | Quest 1 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Art_Bible/Enemy_03.png) |  Frog 1  | Same Player way to movement, same way to attack| 50 | 15 | 50 | Tutorial |
