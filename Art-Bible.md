@@ -1,16 +1,16 @@
 # Art Analysis
 ## General info
-En Final Fantasy Mystery World usamos mayormente un estilo de arte pixel art el cual se utilizaba en Game Boy Advance. La mayoría de sprites han sido extraídos del juego oficial Final Fantasy Tactics Advance (GBA), lanzado en febrero de 2003. Hemos elegido también otro estilo de arte como el manga japonés para las partes no jugables del juego, en donde el jugador puede apreciar con claridad el detalle de los dibujos (manga no pixelado).
+In Final Fantasy Mystery World we mostly use a pixel art style which was used in Game Boy Advance. Most sprites have been extracted from the Final Fantasy Tactics Advance (GBA) official game, released in February 2003. We have also chosen another style of art which is Japanese manga for the non-playable parts of the game, where the player can appreciate clearly the image details (manga not pixelated).
 
-Hablando de la paleta de color, generalmente está estructurada de manera que los colores más vivos y llamativos predominan en los personajes, al igual que su fuerte contraste y su alta saturación en comparación a los escenarios, los cuales son más soft. Algunos utilizan una paleta de color pastel, o simplemente saturaciones y contrastes más bajos.
-El hecho de tener escenarios con constrastes no muy altos relaja al player, por lo que junto al buen audio del juego se genera una mejor user experience en referencia a lo que queremos transmitir en nuestro juego (en otros juegos puede funcionar una paleta de color más contrastada). Dejando a parte que la narrativa también influye mucho en el estado del flow generado a partir de estos conceptos gráficos.
+Talking about the color palette, it is generally structured in such a way that the most striking and live colors predominate in the characters, as well as its strong contrast and high saturation compared to the stages, which are more soft. Some of them use a pastel color palette, or simply a lower saturation and contrast.
+The fact of having stages with low contrasts relaxes the player, and having a good audio in the game a better user experience is generated in reference to what we want to transmit in our game (an intense color palette can work more effectively in other games). Leaving appart that the narrative also influences a lot in the state of flow generated from these graphic concepts.
 
-Es muy importante tener una buena cohesión entre diferentes estilos de arte para que el juego no se vea dividido. Al utilizar pixel art y manga hemos tenido en cuenta no hacer cambios muy bruscos para que el jugador no salga del estilo visual al que se le ha acostumbrado, viniendo a ser el pixel art.
-A parte de utilizar el estilo manga para proporcionar imágenes detalladas de los personajes (como en el main menu), hemos querido combinar ambos estilos para hacer aproximaciones de personajes sin sacar al jugador del estilo principal, el pixel art.
+It is very important to have a good cohesion between different styles of art so that the game is not shown as a divided one. When using pixel art and manga we tought about not make very abrupt changes so that the player does not leave the visual style to which he has become used to it, being the pixel art.
+Apart from using manga style to provide detailed images of the characters (as in the main menu), we wanted to combine both styles to make approximations of characters without removing the pixel art style.
 ## Game art thematic
-El juego está ambientado en un mundo de fantasía el cual se presenta mediante un mundo real. En este mundo podemos encontrar criaturas mágicas de todo tipo y habitantes algo curiosos.
-El ambiente tiende a ser variado, desde verdes praderas a montes nevados.
-Los personajes son muy expresivos. Tienden a emocionarse según el tema del cual se esté hablando, lo que ofrece también un toque de humor.
+The game is set in a fantasy world which is presented through a real world. In this fictional world we can find magical creatures of all kinds and somewhat curious villagers.
+The environment tends to be varied, from green lands to snowy mountains.
+The characters are very expressive, so they tend to get excited according to the topic they are talking about, which also offers a humor touch.
 
 # Art List
 ## Main Characters
