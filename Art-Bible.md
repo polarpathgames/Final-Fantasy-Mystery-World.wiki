@@ -7,6 +7,7 @@ El hecho de tener escenarios con constrastes no muy altos relaja al player, por 
 
 Es muy importante tener una buena cohesión entre diferentes estilos de arte para que el juego no se vea dividido. Al utilizar pixel art y manga hemos tenido en cuenta no hacer cambios muy bruscos para que el jugador no salga del estilo visual al que se le ha acostumbrado, viniendo a ser el pixel art.
 A parte de utilizar el estilo manga para proporcionar imágenes detalladas de los personajes (como en el main menu), hemos querido combinar ambos estilos para hacer aproximaciones de personajes sin sacar al jugador del estilo principal, el pixel art.
+## Game art thematic
 
 # Art List
 ## Main Characters
