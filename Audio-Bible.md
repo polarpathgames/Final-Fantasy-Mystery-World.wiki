@@ -37,7 +37,6 @@ For the sound effects we have used the Final Fantasy Tactics (PS) game, which pr
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Jump into water  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Jump out of water  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Basic attack  | Battle Action |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Basic damage attack  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Basic damage recived  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Enemy special attack damage recived  | Battle Action |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Audio_Bible/Sprite_Image/Music_Note.png) |  -  |  Enemy special attack damage attacked| Battle Action |
