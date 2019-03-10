@@ -30,7 +30,7 @@ new features. Analysis of the mood and the intention behind the graphics. Animat
 ## Stages
 |  SPRITE  |  NAME  |  DESCRIPTION  | 
 | :----------: | :--------: | :-------------------------------: |
-| ![]() |  -  |  First meeting with magical creature  |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/First_Meeting.png) |  -  |  First meeting with magical creature  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/First_Quest_Level.png) |  -  |  First quest level  |
 | ![]() |  -  |  Village  |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/Art_Bible/Home.png) |  -  |  Home  |
