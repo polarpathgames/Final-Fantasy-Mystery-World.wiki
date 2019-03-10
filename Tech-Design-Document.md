@@ -218,7 +218,7 @@ Ifs "{" will be always in the same line that the condition.
 
 This UML is our main core code that will be extended. While developing the game, this UML will be changed for one specific for the entity sistem and another for the UI sistem.
 
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/TDD/app_uml.png?raw=true)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/TDD/app_uml.png?raw=true)
 
 # Target Hardware
 
@@ -268,7 +268,7 @@ The code will be divided into 5 branches that will always be open:
 When new features have to be programmed, the branches will be created and deleted as necessary.
 If the code in the master branch had a critical bug that would crash or severely affect the game, the hotfix branch would be created to fix the bug as soon as possible.
 
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/TDD/Git_Flow.png)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/TDD/Git_Flow.png)
 
 # Version List
 
@@ -288,4 +288,4 @@ This is what we will put in each different verison:
 # Build Method Delivery
 We will use Appveyor to automatically make the builds. Each build will be drafted in the development branch and the delivery build will be drafted in the master branch. The builds will be made when a big feature or features are added to the game or at the end of each sprint.
 
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/wiki/TDD/Appveyor_icon.png)
+![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/TDD/Appveyor_icon.png)
