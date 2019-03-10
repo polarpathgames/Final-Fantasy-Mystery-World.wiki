@@ -159,6 +159,19 @@ The basic attack is not the unique way to deal damage to other entities, there's
 
 All these stats will increase as the player level up, but evasion will keep in 10% always. 
 
+* **How stats grow:** Depending on the character chosen, the stats will grow differently. 
+Warrior Level 1-5: +40Hp, +20Manna, +10 Damage.
+Level 6-10: +50Hp, +20Manna, +15Damage.
+Level 11-20: +70Hp, +20Manna, +25Damage.
+
+Archer Level 1-5: +30Hp, +20Manna, +15 Damage.
+Level 6-10: +40Hp, +30Manna, +25Damage.
+Level 11-20: +60Hp, +40Manna, +25Damage.
+
+Mage Level 1-5: +20Hp, +30Manna, +5Damage.
+Level 6-10: +30Hp, +50Manna, +15Damage.
+Level 11-20: +50Hp, +70Manna, +15Damage.
+
 ## Enemies
 This kind of entities will be founded on Quests. These are distributed by the map level, put strategically. If 50% of all the enemies are killed, the level are going to spawn randomly so many, in such way to keep player always alert.
 
