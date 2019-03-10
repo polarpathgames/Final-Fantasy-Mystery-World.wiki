@@ -36,9 +36,7 @@ The game is expected to last 20 min, most of the time in quests and less time in
     + [Items](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#items)
     + [Save Properties](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#save-properties)
   + [Maps](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#maps)
-  + [Polish](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#polish)
-    + [Character selection](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#character-selection)
-    + [Companion Pet](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#companion-pet)
+  + [Character selection](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#character-selection)
   + [Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#controls)
 
 # Game Pillars
@@ -255,9 +253,8 @@ In this second map the player will have more freedom to explore the map. Now the
 
 In the final level the player should have bought the second ability and he should have enough potions to withstand the enemies. The player can not fight with the last boss without first having faced the previous boss. The path will be blocked and you can only overcome it when you get your last ability by defeating the first boss of the level. With this ability he will overcome the block and he will face the last enemies before the final boss.
 
-# Polish
- This is the stuff that will increase the "fun" component of our game. All ideas must go related with the Game Pillars, if not match this will be denominated not acceptable.
-## Character selection
+
+# Character selection
 This is an important polish content, the gameplay will be conditioned on which character is chosen.
 
 |  IMAGE  |  CLASS|  DESCRIPTION  |  HP |  MANA| DAMAGE  
@@ -265,10 +262,6 @@ This is an important polish content, the gameplay will be conditioned on which c
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less mana but more life | 200 | 150 | 10|
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more mana|100 | 300 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Archer.png) |  Archer| Has less life but more attack | 100 | 150 | 20 |
-
-## Companion Pet
-
-The companion pet is an entity that will follow player every where. The skin of the companion will be the same all game.
 
 # Controls
 
