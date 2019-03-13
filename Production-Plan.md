@@ -83,6 +83,14 @@ Postmortems are going to be explained in : What went well. What went wrong. What
 
 + Postmortem: Advance on the code. Work on the day of delivery. Organize better the expiration date of tasks.
 
+## Concept Discovery 11/2/2019
+
++ Duration: 2 weeks
+
++ Resume: Documentation for the project, preproduction phase.
+
++ Postmortem: Team collab and interations. Bad communication pre-delivery. Give visualization of what we have done to the team, do another meeting on weekends.
+
 # Log of average estimation deviation
 In order to keep track of the estimated and real time for each task, we will answer a Google Forms after every task.
 
