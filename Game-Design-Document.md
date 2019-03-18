@@ -266,7 +266,7 @@ This is an important polish content, the gameplay will be conditioned on which c
 
 # Controls
 
-![Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Controls3.png)
+![Controls](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/Controls3.png)
 * **Left Joystick: Move** -Player Movement between grid squares.
 * **D-Pad: Change Direction** -Rotate player Direction without losing turn.
 * **Start: Pause** -Opens the menu to Exit, abort mission, return to game, and the global game options. 
