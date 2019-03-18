@@ -279,9 +279,10 @@ This is what we will put in each different verison:
 * **0.3:** Pathfinding, Player Selection Menu, 8D art for 2 other Heroes.
 * **0.4:** Audio & fx, Tutorial, Player Logic Death, Pause Menu, UI focus, Abilities.
 * **0.5:** Basic In-Game UI, Quest 2, Shop & Home Logic, Random Map.
+  * **0.5.1:** Narrative until Tutorial Completed.
 * **0.6:** Quest 3, Enemy Drops, Input text, 1/2 enemies 8D, Buff system.
 * **0.7:** Final Boss, Inventory, 2/2 enemies 8D, Player Progression.
-* **0.8:** Balancing, Options Menu, More Audio & fx.
+* **0.8:** Balancing, Options Menu, Narrative until Ending, More Audio & fx.
 * **0.9:** Narrative Intro and Ending.
 * **1.0:** Polish & fixing bugs.
 
