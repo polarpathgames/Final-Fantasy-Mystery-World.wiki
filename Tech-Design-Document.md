@@ -281,7 +281,7 @@ This is what we will put in each different verison:
 * **0.5:** Basic In-Game UI, Quest 2, Shop & Home Logic, Random Map.
 * **0.6:** Quest 3, Enemy Drops, Input text, 1/2 enemies 8D, Buff system.
 * **0.7:** Final Boss, Inventory, 2/2 enemies 8D, Player Progression.
-* **0.8:** Balancing, More Audio & fx.
+* **0.8:** Balancing, Options Menu, More Audio & fx.
 * **0.9:** Narrative Intro and Ending.
 * **1.0:** Polish & fixing bugs.
 
