@@ -274,16 +274,16 @@ If the code in the master branch had a critical bug that would crash or severely
 
 This is what we will put in each different verison:
 
-* **0.1:** Main Menu (Start, options, exit), Player Movement, Loop Quest & Lobby
-* **0.2:** Player Basic Attack, Menu Habilities, Lobby Map & Shop & Home, Basic Enemy to kill
-* **0.3:** Pathfinding, Player Selection Menu
+* **0.1:** Main Menu (without Options), Player Movement, Loop , Tutorial Map, 1 Hero 8D art , Business Model.
+* **0.2:** Player Basic Attack, Menu Abilities, Lobby Map & Shop & Home, Basic Enemy to kill and respawn.
+* **0.3:** Pathfinding, Player Selection Menu, 8D art for 2 other Heroes, Brofiler.
 * **0.4:** Audio & fx, Tutorial, Player Logic Death, Pause Menu
-* **0.5:** Basic In-Game UI, Quest 2, Shop Logic, All art 8 directions
-* **0.6:** Quest 3, Enemy Drops
-* **0.7:** Final Boss, Inventory
-* **0.8:** Fog of War, Balancing, More Audio & fx
-* **0.9:** Narrative Intro and Ending
-* **1.0:** Polish & fixing bugs
+* **0.5:** Basic In-Game UI, Quest 2, Shop & Home Logic, Random Map.
+* **0.6:** Quest 3, Enemy Drops, Input text, 1/2 enemies 8D.
+* **0.7:** Final Boss, Inventory, 2/2 enemies 8D.
+* **0.8:** Balancing, More Audio & fx.
+* **0.9:** Narrative Intro and Ending.
+* **1.0:** Polish & fixing bugs.
 
 # Build Method Delivery
 We will use Appveyor to automatically make the builds. Each build will be drafted in the development branch and the delivery build will be drafted in the master branch. The builds will be made when a big feature or features are added to the game or at the end of each sprint.
