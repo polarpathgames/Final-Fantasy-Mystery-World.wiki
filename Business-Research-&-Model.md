@@ -1,6 +1,6 @@
-## MARKET
+## Market
 
-### GENERAL VIEW
+### General View
 
 This 2019 is going to be another big year for the videogame industry, it is expected to grow 9.8% more than last year, rising to $148.1 Billion of industry value.
 
@@ -10,7 +10,7 @@ Also this last year 2018 Console games where the ones that grew the most, even t
 
 ![Console Videogame Market](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/Business_Research/Console_Games_Market.png)
 
-### GENRES
+### Genres
 
 This past year 2018 the most successful genre was “Battle Royale” with _Fortnite_ as the leader of the genre and all videogames. This year if we study the upcoming videogames and its genres we can predict what genres will be trendy. If we take apart the “Action” and “Adventure” genres because of its generalism, we find that the “Role-Playing” is the most numerous genre with 25% of the market, followed by “Visual Novels” and “Platform” genres with 10 games out of 100.
 
@@ -32,7 +32,7 @@ Roguelike is a subgenre of role-playing video game characterized by a dungeon cr
 
 Even though other genres like “Turn-Based” games are going to be released, we can’t assure that their players will play ours because even if Final Fantasy Mystery World is a turn-based game, the image we want to give the gamers is another one more focused on “Roguelike” games.
 
-### VIDEOGAMES
+### Videogames
 
 Taking into account the previous study we can analyse some games that have been released or are going to be released this year 2019. Although there are all the “Roguelikes” and all the “Dungeon Crawlers”, we have only nominated the most popular “Role-playing” games.
 
@@ -60,7 +60,7 @@ APRIL
 
 9th : Zanki Zero: Last Beginning – PC/PS4 – ROLE-PLAYING / DUNGEON CRAWLER
 
-### CHOCOBO’S MYSTERY DUNGEON EVERY BUDDY
+### Chocobo's Mystery Dungeon Every Buddy
 
 + Release date: 20th March
 + Genre: Role-Playing 
@@ -71,7 +71,7 @@ The gameplay involves randomly generated dungeons and turn-based battles of the 
 
 We think this game is going to be the real competency, by the time our game is released Chocobo’s Mystery Dungeon will already be released. This have some pros and cons, the pros are that gamers are going to have a few months to finish this game so, in order to satisfy their anxiety Final Fantasy Mystery World is going to be released at the right time. However, the cons are that the freshness that this game is going to have is not going to be the same with our game. In order to counter that, we plan to give the gamers the freshness of being a Final Fantasy Tactics reboot. We also have planned to give the player abilities to make the game a better emerging gameplay that Chocobo’s Mystery Dungeon, also the maps are going to be smaller in order to have more intense battles.
 
-### TENDENCY
+### Tendency
 
 Finally, it is important to study what games are going to be released the same week as our game.
 This could be the two games that can compete with us during those days:
@@ -89,7 +89,7 @@ Warhammer: Chaosbane has more similarities with our game, the player selection a
 
 All of this without taking into account that Final Fantasy Mystery World is a reboot of Final Fantasy Tactics.
 
-## TARGET HARDWARE
+## Target Hardware
 
 As a general view of this year 2019, the most used platforms in terms of releases.
 
@@ -128,7 +128,7 @@ Finally, for the “Roguelike” games we have 1 game for IOS an another game fo
 | IOS       |      1 |
 | Windows   |      1 |
 
-## HOW IS IT GOING TO MONETIZE?
+## Monetization
 
 Warhammer Chaosbane: 70€
 
