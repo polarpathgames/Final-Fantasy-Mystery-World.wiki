@@ -252,9 +252,9 @@ In the second tutorial room player faces his first enemy of the game. A text wil
 
 (place here a picture)
 
-The next room will be different depending the character chosen.
+The next room will be different depending the character chosen. But in all rooms will appear  text in the wall to teach player how to open the abilities menu, and also how to move the direction of player.
 
--Archer, when obtain the ability appear 2 enemies located in front and diagonal of the player.
+-Archer, when obtain the ability appear 2 enemies located in front and diagonal of the player. 
 
 (place here a picture)
 
@@ -267,6 +267,8 @@ The next room will be different depending the character chosen.
 (place here a picture)
 
 All the enemies of the tutorial will die in 1-2 hits. You can not access enemies with basic attacks, except the Warrior.
+
+After teach player how to attack and move, the next room that he moves in, will teach the concept of "drop" and how to open the stat menu.
 
 ## Quest 2 level
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map2.png)
