@@ -221,7 +221,7 @@ This is a resource that premets player scale in order to progress as new level e
 
 |  IMAGE  |  NAME  |  DESCRIPTION |  SCALE DAMAGE | MANA COST 
 | :----------: | :--------: | :--------------------: | :----: | :----: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/FirstAbility.png) | Beginner necklace gem | This is the first Ability that player obtain in the tutorial, there are 1 different 1st Ability for character, explained [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#save-properties) 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/FirstAbility.png) | Beginner necklace gem | This is the first Ability that player obtain in the tutorial, there are different begim Abilities for every single character, | 1.5 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/IcePowerQueen.png) | Ice Queen Soul | This Ability gives you the power of the "Ice Queen", player can flash 3 tiles| - | 20 |
 
 
@@ -242,7 +242,31 @@ The save method is going keep all variables like gold, hp, mana, damage, experie
 ## Tutorial level
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map1.jpg)
 
-The objective of this tutorial level is for the player to become familiar with the main mechanics of the game. In the first room in which the player enters he faces his first enemy of the game. After defeating him the player will learn his first ability. In the next room he will test it against the 3 enemies. In the next room the player will discover how to use the fountain to recover the health. Finally, the player will test what they have learned and will face a mini-boss.
+The objective of this tutorial level is for the player to become familiar with the main mechanics of the game, it's important that player doesn't feel that is being teached. 
+
+In the first room will be the movement tutorial, in which the player has to move around N-S-E-O and also in the diagonal way. A text in the wall will appear indicating the bottons to do that. There will be some rocks that impede player's path. This only can be solved moving in diagonals.
+
+(place here a picture)
+
+In the second tutorial room player faces his first enemy of the game. A text will appear in the wall saying the botton to attack. After defeating him the player will move on to the next room, in which there will be 2 easy to kill enemies, here the player will put the previous term learned on practise.
+
+(place here a picture)
+
+The next room will be different depending the character chosen.
+
+-Archer, when obtain the ability appear 2 enemies located in front and diagonal of the player.
+
+(place here a picture)
+
+-Mage, when obtaining the ability, 3 enemies appear in front in triangle formation.
+
+(place here a picture)
+
+-Warrior, when get the ability appear 4 enemies around you by magic.
+
+(place here a picture)
+
+All the enemies of the tutorial will die in 1-2 hits. You can not access enemies with basic attacks, except the Warrior.
 
 ## Quest 2 level
 ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map2.png)
@@ -258,11 +282,11 @@ In the final level the player should have bought the second ability and he shoul
 # Character selection
 This is an important polish content, the gameplay will be conditioned on which character is chosen.
 
-|  IMAGE  |  CLASS|  DESCRIPTION  |  HP |  MANA| DAMAGE  
-| :---------: | :---: | :--------------------: | :----: | :----: | :----: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less mana but more life | 200 | 150 | 10|
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more mana|100 | 300 | 10 |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Archer.png) |  Archer| Has less life but more attack | 100 | 150 | 20 |
+|  IMAGE  |  CLASS|  DESCRIPTION  |  HP | MANA | DAMAGE | ABILITY |  
+| :---------: | :---: | :--------------------: | :----: | :----: | :----: | :--------------------: |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less mana but more life | 200 | 150 | 10| Throw an arrow with great damage to the enemy |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more mana|100 | 300 | 10 | throws a ball of energy that, upon impact, damages adjacent enemies |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Archer.png) |  Archer| Has less life but more attack | 100 | 150 | 20 | turns on its own axis damaging all the enemies that are around it |
 
 # Controls
 
