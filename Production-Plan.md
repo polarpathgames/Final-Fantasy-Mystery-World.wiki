@@ -91,7 +91,7 @@ Postmortems are going to be explained in : What went well. What went wrong. What
 
 + Postmortem: Team collab and interations. Bad communication pre-delivery. Give visualization of what we have done to the team, do another meeting on weekends.
 
-## 0.1 20/03/2019
+## Sprint 3: Version 0.1 11/03/2019
 
 + Duration: 1.5 weeks
 
