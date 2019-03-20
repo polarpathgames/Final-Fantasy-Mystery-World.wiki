@@ -91,6 +91,14 @@ Postmortems are going to be explained in : What went well. What went wrong. What
 
 + Postmortem: Team collab and interations. Bad communication pre-delivery. Give visualization of what we have done to the team, do another meeting on weekends.
 
+## 0.1 20/03/2019
+
++ Duration: 1.5 weeks
+
++ Resume: Main Menu (without Options), Player Movement, Loop , Tutorial Map, 1 Hero 8D art , Business Model.
+
++ Postmortem: Keep calm and have good vibes. Trello no updating and bad communication tracking tasks. Set reminders and stablish task priorities.
+
 # Log of average estimation deviation
 In order to keep track of the estimated and real time for each task, we will answer a Google Forms after every task.
 
