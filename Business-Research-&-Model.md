@@ -128,13 +128,19 @@ Finally, for the “Roguelike” games we have 1 game for IOS an another game fo
 | IOS       |      1 |
 | Windows   |      1 |
 
+Having all this data, we have decided to do it for Nintendo Switch and Windows. The graphics definition is not too high so we do not need PS4 or Xbox One to release them. Also Nintendo has a good indie game incubator, specifically for this type of video game, thanks to the controls it offers the game feeling increases. Windows is also a good platforms, this is because Final Fantasy Mystery World is a reboot of an old Final Fantasy, a game that people play in PC with emulators.
+
 ## Monetization
 
-Warhammer Chaosbane: 70€
+If we consider the following games as our competition:
 
-Persona Q2: 40€
+* Warhammer Chaosbane: 70€
 
-Chocobo’s Mystery Dungeon: 40 €
+* Persona Q2: 40€
+
+* Chocobo’s Mystery Dungeon: 40 €
+
+We can see that the price is quite high, if we take the 40€ of Chocobo's Mystery Dungeon as a reference for a Nintendo Switch game, we can see that our game should be cheaper due to the fact that our game is shorter and not as famous as Chocobo's. We have set the price of 5€ because we think we can enter to the market by price, apart from all the above said. It is not a problem and affordable because the production of our game will only cost time.
 
 ## References
 https://en.wikipedia.org/wiki/2019_in_video_gaming
