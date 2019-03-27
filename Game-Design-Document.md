@@ -221,7 +221,7 @@ This is a resource that premets player scale in order to progress as new level e
 
 |  IMAGE  |  NAME  |  DESCRIPTION |  SCALE DAMAGE | MANA COST 
 | :----------: | :--------: | :--------------------: | :----: | :----: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/FirstAbility.png) | Beginner necklace gem | This is the first Ability player obtains in the tutorial, every single character will have a different one, explained [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#Character_Selection) | 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/FirstAbility.png) | Beginner necklace gem | This is the first Ability player obtains in the tutorial, every single character will have a different one, explained [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#character-selection) | 1.5 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/IcePowerQueen.png) | Ice Queen Soul | This Ability gives you the power of the "Ice Queen", player can flash 3 tiles| - | 20 |
 
 
@@ -293,7 +293,7 @@ This is an important polish content, the gameplay will be conditioned on which c
 | :---------: | :---: | :--------------------: | :----: | :----: | :----: | :--------------------: |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less mana but more life | 200 | 150 | 10| Has less life but more attack | 100 | 150 | 20 | turns on its own axis damaging all the enemies that are around one tile, including diagonals |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more mana|100 | 300 | 10 | throws a ball of energy that, upon impact, damages adjacent enemies arround one tile. The maximum range is 3 tiles, if there's an enemy before kick on it |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Archer.png) |  Archer| Throw an arrow with great damage to the enemy. The maximum range is 3 tiles, if there's an enemy before kick on it |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Archer.png) |  Archer| Has less hp but more attack | 100| 150 | 20 | Throw an arrow with great damage to the enemy. The maximum range is 3 tiles, if there's an enemy before kick on it |
 
 # Controls
 
