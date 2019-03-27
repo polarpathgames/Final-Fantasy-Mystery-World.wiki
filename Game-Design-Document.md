@@ -221,7 +221,7 @@ This is a resource that premets player scale in order to progress as new level e
 
 |  IMAGE  |  NAME  |  DESCRIPTION |  SCALE DAMAGE | MANA COST 
 | :----------: | :--------: | :--------------------: | :----: | :----: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/FirstAbility.png) | Beginner necklace gem | This is the first Ability that player obtain in the tutorial, there are different begim Abilities for every single character, | 1.5 | 10 |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/FirstAbility.png) | Beginner necklace gem | This is the first Ability player obtains in the tutorial, every single character will have a different one, explained [here](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/wiki/Game-Design-Document#Character_Selection) | 1.5 | 10 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/IcePowerQueen.png) | Ice Queen Soul | This Ability gives you the power of the "Ice Queen", player can flash 3 tiles| - | 20 |
 
 
@@ -240,7 +240,6 @@ The save method is going keep all variables like gold, hp, mana, damage, experie
 
 # Maps
 ## Tutorial level
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map1.jpg)
 
 The objective of this tutorial level is for the player to become familiar with the main mechanics of the game, it's important that player doesn't feel that is being teached. 
 
@@ -279,12 +278,10 @@ Finally the last concept that player must know is the fountain safe room. Here w
 All the rooms that have enemies or fountain will have the exit closed until the player defeat the enitities.
 
 ## Quest 2 level
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map2.png)
 
 In this second map the player will have more freedom to explore the map. Now the player will have to choose  if he wants to risk dying to find the fountain and recover his health, or kill more enemies to have more money to spend in the store.
 
 ## Quest 3 level
-![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Map3.png)
 
 In the final level the player should have bought the second ability and he should have enough potions to withstand the enemies. The player can not fight with the last boss without first having faced the previous boss. The path will be blocked and you can only overcome it when you get your last ability by defeating the first boss of the level. With this ability he will overcome the block and he will face the last enemies before the final boss.
 
@@ -294,9 +291,9 @@ This is an important polish content, the gameplay will be conditioned on which c
 
 |  IMAGE  |  CLASS|  DESCRIPTION  |  HP | MANA | DAMAGE | ABILITY |  
 | :---------: | :---: | :--------------------: | :----: | :----: | :----: | :--------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less mana but more life | 200 | 150 | 10| Throw an arrow with great damage to the enemy |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more mana|100 | 300 | 10 | throws a ball of energy that, upon impact, damages adjacent enemies |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Archer.png) |  Archer| Has less life but more attack | 100 | 150 | 20 | turns on its own axis damaging all the enemies that are around it |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less mana but more life | 200 | 150 | 10| Has less life but more attack | 100 | 150 | 20 | turns on its own axis damaging all the enemies that are around one tile, including diagonals |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more mana|100 | 300 | 10 | throws a ball of energy that, upon impact, damages adjacent enemies arround one tile. The maximum range is 3 tiles, if there's an enemy before kick on it |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Archer.png) |  Archer| Throw an arrow with great damage to the enemy. The maximum range is 3 tiles, if there's an enemy before kick on it |
 
 # Controls
 
