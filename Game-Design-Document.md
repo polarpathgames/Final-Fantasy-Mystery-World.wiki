@@ -258,9 +258,9 @@ The objective of this tutorial level is for the player to become familiar with t
 All the enemies of the tutorial will die in 1-2 hits. You can not access enemies with basic attacks, except the Warrior.
 
 
-**6th room**:Finally the last concept that player must know is the fountain safe room. Here will be a fountain monument in the middle of the room, this will show player a dialogue UI in which the fountian asks player what he would do, restore HP or Mana.
+* **6th room**:Finally the last concept that player must know is the fountain safe room. Here will be a fountain monument in the middle of the room, this will show player a dialogue UI in which the fountian asks player what he would do, restore HP or Mana.
 
-**7th room**: Strong enemy at the middle with 2 easy to kill enemies around he, also there will be an npc (seller daughter). When player kill all enemies, (victory song) dialog with the women appears. And Finnaly player goes to the LOBBY.
+* **7th room**: Strong enemy at the middle with 2 easy to kill enemies around he, also there will be an npc (seller daughter). When player kill all enemies, (victory song) dialog with the women appears. And Finnaly player goes to the LOBBY.
 All the rooms that have enemies or fountain will have the exit closed until the player defeat the enitities.
 
 ## Quest 2 level
