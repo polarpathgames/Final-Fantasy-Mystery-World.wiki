@@ -245,10 +245,10 @@ The objective of this tutorial level is for the player to become familiar with t
 
 * **1rst room**: empty room, with a strange paper on the middle, it says there is a village near (2km). When player reads the paper, the door opens.
 
-* **2nd room**: some rocks, player only can move N-S-E-O, but if press LT player will move diagonal. He need move diagonal to cross rocks and go throw the door. In the wall there will be a "LT + joystick symbol".
+* **2nd room**: some rocks, player only can move N-S-E-O, but if press LT player will move diagonal. He need move diagonal to cross rocks and go throw the door. In the wall there will be a "LT + joystick symbol". In this room an enemy will appear on the top of the map that can't acces, and will anticipate player his presence and the back door system. Also he will move diagonal. 
+ 
 
 * **3th room**: player faces his first enemy of the game. A text will appear in the wall saying the botton to attack. After defeating him the player will move on to the next room.
-
 * **4th room**: concept of "drop". When the player kill an enemie, this will drop money, and player will situate the character up there. Just in that moment a text in the wall will appear teaching how to open stat menu.
 
 * **5th room**: The next room will be different depending the character chosen: 
