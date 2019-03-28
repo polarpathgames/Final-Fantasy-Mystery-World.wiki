@@ -243,38 +243,24 @@ The save method is going keep all variables like gold, hp, mana, damage, experie
 
 The objective of this tutorial level is for the player to become familiar with the main mechanics of the game, it's important that player doesn't feel that is being teached. 
 
-In the first room will be the movement tutorial, in which the player has to move around N-S-E-O and also in the diagonal way. A text in the wall will appear indicating the bottons to do that. There will be some rocks that impede player's path. This only can be solved moving in diagonals.
+* **1rst room**: empty room, with a strange paper on the middle, it says there is a village near (2km). When player reads the paper, the door opens.
 
-(place here a picture)
+* **2nd room**: some rocks, player only can move N-S-E-O, but if press LT player will move diagonal. He need move diagonal to cross rocks and go throw the door. In the wall there will be a "LT + joystick symbol".
 
-In the second tutorial room player faces his first enemy of the game. A text will appear in the wall saying the botton to attack. After defeating him the player will move on to the next room, in which there will be 2 easy to kill enemies, here the player will put the previous term learned on practise.
+* **3th room**: player faces his first enemy of the game. A text will appear in the wall saying the botton to attack. After defeating him the player will move on to the next room.
 
-(place here a picture)
+* **4th room**: concept of "drop". When the player kill an enemie, this will drop money, and player will situate the character up there. Just in that moment a text in the wall will appear teaching how to open stat menu.
 
-The next room will be different depending the character chosen. But in all rooms will appear  text in the wall to teach player how to open the abilities menu, and also how to move the direction of player.
-
--Archer, when obtain the ability appear 2 enemies located in front and diagonal of the player. 
-
-(place here a picture)
-
--Mage, when obtaining the ability, 3 enemies appear in front in triangle formation.
-
-(place here a picture)
-
--Warrior, when get the ability appear 4 enemies around you by magic.
-
-(place here a picture)
-
+* **5th room**: The next room will be different depending the character chosen: 
+**Archer**: when obtain the ability appear 2 enemies located in front and diagonal of the player. 
+**Mage**: when obtaining the ability, 3 enemies appear in front in triangle formation.
+**Warrior**: when get the ability appear 4 enemies around you by magic.
 All the enemies of the tutorial will die in 1-2 hits. You can not access enemies with basic attacks, except the Warrior.
 
-After teach player how to attack and move, the next room that he moves in, will teach the concept of "drop". When the player kill an enemie, this will drop money, and player will situate the character up there. Just in that moment a text in the wall will appear teaching how to open stat menu.
 
-(place here a picture)
+**6th room**:Finally the last concept that player must know is the fountain safe room. Here will be a fountain monument in the middle of the room, this will show player a dialogue UI in which the fountian asks player what he would do, restore HP or Mana.
 
-Finally the last concept that player must know is the fountain safe room. Here will be a fountain monument in the middle of the room, this will show player a dialogue UI in which the fountian asks player what he would do, restore HP or Mana.
-
-(place here a picture)
-
+**7th room**: Strong enemy at the middle with 2 easy to kill enemies around he, also there will be an npc (seller daughter). When player kill all enemies, (victory song) dialog with the women appears. And Finnaly player goes to the LOBBY.
 All the rooms that have enemies or fountain will have the exit closed until the player defeat the enitities.
 
 ## Quest 2 level
