@@ -277,7 +277,7 @@ This is what we will put in each different verison:
 * **0.1:** Main Menu (without Options), Player Movement, Loop , Tutorial Map, 1 Hero 8D art , Business Model.
 * **0.2:** Player Basic Attack, Menu Abilities, Lobby Map & Shop & Home, Basic Enemy Logic (Kill & Attack), Brofiler, Pause Menu.
 * **0.3:** Attack anim, Colliders, UI Focus, Options menu.
-* **0.4:** Tutorial, Tileset Q2, Enemies art, Dialog system, Inventory menu, Death anim,  Debug Screen.
+* **0.4:** Tutorial, Tileset Q2, Enemies art, Dialog system, Inventory menu, Death anim,  Debug Screen, Camera.
 * **0.5:** Quest 2 tmx, Random Map, Shop Logic, Abilities, Input txt, Home Logic, Player Selection, 2 other Heroes.
   * **0.5.1:** Narrative until Quest 2 Completed, Audio, Quest 2, Attack 2 other Heroes, In game UI, VS Presentation/Video.
 * **0.6:** Quest 3, Enemy Drops, Input text, 1/2 enemies 8D, Buff system.
