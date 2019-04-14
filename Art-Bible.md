@@ -75,3 +75,5 @@ The characters are very expressive, so they tend to get excited according to the
 
 [OpenGameArt](https://opengameart.org/)
 
+[The ShyGuy Kingdom](http://tsgk.captainn.net/?p=showgame&t=sy&sy=4&ga=42&sec=26)
+
