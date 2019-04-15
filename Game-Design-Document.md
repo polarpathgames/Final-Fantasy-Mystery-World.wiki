@@ -278,7 +278,7 @@ This is an important polish content, the gameplay will be conditioned on which c
 
 |  IMAGE  |  CLASS|  DESCRIPTION  |  HP | MANA | DAMAGE | ABILITY |  
 | :---------: | :---: | :--------------------: | :----: | :----: | :----: | :--------------------: |
-| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less mana but more life | 200 | 150 | 10| Has less life but more attack | 100 | 150 | 20 | turns on its own axis damaging all the enemies that are around one tile, including diagonals |
+| ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Warrior%20-%20_Marche%20Radiuju_.png) |  Warrior| Has less mana but more life | 200 | 150 | 10| turns on its own axis damaging all the enemies that are around one tile, including diagonals | | 100 | 150 | 20 |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Mage%20-%20Ritz%20Malheur.png) | Mage| Has less life but more mana|100 | 300 | 10 | throws a ball of energy that, upon impact, damages adjacent enemies arround one tile. The maximum range is 3 tiles, if there's an enemy before kick on it |
 | ![](https://github.com/polarpathgames/Final-Fantasy-Mystery-World/blob/master/docs/wiki/GDD/Archer.png) |  Archer| Has less hp but more attack | 100| 150 | 20 | Throw an arrow with great damage to the enemy. The maximum range is 3 tiles, if there's an enemy before kick on it |
 
