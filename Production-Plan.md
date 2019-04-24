@@ -99,6 +99,39 @@ Postmortems are going to be explained in : What went well. What went wrong. What
 
 + Postmortem: Keep calm and have good vibes. Trello no updating and bad communication tracking tasks. Set reminders and stablish task priorities.
 
+## Sprint 4: Version 0.2 20/03/2019
+
++ Duration: 0.5 week
+
++ Resume: Player Basic Attack, Menu Abilities, Lobby Map & Shop & Home, Basic Enemy Logic (Kill & Attack), Brofiler, Pause Menu.
+
++ Postmortem: The game advanced a lot in functionalities. Not many researches have advanced. Rethink next week's backlogs due to researches.
+
+## Sprint 5: Version 0.3 25/03/2019
+
++ Duration: 1 week
+
++ Resume: Attack anim, Colliders, UI Focus, Options menu.
+
++ Postmortem: The team did what we prevented with the researches. Code is not optimized. We need to do a stabilization phase.
+
+## Sprint 6: Version 0.4 1/04/2019
+
++ Duration: 1 week
+
++ Resume: Tutorial, Tileset Q2, Enemies art, Dialog system, Inventory menu, Death anim, Debug Screen, Camera.
+
++ Postmortem: Stabilization phase needed. Communication & Main objectives. Clarify Main Objectives.
+
+## Sprint 7: Version 0.5 8/04/2019
+
++ Duration: 2 weeks
+
++ Resume: Shop Logic, Abilities, Input txt, Home Logic, Player Selection, 2 other Heroes.
+Narrative until turotial Completed, Audio, Attack 2 other Heroes, In game UI, VS Presentation.
+
++ Postmortem: We delivered what we agreed. Too much polish & Menus unnecessary, also we are behind in art. First focuse on mechanics and art, then polish.
+
 # Log of average estimation deviation
 In order to keep track of the estimated and real time for each task, we will answer a Google Forms after every task.
 
