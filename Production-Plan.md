@@ -132,6 +132,14 @@ Narrative until turotial Completed, Audio, Attack 2 other Heroes, In game UI, VS
 
 + Postmortem: We delivered what we agreed. Too much polish & Menus unnecessary, also we are behind in art. First focuse on mechanics and art, then polish.
 
+## Vertical Slice 26/4/2019
+
++ Duration: 9 weeks
+
++ Resume: Basic mechanics and maps for the game.
+
++ Postmortem: Pre-delivery the team was cohesive. Code isn't cohesive as we thought. Coding should be more reviewed from now on.
+
 ## Sprint 8: Version 0.6 22/04/2019
 
 + Duration: 1 week
@@ -140,7 +148,7 @@ Narrative until turotial Completed, Audio, Attack 2 other Heroes, In game UI, VS
 
 + Postmortem: Everyone worked equally. Not delivered on time. Should make more pressure just to deliver on time.
 
-## Sprint 8: Version 0.7 29/04/2019
+## Sprint 9: Version 0.7 29/04/2019
 
 + Duration: 2 weeks
 
@@ -148,21 +156,13 @@ Narrative until turotial Completed, Audio, Attack 2 other Heroes, In game UI, VS
 
 + Postmortem: 2nd artist can do enemy art, More polish is needed, 2nd artist should do more enemies in the future.
 
-## Sprint 9: Version 0.8 10/05/2019
+## Sprint 10: Version 0.8 10/05/2019
 
 + Duration: 1 week
 
 + Resume: Quest 3 rooms with colliders and enemies, Exp bar, Loop quest 3, Bat enemy, Bomber enemy, Poison visual effects, Boss 2, Minimap Icons, First Phase Boss 3, Fire State, Water/Lava Animations, Shop items bought, Cutscenes Quest 2, Rupees explosion
 
 + Postmortem: We have advanced a lot, Last sprint has to be more defined, Reunion to define 0.9 sprint.
-
-## Sprint 10: Version 0.9 17/05/2019
-
-+ Duration: 0.5 week
-
-+ Resume: Boss 3, All cutscenes, Menu congratulations, All enemies, Musics and fxs, Bosses health bars, Portal , Shortcut abilities.
-
-+ Postmortem: We had a good planification, A lot has been done quickly in a few days, Try to think more in the future.
 
 ## Sprint 11: Version 0.9 17/05/2019
 
@@ -172,13 +172,29 @@ Narrative until turotial Completed, Audio, Attack 2 other Heroes, In game UI, VS
 
 + Postmortem: We had a good planification, A lot has been done quickly in a few days, Try to think more in the future.
 
-## Sprint 10: Version 1.0 27/05/2019
+## Alpha 26/4/2019
+
++ Duration: 3 weeks
+
++ Resume: Game finished but needed polish.
+
++ Postmortem: Everything we wanted was delivered. We didn't test the game in class before the delivery. Reserve class before presentation.
+
+## Sprint 12: Version 1.0 27/05/2019
 
 + Duration: 2 weeks
 
 + Resume: Barrels and Snowmans destruction anim, Progressive text display, New HUD, Movement arrows, VideoPlayer, 3D logo, Studio video, Initial game video, Map legend.
 
 + Postmortem: Minimum requirements were finished at the beginning of the sprint. Team was relaxed and didn't work too much. Lead should demand more from the team.
+
+## Gold 26/4/2019
+
++ Duration: 3 weeks
+
++ Resume: Game totally finished.
+
++ Postmortem: .
 
 # Log of average estimation deviation
 In order to keep track of the estimated and real time for each task, we will answer a Google Forms after every task.
