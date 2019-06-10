@@ -164,7 +164,7 @@ Narrative until turotial Completed, Audio, Attack 2 other Heroes, In game UI, VS
 
 + Postmortem: We had a good planification, A lot has been done quickly in a few days, Try to think more in the future.
 
-## Sprint 10: Version 0.9 17/05/2019
+## Sprint 11: Version 0.9 17/05/2019
 
 + Duration: 0.5 week
 
