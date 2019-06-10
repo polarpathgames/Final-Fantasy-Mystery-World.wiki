@@ -280,11 +280,11 @@ This is what we will put in each different verison:
 * **0.4:** Tutorial, Tileset Q2, Enemies art, Dialog system, Inventory menu, Death anim,  Debug Screen, Camera.
 * **0.5:** Shop Logic, Abilities, Input txt, Home Logic, Player Selection, 2 other Heroes.
   * **0.5.1:** Narrative until turotial Completed, Audio, Attack 2 other Heroes, In game UI, VS Presentation.
-* **0.6:** 1 Enemy, 3rd ability sprites, Random potion, Level Up Logic, Clean code of VS,
-* **0.7:** Boss 2 art, Save game, Quest 2, Menu art rework, Event system, Minimap, 1 Enemy, 3rd ability.
-* **0.8:** Quest 3, Bosses Q2 & Q3, 4 Enemies, Balancing, Narrative until Ending, More Audio & fx, Alpha Presentation.
-* **0.9:** Narrative Intro and Ending.
-* **1.0:** Polish & fixing bugs.
+* **0.6:** Compass, Potions as drops, Slime, Save and Load, 3rd ability, Minimap, Loop Quest 2, Rooms quest 2, Purple frog.
+* **0.7:** Cassio enemy, Blizzard, Venom attack added, Event system, Statick objects quest 2 added, Shop scroll, More than one object in shop.
+* **0.8:** Quest 3 rooms with colliders and enemies, Exp bar, Loop quest 3, Bat enemy, Bomber enemy, Poison visual effects, Boss 2, Minimap Icons, First Phase Boss 3, Fire State, Water/Lava Animations, Shop items bought, Cutscenes Quest 2, Rupees explosion.
+* **0.9:** Boss 3, All cutscenes, Menu congratulations, All enemies, Musics and fxs, Bosses health bars, Portal , Shortcut abilities.
+* **1.0:** Barrels and Snowmans destruction anim, Progressive text display, New HUD, Movement arrows, VideoPlayer, 3D logo, Studio video, Initial game video, Map legend.
 
 # Build Method Delivery
 We will use Appveyor to automatically make the builds. Each build will be drafted in the development branch and the delivery build will be drafted in the master branch. The builds will be made when a big feature or features are added to the game or at the end of each sprint.
