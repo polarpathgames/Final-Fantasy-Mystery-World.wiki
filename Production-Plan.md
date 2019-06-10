@@ -200,3 +200,4 @@ Narrative until turotial Completed, Audio, Attack 2 other Heroes, In game UI, VS
 In order to keep track of the estimated and real time for each task, we will answer a Google Forms after every task.
 
 Here is the [form](https://goo.gl/forms/rVsPjDfjl9AyXbQi2) linked.
+And here is the [excel](https://drive.google.com/file/d/1yZLzqMmm-7JxRLgJRdfqC6KXB68-BT_y/view?usp=sharing) completed.
